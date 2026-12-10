@@ -1,0 +1,43 @@
+import unittest, json, copy, threading, urllib.request
+from unittest.mock import patch
+import server, culinary_v50 as c
+class Culinary50Tests(unittest.TestCase):
+ def test_arabic_regression(self):
+  q='كيف اعمل مقلوبة وشو محتاجة بهار واعطيني الخطوات من الصفر'
+  self.assertEqual(c.classify(q,'ar'),'recipe'); r=c.retrieve(q)[0]
+  a=c.reference_answer(r,q,{},'ar',server.CULINARY)
+  ingredients=a.split('### الخطوات')[0];self.assertNotIn('زعتر',ingredients);self.assertNotIn('سماق',ingredients);self.assertIn('رتّب',a);self.assertIn('74°م',a);self.assertIn('400 غ',a)
+ def test_three_languages(self):
+  for r in c.KB:
+   for lang in ('ar','en','nl'):
+    a=c.reference_answer(r,r['aliases'][0],{},lang,server.CULINARY)
+    self.assertTrue(a);self.assertIn(r['title'][lang],a)
+ def test_constraints(self):
+  r=c.KB[0];self.assertIsNone(c.reference_answer(r,'مقلوبة بدون باذنجان',{},'ar',server.CULINARY));self.assertIsNone(c.reference_answer(r,'maqluba',{'diet':'vegan'},'en',server.CULINARY))
+ def test_servings(self):
+  self.assertEqual(c.servings('مقلوبة ل ٦ أشخاص',{}),6)
+ def sample(self):
+  return {'title':'Roasted potatoes','servings':4,'minutes':45,'ingredients':[{'key':'potatoes','product_id':None,'name':'Potatoes','amount':900,'unit':'g'},{'key':'oil','product_id':None,'name':'Oil','amount':30,'unit':'ml'},{'key':'spice','product_id':'sweet-paprika','name':'whatever','amount':1,'unit':'tsp'}],'steps':[{'text':'Cut the potatoes.','uses':['potatoes']},{'text':'Coat with oil and paprika.','uses':['oil','spice']},{'text':'Roast until tender.','uses':['potatoes']}]}
+ def test_validate(self):
+  obj=self.sample();self.assertEqual(c.validate(obj,server.CULINARY,[],'en',4)[0][-1][1],'Sweet paprika')
+  for mutation in ('duplicate','unknown','unused','large','premix'):
+   bad=copy.deepcopy(obj)
+   if mutation=='duplicate':bad['ingredients'].append(bad['ingredients'][0])
+   if mutation=='unknown':bad['ingredients'][2]['product_id']='fake'
+   if mutation=='unused':bad['steps'][1]['uses']=['oil']
+   if mutation=='large':bad['ingredients'][2]['amount']=20
+   if mutation=='premix':bad['ingredients'][2]['product_id']='maqluba-spice'
+   with self.assertRaises(ValueError):c.validate(bad,server.CULINARY,[],'en',4)
+ def test_reviewer(self):
+  good=self.sample();bad=copy.deepcopy(good);bad['ingredients'][2]['amount']=50
+  with patch.object(server,'ollama',side_effect=[{'message':{'content':json.dumps(bad)}},{'message':{'content':json.dumps(bad)}},{'message':{'content':json.dumps(good)}}]) as m:
+   answer=c.generate(server.ollama,{'model':'mock'},server.CULINARY,[],'en',4,'mock','recipe for potatoes',{})
+   self.assertIn('Sweet paprika: 1 tsp',answer);self.assertEqual(m.call_count,3)
+ def test_api_ar(self):
+  http=server.ThreadingHTTPServer(('127.0.0.1',0),server.Handler);threading.Thread(target=http.serve_forever,daemon=True).start()
+  try:
+   req=urllib.request.Request(f'http://127.0.0.1:{http.server_port}/api/chat',data=json.dumps({'messages':[{'role':'user','content':'كيف اعمل مقلوبة من الصفر'}],'context':{'language':'ar','servings':4}}).encode(),headers={'Content-Type':'application/json'})
+   with patch.object(server,'ollama',side_effect=AssertionError('Reference should be local')):
+    with urllib.request.urlopen(req) as f: result=json.load(f)
+   self.assertEqual(result['source'],'editorial-reference-v50');self.assertIn('مقلوبة الدجاج',result['answer'])
+  finally:http.shutdown();http.server_close()

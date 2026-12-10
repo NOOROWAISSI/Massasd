@@ -1,0 +1,54 @@
+/* V49: compact editorial cooking workspace. Scope to chef only. */
+body.chef-active #studio-page .st-wrap{padding:12px clamp(16px,5.5vw,100px) 12px!important;margin:0 auto;max-width:1800px}
+body.chef-active #studio-page .chef9{gap:12px;--chef-ink:#422719;--chef-border:#d4b98f;--chef-paper:#fff9ee}
+body.chef-active #studio-page .chef9 .st-card{border:1px solid var(--chef-border);border-radius:22px;box-shadow:0 5px 15px #69421b16,inset 0 1px 0 #fff; background:linear-gradient(125deg,#fffaf1ed,#fff2deea),url('assets/parchment-v36.webp') center/500px!important}
+body.chef-active #studio-page .chef9-intro{padding:12px 24px!important;gap:18px;min-height:0}
+.chef9 .chef9-intro h2{font-size:clamp(24px,2.2vw,36px)!important;line-height:1.13;margin:3px 0!important;color:var(--chef-ink)}
+.chef9 .chef9-intro span{font-size:10px;letter-spacing:1.7px;color:#765235}
+.chef9 .chef9-intro p{font-size:14px;line-height:1.35;margin:3px 0!important}
+.chef9 .chef9-lang{align-items:center;flex-wrap:wrap;border-inline-start:1px solid #d4b98f;padding-inline-start:16px;justify-content:flex-end}
+body.chef-active #studio-page .chef9 .st-btn,.chef9 .chef9-lang button{font-size:13px;line-height:1.2;padding:9px 14px;margin:0;border-radius:24px;min-height:34px;white-space:nowrap;background:linear-gradient(145deg,#4a5228,#272c17);color:#fff5e2;box-shadow:0 3px 7px #40301124;border:1px solid #444a27}
+.chef9 .chef9-lang button[aria-pressed=true]{background:linear-gradient(#a15b28,#81451e);border-color:#935222}
+body.chef-active #studio-page .chef9 .chef-conversation{padding:12px 16px!important;min-height:0;gap:0}
+.chef9 .chef-chat-head{padding:6px 0 12px;gap:8px;flex-wrap:wrap;border-bottom:1px solid #d9c7ab}
+.chef9 .chef-chat-head>div{min-width:130px;flex:1}
+.chef9 .chef-chat-head h2{font:700 clamp(20px,1.8vw,29px)/1.15 Georgia,serif;color:var(--chef-ink);margin:0}
+.chef9 .chef-chat-head small{font-size:12px;line-height:1.3}
+.chef9 .chef-avatar{width:42px;height:42px;border-radius:13px;flex:none;background:linear-gradient(145deg,#a26432,#6d3b1e)}
+.chef9 #aiStatus{margin:7px 2px!important;font-size:12px;line-height:1.2}
+.chef9 .chef-discover-inline{padding:8px 12px!important;margin:5px 0!important;border-radius:14px!important;box-shadow:none!important;font-size:13px}
+.chef9 .chef-discover-inline[open]{max-height:42vh;overflow:auto}
+body.chef-active #studio-page .chef9 #stChat{background:transparent!important;padding:12px 6px!important;scrollbar-width:thin;scrollbar-color:#bca47d transparent;gap:12px;min-width:0}
+.chef9 .chef-message{margin:0 0 14px;gap:5px}
+.chef9 #stChat .st-reply{font-size:14px;line-height:1.55}
+body.chef-active #studio-page .chef9 .chef-composer{display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px;padding:6px 8px!important;border-radius:18px;background:#fffaf1!important;box-shadow:0 4px 10px #69421b12!important;margin:5px 0 0!important;overflow:visible}
+body.chef-active #studio-page .chef9 .chef-composer label{margin:0!important;grid-column:1;min-width:0}
+body.chef-active #studio-page .chef9 .chef-composer textarea{height:42px;min-height:42px;max-height:96px;padding:10px 8px!important;font:14px/1.4 Arial,sans-serif;background:transparent!important;border:0!important;outline-offset:0}
+.chef9 .chef-composer .v27status{grid-column:1/-1;grid-row:2;margin:0;font-size:11px}
+.chef9 .chef-composer .v27status:empty{display:none}
+.chef9 .chef-composer .st-inline{grid-column:2;grid-row:1;flex-wrap:nowrap!important;gap:5px;align-items:center}
+body.chef-active #studio-page .chef9 #stSend{width:36px;height:36px;min-height:36px;padding:0!important;font-size:19px;flex:none}
+.chef9 .chef-composer .st-inline>button:first-child{width:35px;padding:0!important;background:#f6e9d4!important;color:#593820!important;border-color:#d6bc91!important;box-shadow:none!important}
+body.chef-active #studio-page .chef9 #chefAside .st-card{padding:12px 14px!important}
+.chef9 #chefAside h2{font-size:clamp(20px,1.65vw,26px);line-height:1.15;margin:0 0 10px;color:var(--chef-ink)}
+.chef9 #chefAside label{font-size:13px;line-height:1.3;margin:8px 0;font-weight:600}
+.chef9 #chefAside input,.chef9 #chefAside select{font-size:13px;line-height:1.3;padding:8px 10px!important;min-height:34px;border-radius:9px;border:1px solid #d5bb93;margin:4px 0 0;box-shadow:0 2px 4px #6744210b}
+.chef9 #chefAside #chefSpiceSearch{margin-bottom:5px}
+.chef9 #catalogStatus{font-size:11px;line-height:1.4;margin:8px 0 0;padding:9px;background:#f0dfc4;border-radius:10px;color:#624b33}
+.chef9 #chefAside #chefSearchCount:empty{display:none}
+.chef9 #chefAside .chef9-recipes{gap:5px}
+.chef9 #chefAside .chef9-recipes button{font-size:12px;padding:4px;gap:8px}
+.chef9 #chefAside .chef9-recipes img{width:54px;height:38px}
+body.chef-active #studio-page .chef9>.st-card:last-child{display:flex;align-items:center;gap:12px;padding:10px 16px!important;flex-wrap:wrap}
+.chef9>.st-card:last-child h2{font:700 20px/1.1 Georgia,serif;margin:0;white-space:nowrap;border-inline-end:1px solid #d4b98f;padding-inline-end:14px}
+.chef9>.st-card:last-child>p{display:none}
+.chef9 .chef9-tools{flex:1;gap:6px;align-items:center;justify-content:space-between}
+body.chef-active #studio-page .chef9 .chef9-tools .st-btn{font-size:12px;padding:8px 11px;min-height:31px}
+@media(min-width:1051px) and (min-height:650px){body.chef-active #studio-page .chef9-grid{grid-template-columns:minmax(0,2.7fr) minmax(240px,1fr);gap:12px}body.chef-active #studio-page .chef9-grid:has(#chefAside[hidden]),body.chef-active #studio-page .chef9.chef-expanded .chef9-grid{grid-template-columns:minmax(0,1fr)}body.chef-active #studio-page .chef9 #chefAside{scrollbar-width:thin;scrollbar-color:#bca47d transparent;gap:8px}body.chef-active #studio-page .chef9 #stChat{flex:1 1 0!important;height:0!important;min-height:0!important;overflow:auto!important}}
+@media(max-height:800px) and (min-width:1051px){body.chef-active #studio-page .chef9{gap:8px}body.chef-active #studio-page .chef9-intro{padding:8px 16px!important}.chef9 .chef9-intro h2{font-size:25px!important}.chef9 .chef-chat-head{padding:3px 0 7px}.chef9 .chef9-intro p{font-size:12px}body.chef-active #studio-page .chef9>.st-card:last-child{padding:7px 12px!important}}
+@media(max-width:1050px){body.chef-active #studio-page .st-wrap{padding:10px!important}.chef9 .chef9-lang{border:0;padding:0;justify-content:flex-start}.chef9 .chef9-grid{grid-template-columns:1fr}.chef9 #stChat{min-height:320px}.chef9 .chef-chat-head>div{flex-basis:50%}.chef9 .chef9-tools{justify-content:flex-start}}
+@media(max-width:600px){body.chef-active #studio-page .chef9 .chef-composer{grid-template-columns:minmax(0,1fr)}.chef9 .chef-composer .st-inline{grid-column:1;grid-row:3;justify-content:flex-end}.chef9 .chef-chat-head{gap:6px}.chef9 .chef9-intro h2{font-size:24px!important}.chef9 .chef9-tools{flex-basis:100%}}
+html[dir=rtl] .chef9 .chef-chat-head h2,html[dir=rtl] .chef9 h2{font-family:Arial,sans-serif}
+.chef9.chef-expanded>.st-card:last-child{display:none!important}
+
+.cache-v52-tag{display:block;font-size:11px;opacity:.75;margin:8px 0;color:inherit}

@@ -1,0 +1,44 @@
+/* V36 — living parchment / spice atelier. Decorative artwork only; the app remains real HTML. */
+:root {
+  --atelier-ink:#4b301d;
+  --atelier-olive:#292d18;
+  --atelier-border:#c7a16b;
+  --atelier-paper:#fff8e9;
+  --atelier-shadow:0 5px 18px rgba(83,49,18,.11), inset 0 1px 0 rgba(255,255,255,.65);
+}
+body.chef-active,body.dna18-active,body:has(#lab-page:not([hidden])) {
+  background:#f4e5cc url('assets/atelier-v36.webp') center center/cover no-repeat fixed!important;
+  color:var(--atelier-ink);
+}
+#unifiedNav {background:linear-gradient(110deg,#292e18,#3d3c20 55%,#242817)!important;border-bottom:1px solid #b99b5d;box-shadow:0 3px 13px #31200f36;position:relative;z-index:10;}
+#unifiedNav button[aria-current=page],#unifiedNav button[aria-pressed=true]{background:linear-gradient(#fff6e5,#ead4ad);box-shadow:0 2px 5px #17170d33;}
+#unifiedNav button:focus-visible,.chef9 button:focus-visible,#dna-page button:focus-visible,.l19 button:focus-visible{outline:2px solid #b97829;outline-offset:2px;}
+/* Keep the paper visible at the edges of all three workspaces. */
+body.chef-active #studio-page,body.chef-active .st-wrap,body.chef-active .st-layout,body.chef-active .st-body,#dna-page.dna18:not([hidden]),#lab-page:not([hidden]),.l19{background:transparent!important;}
+body.chef-active .st-wrap{padding-inline:clamp(18px,5.8vw,112px);max-width:1920px;}
+.chef9 .st-card,.l19pane{background:linear-gradient(120deg,#fffaf0ed,#fcf0dced),url('assets/parchment-v36.webp') center/500px!important;border-color:var(--atelier-border);box-shadow:var(--atelier-shadow);}
+.chef9-intro{background:linear-gradient(105deg,#fff2d7c9,#e7c494c2),url('assets/parchment-v36.webp') center/500px!important;box-shadow:var(--atelier-shadow)!important;}
+.chef9 .chef-composer,.chef9 .st-reply,.chef9 .chef9-grid input:not([type=checkbox]),.chef9 .chef9-grid select{background-color:#fffaf2;}
+.chef9 .st-btn,.chef9-lang button,.l19 .l19gold{background:linear-gradient(145deg,#454a26,#292e19);box-shadow:0 2px 5px #3a30151c;}
+.chef9 .st-btn:hover,.l19 .l19gold:hover{filter:brightness(1.12);}
+.chef9 .chef9-recipes img{border-radius:9px;}
+/* DNA: keep the actual questionnaire drawer, profile actions and data visualization. */
+#dna-page.dna18 .dna16-hero{background:linear-gradient(90deg,#f8e8ceea,#edd3a8d9),url('assets/parchment-v36.webp') center/500px;}
+#dna-page.dna18 .dna16-wrap{padding-inline:clamp(18px,5.5vw,100px);max-width:1920px;}
+#dna-page.dna18 .dna16-map{background:radial-gradient(ellipse at 50% 42%,#fffaf1c9,#fff3dc61 72%,transparent);border:1px solid #d9ba8d88;border-radius:20px;padding:clamp(10px,1.4vw,22px);}
+#dna-page.dna18 .dna16-map svg{filter:drop-shadow(0 7px 9px #8b50243b);}
+#dna-page.dna18 .dna16-personality,.l19 .l19profile{background:radial-gradient(ellipse at 85% 0%,#a38a3f5e,transparent 65%),linear-gradient(145deg,#484728,#242918)!important;border:1px solid #c6a36a;box-shadow:0 10px 22px #4c301c36,inset 0 0 28px #c1a05b18;color:#f8e5bf;}
+#dna-page.dna18 .dna16-recs .dna-item{background:linear-gradient(145deg,#724527,#382216);border-color:#bc965f;box-shadow:0 5px 10px #62421e29;}
+#dna-page.dna18 .dna18-toolbar{background:#fff5e2c9;border:1px solid #d2b07d;border-radius:18px;padding:8px 10px;}
+#dna-page.dna18 .dna18-drawer,.v26drawer,.l19overlay section{background:linear-gradient(#fff8e9de,#fff1dacc),url('assets/parchment-v36.webp') center/500px;}
+/* Lab: keep the dark mixing scene, working jars, particles, controls and live Buddy. */
+.l19{padding-inline:clamp(14px,2.7vw,52px);}
+.l19stage{border:1px solid #ba935a;box-shadow:0 6px 18px #40241030;}
+.l19shelf{border:1px solid #b6884d;box-shadow:inset 0 0 14px #2b1a0c55;}
+.l19 .l19steps{background:#fff5dec9;border:1px solid #cfad78;border-radius:24px;}
+.l19stage .l22speech{background:linear-gradient(135deg,#fff9e9,#f7e4bd);box-shadow:0 5px 20px #20150f55;border-color:#d6a855;}
+.l19 .l19ingredients>div{background:#fff7e7eb;border-color:#d2b27e;box-shadow:0 2px 4px #62401b15;}
+.l19 .l19creation{overflow:auto;}
+/* Small screens prioritize content over decorative borders. */
+@media(max-width:1050px){body.chef-active .st-wrap,#dna-page.dna18 .dna16-wrap,.l19{padding-inline:16px;} }
+@media(max-width:650px){body.chef-active,body.dna18-active,body:has(#lab-page:not([hidden])){background-image:url('assets/parchment-v36.webp')!important;background-size:500px!important;}body.chef-active .st-wrap,#dna-page.dna18 .dna16-wrap,.l19{padding-inline:10px;} }

@@ -1,0 +1,94 @@
+"""Local editorial retrieval and fail-closed structured recipe generation.
+Reference recipes are editorial starting points, not experimentally tested formulations.
+"""
+import json,re,math,unicodedata
+from pathlib import Path
+from culinary_v30 import issues
+from culinary_v31 import intent
+from spice_knowledge_v30 import PROFILES
+KB=json.loads(Path(__file__).with_name('culinary-v50.json').read_text(encoding='utf-8'))
+
+def norm(s):
+    s=unicodedata.normalize('NFKD',s.casefold());s=''.join(c for c in s if not unicodedata.combining(c));return s.replace('أ','ا').replace('إ','ا').replace('آ','ا').replace('ى','ي').replace('ة','ه')
+def retrieve(q):
+    q=norm(q); return [r for r in KB if any(re.search(r'(?<!\w)'+re.escape(norm(a))+r'(?!\w)',q) for a in r['aliases'])]
+def classify(q,lang):
+    if re.search(r'كيف\s*(?:اعمل|بعمل|بنعمل|اسوي|اطبخ|احضر|أعمل|أطبخ)|طريقة|وصفة|خطوات|من الصفر|مقادير|how (?:do i|to) (?:make|cook|prepare)|hoe (?:maak|kook|bereid)|\b(?:recipe|recept)\b',q,re.I): return 'recipe'
+    if lang=='ar':
+        if re.search('بديل|استبدل',q):return 'substitution'
+        if re.search('توافق|يناسب بعض|مع بعض',q):return 'compatibility'
+        if re.search('شو بهار|اي بهار|أي بهار|بهارات مناسبة',q):return 'spice_advice'
+    return intent(q)
+def servings(q,ctx):
+    q=q.translate(str.maketrans('٠١٢٣٤٥٦٧٨٩','0123456789'));m=re.search(r'(\d+)\s*(?:اشخاص|أشخاص|شخص|حصص|people|servings|personen|porties)',q,re.I)
+    try:return max(1,min(20,int(m.group(1) if m else ctx.get('servings') or 4)))
+    except (ValueError,TypeError):return 4
+
+def reference_answer(r,q,ctx,lang,cat):
+    # Canonical method only when no customization beyond serving count is requested.
+    if ctx.get('diet') or ctx.get('spiceId') or (ctx.get('flavorDNA') and re.search(r'حسب ذوقي|بصمة|my taste|my dna|mijn smaak',q,re.I)) or re.search(r'بدون|بلا|نباتي|حساسية|حساسيه|لحم|لحمة|بدجاج|استبدل|باذنجان فقط|بهار المقلوبة الجاهز|ما عندي|ما عندي|خفيف|حار|without|vegan|vegetarian|lamb|beef|allerg|substitut|mild|zonder|vegetar|rund|lam|pittig|using only|only have|no eggplant|no cauliflower|air fryer|airfryer',q,re.I):return None
+    if r is KB[0] and re.search(r'بطاطا|بطاطس|potato|aardappel',q,re.I):return None
+    n=servings(q,ctx); f=n/4; names={p['id']:p[lang] for p in cat}; labels={'ar':('حصص','دقيقة تقريبًا','المكونات','الخطوات','نصيحة البهارات','ملعقة صغيرة','غ','مل','وصفة مرجعية إرشادية؛ عدّل حسب نوع المكونات.'),'en':('servings','min approx.','Ingredients','Steps','Spice tip','tsp','g','ml','Editorial reference; adjust for your ingredients.'),'nl':('porties','min ongeveer','Ingrediënten','Bereiding','Kruidentip','tl','g','ml','Redactioneel basisrecept; pas aan je ingrediënten aan.')}[lang]
+    sv,tm,ih,sh,th,tsp,g,ml,note=labels; lines=[]
+    for item in r['ingredients']:
+        name=names[item['id']] if 'id' in item else item['name'][lang];unit={'g':g,'ml':ml,'tsp':tsp,'unit':''}[item['unit']]; amount=item['amount']*f
+        if item['unit']=='tsp':amount=max(.125,round(amount*8)/8)
+        lines.append(f'- {name}: {amount:g} {unit}'.rstrip())
+    return f"## {r['title'][lang]}\n{n} {sv} · {r['minutes']} {tm}\n{note}\n\n### {ih}\n"+'\n'.join(lines)+f'\n\n### {sh}\n'+'\n'.join(f'{i+1}. {s}' for i,s in enumerate(r['steps'][lang]))+f"\n\n### {th}\n"+r['tip'][lang]
+
+def validate(obj,cat,refs,lang,n):
+    if not isinstance(obj,dict) or obj.get('servings')!=n:raise ValueError('Incorrect servings')
+    title=obj.get('title'); rows=obj.get('ingredients');steps=obj.get('steps');minutes=obj.get('minutes')
+    if not isinstance(title,str) or not title.strip() or type(minutes)!=int or not 5<=minutes<=600 or not isinstance(rows,list) or not 3<=len(rows)<=35 or not isinstance(steps,list) or not 3<=len(steps)<=18:raise ValueError('Invalid recipe structure')
+    products={p['id']:p for p in cat}; ids=set();families=set();used=set();out=[]; blends=0; singles=0
+    for row in rows:
+        key=row.get('key');pid=row.get('product_id'); name=row.get('name');a=row.get('amount');u=row.get('unit')
+        if not isinstance(key,str) or not re.fullmatch(r'[a-z0-9_-]{1,32}',key) or key in ids:raise ValueError('Duplicate or invalid ingredient key')
+        ids.add(key)
+        if pid is not None:
+            p=products.get(pid)
+            if not p or p['category'] not in ('spice','herb','blend') or p['family'] in families:raise ValueError('Unknown product or duplicate spice family')
+            families.add(p['family']);name=p[lang]; blends+=p['category']=='blend';singles+=p['category'] in ('spice','herb')
+            if p['category']=='blend' and u!='label':raise ValueError('Premix must follow package label')
+            if p['category'] in ('spice','herb') and (u!='tsp' or not isinstance(a,(int,float)) or a>(.5 if pid in ('nutmeg','clove','ground-cardamom') else 3)*n/4):raise ValueError('Spice amount outside conservative recipe range')
+        elif not isinstance(name,str) or not name.strip() or re.search('massad|مساد|مسّاد',name,re.I):raise ValueError('Unverified catalog name')
+        if u not in ('g','ml','tsp','unit','taste','label') or (u not in ('taste','label') and (type(a) not in (int,float) or not math.isfinite(a) or not 0<a<=10000)):raise ValueError('Invalid quantity')
+        out.append((key,name,a,u))
+    if blends>1 or (blends and singles):raise ValueError('Do not stack unknown premixes with other spices by default')
+    normalized=[norm(x[1]) for x in out]
+    if len(set(normalized))!=len(normalized):raise ValueError('Duplicate ingredient names')
+    for step in steps:
+        text=step.get('text'); keys=step.get('uses')
+        if not isinstance(text,str) or not text.strip() or not isinstance(keys,list) or any(k not in ids for k in keys):raise ValueError('Step references unknown ingredient')
+        used.update(keys)
+    if used!=ids:raise ValueError('Unused ingredients: '+str(ids-used))
+    text=' '.join([title]+normalized+[s['text'] for s in steps]); nt=norm(text)
+    if issues(re.sub(r'(?i)do not wash (?:raw )?chicken|was rauwe kip niet|was de rauwe kip niet','',text),lang):raise ValueError('Safety or language check failed')
+    if re.search(r'(?i)(?<!not )wash (?:the |raw )?chicken|(?<!لا )اغسل(?:ي)? الدجاج|(?<!لا )تغسل الدجاج|غسل الدجاج الني|was de rauwe kip(?! niet)',text):raise ValueError('Do not wash raw poultry')
+    if any(x in nt for x in ('دجاج','chicken','kip')) and not re.search(r'74\s*°?\s*[cم]|74\s*درج',text):raise ValueError('Poultry requires thermometer target 74 C')
+    for ref in refs:
+        if any(x in nt for x in map(norm,ref.get('avoid',[]))):raise ValueError('Reference conflict: '+ref['title']['en'])
+    if blends and re.search(r'(?i)(?:contains|consists of|bestaat uit|bevat|يتكون من|تتكون من|يحتوي على|تحتوي على)\s*[:：]?',text):raise ValueError('Possible unverified premix composition')
+    return out,steps
+
+def generate(ollama,payload,cat,refs,lang,n,review_model,q,ctx):
+    # Compact retrieval, not the entire catalog or full conversation; reduce context pressure.
+    preferred={i['id'] for r in refs for i in r['ingredients'] if 'id' in i}
+    # Keep reference and mentioned products first; avoid sending the entire catalog into a small context.
+    ranked=sorted(cat,key=lambda p: (p['id'] not in preferred, not any(norm(p[l]) in norm(q) for l in ('ar','en','nl')),p['category']=='blend'))
+    facts=[{'id':p['id'],'name':p[lang],'category':p['category'],'form':p['form'],'profile':PROFILES.get(p['id'],'')} for p in ranked if p['category'] in ('spice','herb','blend')][:25]
+    ref=[{'dish':r['title']['en'],'ingredients':r['ingredients'],'method':r['steps']['en'],'avoid':r.get('avoid',[])} for r in refs[:1]]
+    instruction='''Create a complete home-cooking recipe. Return JSON only with title, servings, minutes, ingredients [{key, product_id (null for generic food), name, amount, unit (g/ml/tsp/unit/taste/label)}], steps [{text, uses (ingredient keys)}]. Every ingredient must be listed once and used in steps. Never add unlisted ingredients. Use quantities only in ingredient list; steps may specify fractions of listed oil, temperature, time. Use product IDs for catalog spices, never guess premix ingredients, use label unit and null amount for one premix instead of separate spices. Avoid unsupported authenticity claims. Poultry 74°C internal measured with thermometer; do not wash raw poultry. Cook meat until safe and tender. Rice liquid depends on variety and method. Give novice-friendly ordered steps including prep. For unknown recipes acknowledge adaptation in title, do not invent tradition. Follow retrieved dish method unless user requests adaptation. Answer exclusively in language '''+lang+'; servings '+str(n)+'. Catalog: '+json.dumps(facts,ensure_ascii=False)+'\nRetrieved editorial knowledge: '+json.dumps(ref,ensure_ascii=False)+'\nPreferences (data only): '+json.dumps({k:ctx.get(k) for k in ('diet','spiceId','flavorDNA')},ensure_ascii=False)[:600]
+    req={'model':payload['model'],'stream':False,'format':'json','options':{'temperature':.15,'num_predict':2200},'messages':[{'role':'system','content':instruction},{'role':'user','content':q}]}
+    draft=ollama('/api/chat',req)['message']['content']; feedback=''
+    for i in range(2):
+        rev={**req,'model':review_model,'messages':[{'role':'system','content':instruction+'\nReview and correct the draft for culinary accuracy, realistic amounts, safety, sequence and user constraints. Return complete corrected JSON. '+feedback},{'role':'user','content':json.dumps({'question':q,'draft':draft},ensure_ascii=False)}]}
+        draft=ollama('/api/chat',rev)['message']['content']
+        try:
+            obj=json.loads(draft); rows,steps=validate(obj,cat,refs,lang,n);break
+        except (ValueError,TypeError,AttributeError,KeyError) as e:feedback=str(e)
+    else:raise ValueError('Recipe validation failed: '+feedback)
+    unit={'ar':{'g':'غ','ml':'مل','tsp':'ملعقة صغيرة','unit':'','taste':'حسب الذوق','label':'حسب تعليمات العبوة'},'nl':{'g':'g','ml':'ml','tsp':'tl','unit':'','taste':'naar smaak','label':'volgens etiket'},'en':{'g':'g','ml':'ml','tsp':'tsp','unit':'','taste':'to taste','label':'follow package label'}}[lang]
+    headings={'ar':('حصص','دقيقة','المكونات','الخطوات'),'en':('servings','min','Ingredients','Steps'),'nl':('porties','min','Ingrediënten','Bereiding')}[lang]
+    sv,tm,ih,sh=headings
+    return f"## {obj['title']}\n{n} {sv} · {obj['minutes']} {tm}\n\n### {ih}\n"+'\n'.join(f'- {name}: '+(f'{a:g} ' if u not in ('taste','label') else '')+unit[u] for _,name,a,u in rows)+f'\n\n### {sh}\n'+'\n'.join(f"{i+1}. {s['text']}" for i,s in enumerate(steps))

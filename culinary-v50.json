@@ -1,0 +1,671 @@
+[
+  {
+    "title": {
+      "ar": "مقلوبة الدجاج الفلسطينية",
+      "en": "Palestinian chicken maqluba",
+      "nl": "Palestijnse kipmaqluba"
+    },
+    "aliases": [
+      "مقلوبة",
+      "المقلوبة",
+      "maqluba",
+      "maqlouba",
+      "maklouba",
+      "makloubeh",
+      "maqluba met kip"
+    ],
+    "minutes": 90,
+    "ingredients": [
+      {
+        "name": {
+          "ar": "دجاج بالعظم",
+          "en": "bone-in chicken",
+          "nl": "kip met bot"
+        },
+        "amount": 800,
+        "unit": "g"
+      },
+      {
+        "name": {
+          "ar": "أرز بسمتي",
+          "en": "basmati rice",
+          "nl": "basmatirijst"
+        },
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "name": {
+          "ar": "باذنجان",
+          "en": "eggplant",
+          "nl": "aubergine"
+        },
+        "amount": 350,
+        "unit": "g"
+      },
+      {
+        "name": {
+          "ar": "زهرة (قرنبيط)",
+          "en": "cauliflower",
+          "nl": "bloemkool"
+        },
+        "amount": 350,
+        "unit": "g"
+      },
+      {
+        "name": {
+          "ar": "بصل لسلق الدجاج",
+          "en": "onion for broth",
+          "nl": "ui voor bouillon"
+        },
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "name": {
+          "ar": "ماء لسلق الدجاج",
+          "en": "water for broth",
+          "nl": "water voor bouillon"
+        },
+        "amount": 1100,
+        "unit": "ml"
+      },
+      {
+        "name": {
+          "ar": "زيت",
+          "en": "oil",
+          "nl": "olie"
+        },
+        "amount": 60,
+        "unit": "ml"
+      },
+      {
+        "name": {
+          "ar": "ملح",
+          "en": "salt",
+          "nl": "zout"
+        },
+        "amount": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "allspice",
+        "amount": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "ground-cinnamon",
+        "amount": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "ground-turmeric",
+        "amount": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "black-pepper",
+        "amount": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "ground-cardamom",
+        "amount": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "اغسل الأرز حتى يصبح الماء أقل عكارة، انقعه 20 دقيقة ثم صفّه. لا تغسل الدجاج النيء.",
+        "قطّع الباذنجان والزهرة، ادهنهما بنصف الزيت وحمّرهما بالفرن على 220°م نحو 25 دقيقة.",
+        "حمّر البصل والدجاج بباقي الزيت، أضف الماء والملح والبهارات. البهار السادة والقرفة للدفء، الهيل للرائحة، الكركم للون والفلفل للحدة. اسلق الدجاج حتى تبلغ حرارته الداخلية 74°م بالميزان الحراري. احتفظ بالمرق.",
+        "رتّب الدجاج والخضار في قاع قدر مناسب، ثم ضع الأرز المصفّى فوقها دون خلط الطبقات.",
+        "أضف من المرق نحو 1.8 مل لكل غرام من الأرز الجاف كبداية، واضبط حسب تعليمات الأرز وحجم القدر. اتركه يغلي ثم غطّه وخفف النار 20–30 دقيقة حتى ينضج الأرز. إن احتاج أضف قليلًا من الماء الساخن.",
+        "اتركه يرتاح 10 دقائق ثم اقلب القدر بحذر على صحن واسع."
+      ],
+      "en": [
+        "Rinse rice, soak 20 minutes and drain. Do not wash raw chicken.",
+        "Slice vegetables, coat with half the oil and roast at 220°C for about 25 minutes.",
+        "Brown onion and chicken in remaining oil; add water, salt and measured spices. Simmer until chicken reaches 74°C internally on a thermometer. Reserve broth.",
+        "Layer chicken, vegetables and drained uncooked rice in a pot without stirring.",
+        "Start with about 1.8 ml reserved broth per gram of dry rice; adjust for rice package and pot. Bring to a boil, cover and simmer 20–30 minutes until tender; add a splash of hot water only if needed.",
+        "Rest 10 minutes and carefully invert onto a platter."
+      ],
+      "nl": [
+        "Spoel de rijst, week 20 minuten en giet af. Was rauwe kip niet.",
+        "Snijd de groenten, bestrijk met de helft van de olie en rooster circa 25 minuten op 220°C.",
+        "Bak ui en kip in de resterende olie; voeg water, zout en afgemeten specerijen toe. Laat koken tot de kip 74°C bereikt volgens een thermometer. Bewaar de bouillon.",
+        "Leg kip, groenten en uitgelekte ongekookte rijst in lagen in een pan; roer niet.",
+        "Begin met ongeveer 1,8 ml bouillon per gram droge rijst; pas aan volgens verpakking en pan. Breng aan de kook, dek af en laat 20–30 minuten zacht koken. Voeg alleen zo nodig wat heet water toe.",
+        "Laat 10 minuten rusten en keer voorzichtig om op een schaal."
+      ]
+    },
+    "tip": {
+      "ar": "يمكن استخدام بهار المقلوبة من مسّاد بدل البهارات الفردية حسب تعليمات العبوة؛ تركيبته غير مؤكدة. الزعتر والسماق ليسا من التتبيلة المعتادة لهذا الأسلوب.",
+      "en": "Use MASSAD maqluba seasoning instead of individual spices if desired, following its label; formulation unverified.",
+      "nl": "Gebruik desgewenst MASSAD-maqlubakruiden in plaats van losse specerijen volgens het etiket; samenstelling onbekend."
+    },
+    "avoid": [
+      "زعتر",
+      "سماق",
+      "sumac",
+      "sumak",
+      "zaatar",
+      "za’atar",
+      "za'atar",
+      "oregano"
+    ]
+  },
+  {
+    "title": {
+      "ar": "مسخن فلسطيني",
+      "en": "Palestinian musakhan",
+      "nl": "Palestijnse musakhan"
+    },
+    "aliases": [
+      "مسخن",
+      "المسخن",
+      "musakhan",
+      "msakhan",
+      "musakhan chicken"
+    ],
+    "minutes": 80,
+    "ingredients": [
+      {
+        "name": {
+          "ar": "دجاج بالعظم",
+          "en": "bone-in chicken",
+          "nl": "kip met bot"
+        },
+        "amount": 1000,
+        "unit": "g"
+      },
+      {
+        "name": {
+          "ar": "بصل",
+          "en": "onions",
+          "nl": "uien"
+        },
+        "amount": 700,
+        "unit": "g"
+      },
+      {
+        "name": {
+          "ar": "خبز طابون أو خبز مسطح",
+          "en": "taboon or flatbread",
+          "nl": "taboonbrood of platbrood"
+        },
+        "amount": 4,
+        "unit": "unit"
+      },
+      {
+        "name": {
+          "ar": "زيت زيتون",
+          "en": "olive oil",
+          "nl": "olijfolie"
+        },
+        "amount": 100,
+        "unit": "ml"
+      },
+      {
+        "name": {
+          "ar": "ملح",
+          "en": "salt",
+          "nl": "zout"
+        },
+        "amount": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "sumac",
+        "amount": 4,
+        "unit": "tsp"
+      },
+      {
+        "id": "allspice",
+        "amount": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "black-pepper",
+        "amount": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "تبّل الدجاج بالملح والبهار السادة والفلفل وجزء من الزيت. لا تغسل الدجاج النيء.",
+        "اشوِ الدجاج على 200°م حتى تبلغ حرارته الداخلية 74°م بالميزان الحراري.",
+        "قطّع البصل شرائح واطهه بباقي زيت الزيتون على نار هادئة حتى يلين دون احتراق.",
+        "أضف السماق للبصل قرب نهاية الطبخ ليحافظ على نكهته الحامضة.",
+        "وزع البصل على الخبز وضع الدجاج فوقه وحمّره دقائق قليلة في الفرن."
+      ],
+      "en": [
+        "Season chicken with salt, allspice, pepper and some oil. Do not wash raw poultry.",
+        "Roast at 200°C until internal temperature reaches 74°C on a thermometer.",
+        "Slice onions and cook gently in remaining olive oil until soft.",
+        "Stir sumac into onions near the end for tang.",
+        "Spread onions over bread, top with chicken and warm briefly in the oven."
+      ],
+      "nl": [
+        "Kruid kip met zout, piment, peper en een deel van de olie. Was rauwe kip niet.",
+        "Rooster op 200°C tot 74°C kerntemperatuur gemeten met een thermometer.",
+        "Snijd uien en bak zacht in de resterende olijfolie.",
+        "Voeg sumak tegen het einde toe voor friszuur aroma.",
+        "Verdeel uien over brood, leg kip erop en verwarm kort in de oven."
+      ]
+    },
+    "tip": {
+      "ar": "السماق والبصل وزيت الزيتون والخبز أساس المسخن.",
+      "en": "Sumac, onions, olive oil and bread define this style.",
+      "nl": "Sumak, ui, olijfolie en brood vormen de basis."
+    },
+    "avoid": []
+  },
+  {
+    "title": {
+      "ar": "شوربة عدس أحمر",
+      "en": "Red lentil soup",
+      "nl": "Rode linzensoep"
+    },
+    "aliases": [
+      "شوربة عدس",
+      "شوربة العدس",
+      "lentil soup",
+      "linzensoep"
+    ],
+    "minutes": 40,
+    "ingredients": [
+      {
+        "name": {
+          "ar": "عدس أحمر",
+          "en": "red lentils",
+          "nl": "rode linzen"
+        },
+        "amount": 250,
+        "unit": "g"
+      },
+      {
+        "name": {
+          "ar": "بصل",
+          "en": "onion",
+          "nl": "ui"
+        },
+        "amount": 120,
+        "unit": "g"
+      },
+      {
+        "name": {
+          "ar": "جزر",
+          "en": "carrot",
+          "nl": "wortel"
+        },
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "name": {
+          "ar": "ماء",
+          "en": "water",
+          "nl": "water"
+        },
+        "amount": 1000,
+        "unit": "ml"
+      },
+      {
+        "name": {
+          "ar": "زيت",
+          "en": "oil",
+          "nl": "olie"
+        },
+        "amount": 20,
+        "unit": "ml"
+      },
+      {
+        "name": {
+          "ar": "ملح",
+          "en": "salt",
+          "nl": "zout"
+        },
+        "amount": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": {
+          "ar": "ليمون",
+          "en": "lemon",
+          "nl": "citroen"
+        },
+        "amount": 1,
+        "unit": "unit"
+      },
+      {
+        "id": "ground-cumin",
+        "amount": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "ground-turmeric",
+        "amount": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "black-pepper",
+        "amount": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "اغسل العدس وصفّه.",
+        "قطّع البصل والجزر وشوّحهما بالزيت.",
+        "أضف الكمون والكركم والفلفل وقلّب قليلًا.",
+        "أضف العدس والماء والملح واتركه يغلي ثم يطهى بهدوء 20–25 دقيقة حتى يلين.",
+        "اهرِس حسب الرغبة وأضف عصير الليمون عند التقديم."
+      ],
+      "en": [
+        "Rinse and drain lentils.",
+        "Chop onion and carrot and sauté in oil.",
+        "Stir in cumin, turmeric and pepper briefly.",
+        "Add lentils, water and salt; simmer 20–25 minutes until soft.",
+        "Blend if desired and finish with lemon juice."
+      ],
+      "nl": [
+        "Spoel de linzen en giet af.",
+        "Snijd ui en wortel en fruit in olie.",
+        "Roer komijn, kurkuma en peper kort mee.",
+        "Voeg linzen, water en zout toe; laat 20–25 minuten zacht koken.",
+        "Pureer desgewenst en voeg citroensap toe."
+      ]
+    },
+    "tip": {
+      "ar": "الكمون مناسب للعدس والليمون يضيف حموضة منعشة.",
+      "en": "Cumin complements lentils; lemon brightens the soup.",
+      "nl": "Komijn past bij linzen; citroen geeft frisheid."
+    },
+    "avoid": []
+  },
+  {
+    "title": {
+      "ar": "بطاطا مشوية",
+      "en": "Roasted potatoes",
+      "nl": "Geroosterde aardappelen"
+    },
+    "aliases": [
+      "بطاطا مشوية",
+      "بطاطس مشوية",
+      "roasted potatoes",
+      "geroosterde aardappelen"
+    ],
+    "minutes": 45,
+    "ingredients": [
+      {
+        "name": {
+          "ar": "بطاطا",
+          "en": "potatoes",
+          "nl": "aardappelen"
+        },
+        "amount": 900,
+        "unit": "g"
+      },
+      {
+        "name": {
+          "ar": "زيت زيتون",
+          "en": "olive oil",
+          "nl": "olijfolie"
+        },
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "name": {
+          "ar": "ملح",
+          "en": "salt",
+          "nl": "zout"
+        },
+        "amount": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "sweet-paprika",
+        "amount": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "garlic-powder",
+        "amount": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "black-pepper",
+        "amount": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "اغسل البطاطا وقطّعها قطعًا متساوية.",
+        "جفف القطع واخلطها بالزيت والملح والبهارات.",
+        "وزّعها بطبقة واحدة على صينية.",
+        "اشوها على 220°م مدة 30–40 دقيقة مع التقليب في المنتصف حتى تصبح طرية ومحمرة."
+      ],
+      "en": [
+        "Wash and cut potatoes evenly.",
+        "Dry and toss with oil, salt and spices.",
+        "Spread in one layer on a tray.",
+        "Roast at 220°C for 30–40 minutes, turning halfway, until tender and browned."
+      ],
+      "nl": [
+        "Was en snijd de aardappelen gelijkmatig.",
+        "Droog en meng met olie, zout en specerijen.",
+        "Verdeel in één laag over een bakplaat.",
+        "Rooster 30–40 minuten op 220°C en keer halverwege om."
+      ]
+    },
+    "tip": {
+      "ar": "البابريكا الحلوة للون والثوم للنكهة؛ بهار البطاطا الجاهز بديل حسب الملصق.",
+      "en": "Sweet paprika adds color and garlic adds aroma; potato seasoning is a label-directed alternative.",
+      "nl": "Zoete paprika geeft kleur en knoflook aroma; aardappelkruiden zijn een alternatief volgens etiket."
+    },
+    "avoid": []
+  },
+  {
+    "title": {
+      "ar": "سمك مشوي بالكمون",
+      "en": "Cumin roasted fish",
+      "nl": "Vis uit de oven met komijn"
+    },
+    "aliases": [
+      "سمك مشوي",
+      "roasted fish",
+      "grilled fish",
+      "vis uit de oven",
+      "gegrilde vis"
+    ],
+    "minutes": 30,
+    "ingredients": [
+      {
+        "name": {
+          "ar": "فيليه سمك",
+          "en": "fish fillets",
+          "nl": "visfilets"
+        },
+        "amount": 800,
+        "unit": "g"
+      },
+      {
+        "name": {
+          "ar": "زيت زيتون",
+          "en": "olive oil",
+          "nl": "olijfolie"
+        },
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "name": {
+          "ar": "ليمون",
+          "en": "lemon",
+          "nl": "citroen"
+        },
+        "amount": 1,
+        "unit": "unit"
+      },
+      {
+        "name": {
+          "ar": "ملح",
+          "en": "salt",
+          "nl": "zout"
+        },
+        "amount": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "ground-cumin",
+        "amount": 0.75,
+        "unit": "tsp"
+      },
+      {
+        "id": "sweet-paprika",
+        "amount": 0.75,
+        "unit": "tsp"
+      },
+      {
+        "id": "garlic-powder",
+        "amount": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "black-pepper",
+        "amount": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "جفف السمك بمناديل المطبخ.",
+        "اخلط الزيت والملح والبهارات وادهن السمك.",
+        "اشوه في الفرن على 200°م حتى تبلغ الحرارة الداخلية 63°م، والوقت حسب السماكة.",
+        "قدمه مع عصير الليمون."
+      ],
+      "en": [
+        "Pat fish dry.",
+        "Mix oil, salt and spices and coat fish.",
+        "Roast at 200°C until internal temperature reaches 63°C; timing depends on thickness.",
+        "Finish with lemon juice."
+      ],
+      "nl": [
+        "Dep vis droog.",
+        "Meng olie, zout en specerijen en bestrijk de vis.",
+        "Rooster op 200°C tot een kerntemperatuur van 63°C; tijd hangt af van dikte.",
+        "Serveer met citroensap."
+      ]
+    },
+    "tip": {
+      "ar": "ابدأ بكميات صغيرة حتى لا تطغى البهارات على السمك.",
+      "en": "Start lightly to avoid overpowering fish.",
+      "nl": "Begin voorzichtig zodat de vis niet overheerst wordt."
+    },
+    "avoid": []
+  },
+  {
+    "title": {
+      "ar": "دجاج مشوي",
+      "en": "Roasted chicken",
+      "nl": "Geroosterde kip"
+    },
+    "aliases": [
+      "دجاج مشوي",
+      "الدجاج المشوي",
+      "roasted chicken",
+      "grilled chicken",
+      "gegrilde kip",
+      "geroosterde kip"
+    ],
+    "minutes": 55,
+    "ingredients": [
+      {
+        "name": {
+          "ar": "قطع دجاج",
+          "en": "chicken pieces",
+          "nl": "kipstukken"
+        },
+        "amount": 1000,
+        "unit": "g"
+      },
+      {
+        "name": {
+          "ar": "زيت",
+          "en": "oil",
+          "nl": "olie"
+        },
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "name": {
+          "ar": "ليمون",
+          "en": "lemon",
+          "nl": "citroen"
+        },
+        "amount": 1,
+        "unit": "unit"
+      },
+      {
+        "name": {
+          "ar": "ملح",
+          "en": "salt",
+          "nl": "zout"
+        },
+        "amount": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "sweet-paprika",
+        "amount": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "garlic-powder",
+        "amount": 0.75,
+        "unit": "tsp"
+      },
+      {
+        "id": "ground-cumin",
+        "amount": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "black-pepper",
+        "amount": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "جفف الدجاج ولا تغسله.",
+        "اخلط الزيت وعصير الليمون والملح والبهارات وادهن الدجاج.",
+        "اشوه في فرن 200°م حتى تصل أسمك قطعة إلى 74°م داخليًا بالميزان الحراري.",
+        "اتركه يرتاح قليلًا وقدمه."
+      ],
+      "en": [
+        "Pat chicken dry; do not wash.",
+        "Mix oil, lemon juice, salt and spices and coat chicken.",
+        "Roast at 200°C until the thickest piece reaches 74°C internally on a thermometer.",
+        "Rest briefly and serve."
+      ],
+      "nl": [
+        "Dep de kip droog; was niet.",
+        "Meng olie, citroensap, zout en specerijen en bestrijk de kip.",
+        "Rooster op 200°C tot het dikste stuk 74°C bereikt op een thermometer.",
+        "Laat kort rusten en serveer."
+      ]
+    },
+    "tip": {
+      "ar": "بهار الدجاج الجاهز بديل عن الخلطة الفردية حسب تعليمات العبوة.",
+      "en": "Chicken seasoning is a label-directed alternative to individual spices.",
+      "nl": "Kipkruiden zijn een alternatief volgens het etiket."
+    },
+    "avoid": []
+  }
+]
