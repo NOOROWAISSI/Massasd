@@ -197,3 +197,21 @@ class Culinary50Tests(unittest.TestCase):
   self.assertNotIn('لا حاجة',result)
   self.assertIn('قطعي الدجاجة',result)
   self.assertIn('دون غسله',result)
+
+ def test_dish_method_hints_are_specific_and_nonblocking(self):
+  for q in ('كيف أعمل كبسة دجاج لأربعة أشخاص؟','chicken kabsa recipe'):
+   hint=c.dish_method_hint(q)
+   self.assertIn('measured rice',hint);self.assertIn('add the protein',hint)
+  self.assertIn('rice',c.dish_method_hint('biryani recipe'))
+  self.assertIn('pasta',c.dish_method_hint('pasta recipe'))
+  self.assertEqual(c.dish_method_hint('roasted potatoes'),'')
+ def test_dish_hint_reaches_model_without_extra_call(self):
+  with patch.object(server,'ollama',return_value={'message':{'content':json.dumps(self.sample())}}) as m:
+   c.generate(server.ollama,{'model':'mock'},server.CULINARY,[],'en',4,'mock','kabsa recipe',{})
+   self.assertIn('Dish method: Kabsa',m.call_args.args[1]['messages'][0]['content'])
+   self.assertEqual(m.call_count,1)
+ def test_poultry_temperature_instruction_not_duplicated(self):
+  obj=self.sample();obj['title']='Chicken';obj['ingredients'][0]['name']='Chicken'
+  obj['steps'][-1]['text']='Cook chicken to 74°C using a food thermometer.'
+  fixed=c.add_poultry_safety(obj,'en')
+  self.assertEqual(fixed['steps'][-1]['text'],obj['steps'][-1]['text'])
