@@ -71,3 +71,19 @@ class Culinary50Tests(unittest.TestCase):
   with patch.object(server,'ollama',return_value={'message':{'content':json.dumps(good)}}) as m:
    c.generate(server.ollama,{'model':'mock'},server.CULINARY,[],'en',4,'mock','recipe for potatoes without dairy',{'diet':'no dairy'})
    self.assertEqual(m.call_count,2)
+
+ def test_recipe_schema_and_lossless_normalization(self):
+  good=self.sample();good['minutes']='٤٥';good['servings']='4'
+  with patch.object(server,'ollama',return_value={'message':{'content':json.dumps(good)}}) as m:
+   answer=c.generate(server.ollama,{'model':'mock'},server.CULINARY,[],'en',4,'mock','recipe for potatoes',{})
+   self.assertIn('45 min',answer);self.assertEqual(m.call_count,1)
+   schema=m.call_args.args[1]['format']
+   self.assertEqual(schema['properties']['servings']['enum'],[4])
+   self.assertIn('ingredients',schema['required'])
+ def test_normalization_does_not_invent_missing_data(self):
+  bad=self.sample();bad['minutes']='about an hour'
+  with self.assertRaisesRegex(ValueError,'Invalid recipe minutes'):
+   c.validate(c.normalize_recipe_shape(bad),server.CULINARY,[],'en',4)
+  bad=self.sample();bad.pop('steps')
+  with self.assertRaisesRegex(ValueError,'Invalid recipe steps'):
+   c.validate(c.normalize_recipe_shape(bad),server.CULINARY,[],'en',4)
