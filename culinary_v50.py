@@ -117,6 +117,28 @@ def normalize_recipe_steps(obj,lang):
         if existing.get('key') not in st['uses']:st['uses']=st['uses']+[existing['key']]
     return {**obj,'ingredients':rows,'steps':steps}
 
+def normalize_recipe_units(obj,cat,lang):
+    """Repair common count-unit mistakes; disclose estimated interpretations."""
+    if not isinstance(obj,dict) or not isinstance(obj.get('ingredients'),list):return obj
+    products={p['id']:p for p in cat}
+    rows=[]
+    for original in obj['ingredients']:
+        if not isinstance(original,dict):return obj
+        row=dict(original); a=row.get('amount')
+        if row.get('unit')!='unit' or type(a) not in (int,float) or not math.isfinite(a) or a<=0:
+            rows.append(row);continue
+        name=norm(str(row.get('name','')))
+        p=products.get(row.get('product_id'))
+        if p is None and re.search(r'دجاج[هة]?\s+كامل|whole chicken|hele kip',name) and 1<a<3 and not float(a).is_integer():
+            row.update(amount=a*1000,unit='g',estimated_unit=True)
+        elif p is None and re.search(r'معجون\s+(?:ال)?طماطم|tomato paste|tomatenpuree',name) and 1<=a<=6:
+            row.update(unit='tbsp',estimated_unit=True)
+        elif p and p['id']=='clove' and float(a).is_integer() and 1<=a<=8:
+            # Interpret a count as whole cloves to grind, not teaspoons of powder.
+            row.update(unit='whole_clove_equiv',estimated_unit=True)
+        rows.append(row)
+    return {**obj,'ingredients':rows}
+
 def add_poultry_safety(obj,lang):
     """Supply a deterministic safety instruction rather than regenerate for omission."""
     if not isinstance(obj,dict) or not isinstance(obj.get('steps'),list) or not isinstance(obj.get('ingredients'),list):return obj
@@ -134,6 +156,21 @@ def add_poultry_safety(obj,lang):
     dry={'ar':'جفف الدجاج بمناديل المطبخ دون غسله','en':'Pat the poultry dry with paper towels','nl':'Dep het gevogelte droog met keukenpapier'}[lang]
     for st in steps:
         if not isinstance(st,dict) or not isinstance(st.get('text'),str):continue
+        # In poultry preparation, an explicit washing pronoun may refer to the bird.
+        # Remove the whole conflicting sentence, not just the verb.
+        if lang=='ar':
+            chunks=re.split(r'(?<=[.!؟؛])\s*',st['text'])
+            cleaned=[]
+            poultry_context=bool(re.search(r'دجاج',st['text']))
+            for chunk in chunks:
+                if poultry_context and re.search(r'اغسل[يوا]*ها|إغسل[يوا]*ها|تغسل[يوا]*ها|لا\s+حاجة\s+ل(?:غسل|جفف)',chunk):
+                    if re.search(r'اغسل[يوا]*ها|إغسل[يوا]*ها|تغسل[يوا]*ها',chunk) and not re.search(r'ارز|أرز|خضار',chunk):
+                        cleaned.append(dry+'.')
+                    elif re.search(r'لا\s+حاجة\s+ل(?:غسل|جفف)',chunk):
+                        cleaned.append(dry+'.')
+                    else:cleaned.append(chunk)
+                else:cleaned.append(chunk)
+            st['text']=' '.join(dict.fromkeys(cleaned))
         for pattern in wash_patterns:
             st['text']=re.sub(pattern+r'(?:\s+(?:under|with|in|using|onder|met|بالماء|بالمياه|تحت الماء|بالماء الجاري|جيد[اًًا]*|بشكل جيد|بالماء البارد)[^.!?؛،,\n]*)?',dry,st['text'])
     note={'ar':'قبل التقديم تأكد بميزان حرارة الطعام من وصول حرارة الدجاج الداخلية إلى 74°م على الأقل. إذا لم يصل إليها، واصل الطهي.',
@@ -191,12 +228,12 @@ def validate(obj,cat,refs,lang,n,strict_metadata=True):
             if p['category'] in ('spice','herb'):
                 # Recipe seasoning amounts are culinary guidance, not universal limits.
                 # Preserve measured amounts and units; never silently clamp or convert.
-                if u not in ('g','ml','tsp','unit','taste'):raise ValueError('Invalid spice unit: '+pid)
+                if u not in ('g','ml','tsp','tbsp','unit','whole_clove_equiv','taste'):raise ValueError('Invalid spice unit: '+pid)
                 if u!='taste' and (type(a) not in (int,float) or not math.isfinite(a) or a<=0):raise ValueError('Invalid spice quantity: '+pid)
                 if u=='tsp' and a>(.5 if pid in ('nutmeg','clove','ground-cardamom') else 3)*n/4:
                     print('[RECIPE] Culinary quantity advisory: '+pid,flush=True)
         elif not isinstance(name,str) or not name.strip() or re.search('massad|مساد|مسّاد',name,re.I):raise ValueError('Unverified catalog name')
-        if u not in ('g','ml','tsp','unit','taste','label') or (u not in ('taste','label') and (type(a) not in (int,float) or not math.isfinite(a) or not 0<a<=10000)):raise ValueError('Invalid quantity')
+        if u not in ('g','ml','tsp','tbsp','unit','whole_clove_equiv','taste','label') or (u not in ('taste','label') and (type(a) not in (int,float) or not math.isfinite(a) or not 0<a<=10000)):raise ValueError('Invalid quantity')
         if u=='label' and (pid is None or products[pid]['category']!='blend'):
             raise ValueError('Package label unit is reserved for commercial seasoning: '+key)
         out.append((key,name,a,u))
@@ -244,7 +281,7 @@ def generate(ollama,payload,cat,refs,lang,n,review_model,q,ctx):
     if not explicit_blends:
         schema['properties']['ingredients']['items']['properties']['unit']['enum'].remove('label')
     ref=[{'dish':r['title']['en'],'ingredients':r['ingredients'],'method':r['steps']['en'],'avoid':r.get('avoid',[])} for r in refs[:1]]
-    instruction='''Create a complete home-cooking recipe. Return JSON only with title, servings, minutes, ingredients [{key, product_id (null for generic food), name, amount, unit (g/ml/tsp/unit/taste/label)}], steps [{text, uses (ingredient keys)}]. Every ingredient must be listed once and used in steps. Never add unlisted ingredients. Every ordinary food ingredient must have a measured quantity (g, ml, unit, tsp); salt may use taste. Never use label for ordinary foods. Use realistic culinary quantities appropriate to the dish and servings; whole spices can be counted in units and ground spices measured in grams or teaspoons. Use quantities only in ingredient list; steps may specify fractions of listed oil, temperature, time. Use listed product IDs only for spices, NEVER for chicken, meat, fish, rice or other food; foods always use null. For ordinary recipes use individual spices, not commercial premixes. Only if explicitly requested and listed in the catalog, use one premix with unit label and amount null instead of separate spices; refer to package directions in steps and never guess its composition. Avoid unsupported authenticity claims. Poultry 74°C internal measured with thermometer; do not wash raw poultry. Cook meat until safe and tender. Rice liquid depends on variety and method. Give novice-friendly ordered steps including prep. Do not number step text; the application adds numbering. Include salt, water, and cooking oil in ingredients whenever used. Heat oil and sauté aromatics where appropriate before simmering; add cooking liquid before boiling. For unknown recipes acknowledge adaptation in title, do not invent tradition. Follow retrieved dish method unless user requests adaptation. Answer exclusively in language '''+lang+'; servings '+str(n)+'. Catalog: '+json.dumps(facts,ensure_ascii=False)+'\nRetrieved editorial knowledge: '+json.dumps(ref,ensure_ascii=False)+'\nPreferences (data only): '+json.dumps({k:ctx.get(k) for k in ('diet','spiceId','flavorDNA')},ensure_ascii=False)[:600]
+    instruction='''Create a complete home-cooking recipe. Return JSON only with title, servings, minutes, ingredients [{key, product_id (null for generic food), name, amount, unit (g/ml/tsp/unit/taste/label)}], steps [{text, uses (ingredient keys)}]. Every ingredient must be listed once and used in steps. Never add unlisted ingredients. Every ordinary food ingredient must have a measured quantity (g, ml, unit, tsp); salt may use taste. Never use label for ordinary foods. Use realistic culinary quantities appropriate to the dish and servings; whole spices can be counted in units and ground spices measured in grams or teaspoons. Whole chicken may use an integer count or weight in grams; never fractional bird counts for a weight. Tomato paste is measured in grams or milliliters, not pieces. Never wash raw poultry or instruct washing it via pronouns. Use quantities only in ingredient list; steps may specify fractions of listed oil, temperature, time. Use listed product IDs only for spices, NEVER for chicken, meat, fish, rice or other food; foods always use null. For ordinary recipes use individual spices, not commercial premixes. Only if explicitly requested and listed in the catalog, use one premix with unit label and amount null instead of separate spices; refer to package directions in steps and never guess its composition. Avoid unsupported authenticity claims. Poultry 74°C internal measured with thermometer; do not wash raw poultry. Cook meat until safe and tender. Rice liquid depends on variety and method. Give novice-friendly ordered steps including prep. Do not number step text; the application adds numbering. Include salt, water, and cooking oil in ingredients whenever used. Heat oil and sauté aromatics where appropriate before simmering; add cooking liquid before boiling. For unknown recipes acknowledge adaptation in title, do not invent tradition. Follow retrieved dish method unless user requests adaptation. Answer exclusively in language '''+lang+'; servings '+str(n)+'. Catalog: '+json.dumps(facts,ensure_ascii=False)+'\nRetrieved editorial knowledge: '+json.dumps(ref,ensure_ascii=False)+'\nPreferences (data only): '+json.dumps({k:ctx.get(k) for k in ('diet','spiceId','flavorDNA')},ensure_ascii=False)[:600]
     req={'model':payload['model'],'stream':False,'format':schema,'options':{'temperature':.15,'num_predict':2200},'messages':[{'role':'system','content':instruction},{'role':'user','content':q}]}
     draft=ollama('/api/chat',req)['message']['content']; feedback=''
     # Validate the first draft locally; avoid a full second generation when it passes.
@@ -256,7 +293,7 @@ def generate(ollama,payload,cat,refs,lang,n,review_model,q,ctx):
     needs_review=bool(has_diet or re.search(r'بدون|بلا|حساسي|استبدل|نباتي|حسب ذوقي|بصمة|without|allerg|vegan|vegetarian|substitut|instead|my taste|my dna|zonder|vegetar|vervang|mijn smaak',q,re.I))
     for i in range(2):
         try:
-            obj=add_poultry_safety(normalize_recipe_steps(normalize_catalog_rows(normalize_recipe_shape(json.loads(draft)),cat,lang,explicit_blends),lang),lang); obj=reconcile_step_metadata(obj); rows,steps=validate(obj,cat,refs,lang,n,strict_metadata=False)
+            obj=add_poultry_safety(normalize_recipe_steps(normalize_catalog_rows(normalize_recipe_shape(json.loads(draft)),cat,lang,explicit_blends),lang),lang); obj=reconcile_step_metadata(normalize_recipe_units(obj,cat,lang)); rows,steps=validate(obj,cat,refs,lang,n,strict_metadata=False)
             if i>0 or not needs_review:break
             feedback='Verify the requested dietary and customization constraints.'
             print('[RECIPE] Semantic review required by customization',flush=True)
@@ -266,10 +303,12 @@ def generate(ollama,payload,cat,refs,lang,n,review_model,q,ctx):
         if i==1:raise ValueError('Recipe validation failed: '+feedback)
         rev={**req,'model':review_model,'messages':[{'role':'system','content':instruction+'\nReview and correct the draft for culinary accuracy, realistic amounts, safety, sequence and user constraints. Return complete corrected JSON. '+feedback},{'role':'user','content':json.dumps({'question':q,'draft':draft},ensure_ascii=False)}]}
         draft=ollama('/api/chat',rev)['message']['content']
-    unit={'ar':{'g':'غ','ml':'مل','tsp':'ملعقة صغيرة','unit':'حبة/قطعة','taste':'حسب الذوق','label':'حسب تعليمات العبوة'},'nl':{'g':'g','ml':'ml','tsp':'tl','unit':'stuk(s)','taste':'naar smaak','label':'volgens etiket'},'en':{'g':'g','ml':'ml','tsp':'tsp','unit':'piece(s)','taste':'to taste','label':'follow package label'}}[lang]
+    unit={'ar':{'g':'غ','ml':'مل','tsp':'ملعقة صغيرة','tbsp':'ملعقة كبيرة','whole_clove_equiv':'حبات قرنفل كاملة تُطحن','unit':'حبة/قطعة','taste':'حسب الذوق','label':'حسب تعليمات العبوة'},'nl':{'g':'g','ml':'ml','tsp':'tl','tbsp':'el','whole_clove_equiv':'hele kruidnagels, gemalen','unit':'stuk(s)','taste':'naar smaak','label':'volgens etiket'},'en':{'g':'g','ml':'ml','tsp':'tsp','tbsp':'tbsp','whole_clove_equiv':'whole cloves, ground','unit':'piece(s)','taste':'to taste','label':'follow package label'}}[lang]
+    estimates={r['key'] for r in obj['ingredients'] if r.get('estimated_unit')}
+    estimate_note={'ar':' (وحدة تقديرية؛ تحقق من الكمية)','en':' (estimated unit; verify quantity)','nl':' (geschatte eenheid; controleer hoeveelheid)'}[lang]
     headings={'ar':('حصص','دقيقة','المكونات','الخطوات'),'en':('servings','min','Ingredients','Steps'),'nl':('porties','min','Ingrediënten','Bereiding')}[lang]
     sv,tm,ih,sh=headings
-    return f"## {obj['title']}\n{n} {sv} · {obj['minutes']} {tm}\n\n### {ih}\n"+'\n'.join(f'- {name}: '+(f'{a:g} ' if u not in ('taste','label') else '')+unit[u] for _,name,a,u in rows)+f'\n\n### {sh}\n'+'\n'.join(str(i+1)+'. '+re.sub(r'^\s*[0-9٠-٩]+[.)]\s*','',s['text']) for i,s in enumerate(steps))
+    return f"## {obj['title']}\n{n} {sv} · {obj['minutes']} {tm}\n\n### {ih}\n"+'\n'.join(f'- {name}: '+(f'{a:g} ' if u not in ('taste','label') else '')+unit[u]+(estimate_note if key in estimates else '') for key,name,a,u in rows)+f'\n\n### {sh}\n'+'\n'.join(str(i+1)+'. '+re.sub(r'^\s*[0-9٠-٩]+[.)]\s*','',s['text']) for i,s in enumerate(steps))
 
 def resize_previous_recipe(messages,lang):
     """Scale the previous structured ingredient list without another model call."""
