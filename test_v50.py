@@ -101,3 +101,22 @@ class Culinary50Tests(unittest.TestCase):
    c.generate(server.ollama,{'model':'mock'},server.CULINARY,[],'en',4,'mock','recipe using maqluba spice',{'spiceId':'maqluba-spice'})
    ids=m.call_args.args[1]['format']['properties']['ingredients']['items']['properties']['product_id']['enum']
    self.assertIn('maqluba-spice',ids)
+
+ def test_food_seasoning_id_confusion_arabic(self):
+  obj={'ingredients':[{'key':'chicken','name':'دجاج','product_id':'chicken-spices','amount':800,'unit':'g'}]}
+  normalized=c.normalize_catalog_rows(obj,server.CULINARY,'ar',set())
+  self.assertIsNone(normalized['ingredients'][0]['product_id'])
+  self.assertEqual(normalized['ingredients'][0]['amount'],800)
+  self.assertEqual(obj['ingredients'][0]['product_id'],'chicken-spices')
+ def test_unrequested_blend_is_not_silently_accepted(self):
+  obj={'ingredients':[{'key':'spice','name':'كبسة خشنة','product_id':'kabsa-coarse','amount':2,'unit':'tsp'}]}
+  with self.assertRaisesRegex(ValueError,'Unrequested commercial blend'):
+   c.normalize_catalog_rows(obj,server.CULINARY,'ar',set())
+ def test_safe_blend_label_normalization(self):
+  obj={'ingredients':[{'key':'spice','name':'Kabsa seasoning','product_id':'kabsa-coarse','amount':2,'unit':'tsp'}],
+       'steps':[{'text':'Add seasoning and stir.','uses':['spice']}]}
+  normalized=c.normalize_catalog_rows(obj,server.CULINARY,'en',{'kabsa-coarse'})
+  self.assertEqual(normalized['ingredients'][0]['unit'],'label')
+  self.assertIsNone(normalized['ingredients'][0]['amount'])
+  obj['steps'][0]['text']='Add 2 teaspoons of seasoning.'
+  self.assertEqual(c.normalize_catalog_rows(obj,server.CULINARY,'en',{'kabsa-coarse'})['ingredients'][0]['unit'],'tsp')
