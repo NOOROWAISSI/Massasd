@@ -180,6 +180,29 @@ def add_poultry_safety(obj,lang):
         steps[-1]['text']+=' '+note
     return {**obj,'steps':steps}
 
+def assign_ingredient_keys(obj):
+    """Own internal identifiers locally; preserve ingredient content and unique aliases."""
+    if not isinstance(obj,dict) or not isinstance(obj.get('ingredients'),list) or not isinstance(obj.get('steps'),list):return obj
+    if any(not isinstance(r,dict) for r in obj['ingredients']+obj['steps']):return obj
+    aliases={}
+    rows=[]
+    for i,original in enumerate(obj['ingredients'],1):
+        row=dict(original); key='ingredient_'+str(i)
+        for v in (row.get('key'),row.get('name'),row.get('product_id')):
+            if isinstance(v,str) and v.strip():aliases.setdefault(norm(v).strip(),set()).add(key)
+        row['key']=key;rows.append(row)
+    steps=[]
+    for original in obj['steps']:
+        st=dict(original); uses=st.get('uses')
+        matched=[]
+        if isinstance(uses,list):
+            for value in uses:
+                if isinstance(value,str):
+                    candidates=aliases.get(norm(value).strip(),set())
+                    if len(candidates)==1:matched.extend(candidates)
+        st['uses']=list(dict.fromkeys(matched));steps.append(st)
+    return {**obj,'ingredients':rows,'steps':steps}
+
 def reconcile_step_metadata(obj):
     """Step references are internal metadata, not the recipe shown to the user.
     Normalize reference aliases; never fabricate ingredients or cooking instructions.
@@ -310,7 +333,7 @@ def generate(ollama,payload,cat,refs,lang,n,review_model,q,ctx):
     needs_review=bool(has_diet or re.search(r'بدون|بلا|حساسي|استبدل|نباتي|حسب ذوقي|بصمة|without|allerg|vegan|vegetarian|substitut|instead|my taste|my dna|zonder|vegetar|vervang|mijn smaak',q,re.I))
     for i in range(2):
         try:
-            obj=add_poultry_safety(normalize_recipe_steps(normalize_catalog_rows(normalize_recipe_shape(json.loads(draft)),cat,lang,explicit_blends),lang),lang); obj=reconcile_step_metadata(normalize_recipe_units(obj,cat,lang)); rows,steps=validate(obj,cat,refs,lang,n,strict_metadata=False)
+            obj=add_poultry_safety(normalize_recipe_steps(normalize_catalog_rows(assign_ingredient_keys(normalize_recipe_shape(json.loads(draft))),cat,lang,explicit_blends),lang),lang); obj=reconcile_step_metadata(normalize_recipe_units(obj,cat,lang)); rows,steps=validate(obj,cat,refs,lang,n,strict_metadata=False)
             if i>0 or not needs_review:break
             feedback='Verify the requested dietary and customization constraints.'
             print('[RECIPE] Semantic review required by customization',flush=True)
