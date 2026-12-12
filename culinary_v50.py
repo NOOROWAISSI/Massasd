@@ -89,7 +89,10 @@ def generate(ollama,payload,cat,refs,lang,n,review_model,q,ctx):
             obj=json.loads(draft); rows,steps=validate(obj,cat,refs,lang,n)
             if i>0 or not needs_review:break
             feedback='Verify the requested dietary and customization constraints.'
-        except (ValueError,TypeError,AttributeError,KeyError) as e:feedback=str(e)
+            print('[RECIPE] Semantic review required by customization',flush=True)
+        except (ValueError,TypeError,AttributeError,KeyError) as e:
+            feedback=str(e)
+            print(f'[RECIPE] Validation failed: {feedback}',flush=True)
         if i==2:raise ValueError('Recipe validation failed: '+feedback)
         rev={**req,'model':review_model,'messages':[{'role':'system','content':instruction+'\nReview and correct the draft for culinary accuracy, realistic amounts, safety, sequence and user constraints. Return complete corrected JSON. '+feedback},{'role':'user','content':json.dumps({'question':q,'draft':draft},ensure_ascii=False)}]}
         draft=ollama('/api/chat',rev)['message']['content']
