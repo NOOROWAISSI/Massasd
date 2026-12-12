@@ -16,7 +16,7 @@ HTML, CSS and JavaScript frontend; Python backend; Ollama with Gemma 3 4B; JSON 
 
 ## Getting started (V52)
 
-Once the source import is complete, install Python and Ollama, then install the default model:
+Install Python 3.10+ and Ollama, then install the default model:
 
 ```bash
 ollama pull gemma3:4b
@@ -40,6 +40,6 @@ Model-dependent automated tests use simulated responses. Real-device speech, liv
 
 ## Repository status
 
-The V52 source import is pending. The `release/v52` branch is reserved for the initial import. Local cache, credentials, personal data and model weights must not be committed.
+The complete V52 source is imported. The `release/v52` branch is the stabilization baseline. Local cache, credentials, personal data and model weights must not be committed.
 
-This prototype is intended for local development; it is not a production hosting configuration.
+This prototype is intended for local development; it is not a production hosting configuration. See [release verification](docs/release-verification.md) for acceptance tests and deployment gates.
