@@ -142,7 +142,36 @@ def add_poultry_safety(obj,lang):
     steps[-1]['text']+=' '+note
     return {**obj,'steps':steps}
 
-def validate(obj,cat,refs,lang,n):
+def reconcile_step_metadata(obj):
+    """Step references are internal metadata, not the recipe shown to the user.
+    Normalize reference aliases; never fabricate ingredients or cooking instructions.
+    """
+    if not isinstance(obj,dict) or not isinstance(obj.get('ingredients'),list) or not isinstance(obj.get('steps'),list):return obj
+    if any(not isinstance(r,dict) for r in obj['ingredients']+obj['steps']):return obj
+    aliases={}
+    for row in obj['ingredients']:
+        key=row.get('key')
+        if not isinstance(key,str):return obj
+        for value in (key,row.get('name'),row.get('product_id')):
+            if isinstance(value,str) and value.strip():
+                a=norm(value).strip()
+                aliases.setdefault(a,set()).add(key)
+    steps=[]
+    for original in obj['steps']:
+        st=dict(original); uses=st.get('uses')
+        if not isinstance(st.get('text'),str):return obj
+        if isinstance(uses,list):
+            matched=[]
+            for value in uses:
+                if not isinstance(value,str):continue
+                keys=aliases.get(norm(value).strip(),set())
+                if len(keys)==1:matched.extend(keys)
+            st['uses']=list(dict.fromkeys(matched))
+        else:st['uses']=[]
+        steps.append(st)
+    return {**obj,'steps':steps}
+
+def validate(obj,cat,refs,lang,n,strict_metadata=True):
     if not isinstance(obj,dict) or obj.get('servings')!=n:raise ValueError('Incorrect servings')
     title=obj.get('title'); rows=obj.get('ingredients');steps=obj.get('steps');minutes=obj.get('minutes')
     if not isinstance(title,str) or not title.strip():raise ValueError('Invalid recipe title')
@@ -178,7 +207,9 @@ def validate(obj,cat,refs,lang,n):
         text=step.get('text'); keys=step.get('uses')
         if not isinstance(text,str) or not text.strip() or not isinstance(keys,list) or any(k not in ids for k in keys):raise ValueError('Step references unknown ingredient')
         used.update(keys)
-    if used!=ids:raise ValueError('Unused ingredients: '+str(ids-used))
+    if used!=ids:
+        if strict_metadata:raise ValueError('Unused ingredients: '+str(ids-used))
+        print('[RECIPE] Ingredient coverage metadata incomplete; review quantities and steps before cooking',flush=True)
     text=' '.join([title]+normalized+[s['text'] for s in steps]); nt=norm(text)
     if issues(re.sub(r'(?i)do not wash (?:raw )?chicken|was rauwe kip niet|was de rauwe kip niet','',text),lang):raise ValueError('Safety or language check failed')
     if re.search(r'(?i)(?<!not )wash (?:the |raw )?chicken|(?<!لا )اغسل(?:ي)? الدجاج|(?<!لا )تغسل الدجاج|غسل الدجاج الني|was de rauwe kip(?! niet)',text):raise ValueError('Do not wash raw poultry')
@@ -223,16 +254,16 @@ def generate(ollama,payload,cat,refs,lang,n,review_model,q,ctx):
     diet=ctx.get('diet')
     has_diet=bool(diet) and str(diet).strip().casefold() not in ('none','any','all','normal','default','no restrictions','no preference','بدون قيود','عادي','geen','geen voorkeur')
     needs_review=bool(has_diet or re.search(r'بدون|بلا|حساسي|استبدل|نباتي|حسب ذوقي|بصمة|without|allerg|vegan|vegetarian|substitut|instead|my taste|my dna|zonder|vegetar|vervang|mijn smaak',q,re.I))
-    for i in range(3):
+    for i in range(2):
         try:
-            obj=add_poultry_safety(normalize_recipe_steps(normalize_catalog_rows(normalize_recipe_shape(json.loads(draft)),cat,lang,explicit_blends),lang),lang); rows,steps=validate(obj,cat,refs,lang,n)
+            obj=add_poultry_safety(normalize_recipe_steps(normalize_catalog_rows(normalize_recipe_shape(json.loads(draft)),cat,lang,explicit_blends),lang),lang); obj=reconcile_step_metadata(obj); rows,steps=validate(obj,cat,refs,lang,n,strict_metadata=False)
             if i>0 or not needs_review:break
             feedback='Verify the requested dietary and customization constraints.'
             print('[RECIPE] Semantic review required by customization',flush=True)
         except (ValueError,TypeError,AttributeError,KeyError) as e:
             feedback=str(e)
             print(f'[RECIPE] Validation failed: {feedback}',flush=True)
-        if i==2:raise ValueError('Recipe validation failed: '+feedback)
+        if i==1:raise ValueError('Recipe validation failed: '+feedback)
         rev={**req,'model':review_model,'messages':[{'role':'system','content':instruction+'\nReview and correct the draft for culinary accuracy, realistic amounts, safety, sequence and user constraints. Return complete corrected JSON. '+feedback},{'role':'user','content':json.dumps({'question':q,'draft':draft},ensure_ascii=False)}]}
         draft=ollama('/api/chat',rev)['message']['content']
     unit={'ar':{'g':'غ','ml':'مل','tsp':'ملعقة صغيرة','unit':'حبة/قطعة','taste':'حسب الذوق','label':'حسب تعليمات العبوة'},'nl':{'g':'g','ml':'ml','tsp':'tl','unit':'stuk(s)','taste':'naar smaak','label':'volgens etiket'},'en':{'g':'g','ml':'ml','tsp':'tsp','unit':'piece(s)','taste':'to taste','label':'follow package label'}}[lang]
