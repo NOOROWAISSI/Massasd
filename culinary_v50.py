@@ -95,6 +95,20 @@ def normalize_catalog_rows(obj,cat,lang,allowed_blends):
             print('[RECIPE] Replaced unverified blend amount with package directions: '+p['id'],flush=True)
     return {**obj,'ingredients':rows}
 
+def add_poultry_safety(obj,lang):
+    """Supply a deterministic safety instruction rather than regenerate for omission."""
+    if not isinstance(obj,dict) or not isinstance(obj.get('steps'),list) or not isinstance(obj.get('ingredients'),list):return obj
+    names=[str(r.get('name','')) for r in obj['ingredients'] if isinstance(r,dict)]
+    poultry=any(re.search(r'دجاج|chicken|kip',norm(x)) for x in [str(obj.get('title',''))]+names)
+    if not poultry:return obj
+    steps=[dict(st) if isinstance(st,dict) else st for st in obj['steps']]
+    if not steps or not isinstance(steps[-1],dict) or not isinstance(steps[-1].get('text'),str):return obj
+    note={'ar':'قبل التقديم تأكد بميزان حرارة الطعام من وصول حرارة الدجاج الداخلية إلى 74°م على الأقل. إذا لم يصل إليها، واصل الطهي.',
+          'en':'Before serving, use a food thermometer to confirm the chicken reaches at least 74°C internally; continue cooking if needed.',
+          'nl':'Controleer vóór het serveren met een voedselthermometer of de kip vanbinnen minstens 74°C is; gaar zo nodig verder.'}[lang]
+    steps[-1]['text']+=' '+note
+    return {**obj,'steps':steps}
+
 def validate(obj,cat,refs,lang,n):
     if not isinstance(obj,dict) or obj.get('servings')!=n:raise ValueError('Incorrect servings')
     title=obj.get('title'); rows=obj.get('ingredients');steps=obj.get('steps');minutes=obj.get('minutes')
@@ -170,7 +184,7 @@ def generate(ollama,payload,cat,refs,lang,n,review_model,q,ctx):
     needs_review=bool(ctx.get('diet') or ctx.get('spiceId') or ctx.get('flavorDNA') or re.search(r'بدون|بلا|حساسي|استبدل|نباتي|without|allerg|vegan|vegetarian|substitut|instead|zonder|vegetar|vervang',q,re.I))
     for i in range(3):
         try:
-            obj=normalize_catalog_rows(normalize_recipe_shape(json.loads(draft)),cat,lang,explicit_blends); rows,steps=validate(obj,cat,refs,lang,n)
+            obj=add_poultry_safety(normalize_catalog_rows(normalize_recipe_shape(json.loads(draft)),cat,lang,explicit_blends),lang); rows,steps=validate(obj,cat,refs,lang,n)
             if i>0 or not needs_review:break
             feedback='Verify the requested dietary and customization constraints.'
             print('[RECIPE] Semantic review required by customization',flush=True)
