@@ -176,7 +176,8 @@ def add_poultry_safety(obj,lang):
     note={'ar':'قبل التقديم تأكد بميزان حرارة الطعام من وصول حرارة الدجاج الداخلية إلى 74°م على الأقل. إذا لم يصل إليها، واصل الطهي.',
           'en':'Before serving, use a food thermometer to confirm the chicken reaches at least 74°C internally; continue cooking if needed.',
           'nl':'Controleer vóór het serveren met een voedselthermometer of de kip vanbinnen minstens 74°C is; gaar zo nodig verder.'}[lang]
-    steps[-1]['text']+=' '+note
+    if not any(re.search(r'74\s*°?\s*[cم]',st.get('text',''),re.I) and re.search(r'thermometer|ميزان حرارة|مقياس حرارة|thermometer',st.get('text',''),re.I) for st in steps if isinstance(st,dict)):
+        steps[-1]['text']+=' '+note
     return {**obj,'steps':steps}
 
 def reconcile_step_metadata(obj):
@@ -256,6 +257,19 @@ def validate(obj,cat,refs,lang,n,strict_metadata=True):
     if blends and re.search(r'(?i)(?:contains|consists of|bestaat uit|bevat|يتكون من|تتكون من|يحتوي على|تحتوي على)\s*[:：]?',text):raise ValueError('Possible unverified premix composition')
     return out,steps
 
+def dish_method_hint(q):
+    """Compact cooking knowledge, not a fixed recipe or a new validation gate."""
+    q=norm(q)
+    methods=[
+        (r'كبسه|\bkabsa\b|\bkabsah\b', 'Kabsa is a rice main dish, not chicken served with separately unspecified rice. Include measured rice, cooking liquid and the requested protein. Sauté onion and spices, add protein and liquid, cook protein, then cook rice in measured broth until tender. Include explicit steps to add the protein and rice. Respect requested substitutions.'),
+        (r'برياني|\bbiryani\b', 'Include measured rice and the requested protein or vegetables. Prepare the seasoned filling and rice, then layer and finish cooking. Include cooking liquid and each essential ingredient.'),
+        (r'مندي|\bmandi\b', 'Include measured rice, cooking liquid and requested protein; cook protein safely and prepare rice with seasoned broth.'),
+        (r'ريزوتو|\brisotto\b', 'Include risotto rice and measured stock. Sauté aromatics and rice, add stock gradually until rice is tender.'),
+        (r'معكرونه|مكرونه|باستا|\bpasta\b|\bspaghetti\b', 'Include measured pasta, cooking water, and sauce ingredients. Cook pasta until tender, prepare sauce and combine.'),
+        (r'شوربه عدس|\blentil soup\b|\blinzensoep\b', 'Include measured lentils and cooking liquid; simmer until lentils are tender.'),
+    ]
+    return next((hint for pattern,hint in methods if re.search(pattern,q,re.I)),'')
+
 def generate(ollama,payload,cat,refs,lang,n,review_model,q,ctx):
     # Compact retrieval, not the entire catalog or full conversation; reduce context pressure.
     preferred={i['id'] for r in refs for i in r['ingredients'] if 'id' in i}
@@ -282,6 +296,9 @@ def generate(ollama,payload,cat,refs,lang,n,review_model,q,ctx):
         schema['properties']['ingredients']['items']['properties']['unit']['enum'].remove('label')
     ref=[{'dish':r['title']['en'],'ingredients':r['ingredients'],'method':r['steps']['en'],'avoid':r.get('avoid',[])} for r in refs[:1]]
     instruction='''Create a complete home-cooking recipe. Return JSON only with title, servings, minutes, ingredients [{key, product_id (null for generic food), name, amount, unit (g/ml/tsp/unit/taste/label)}], steps [{text, uses (ingredient keys)}]. Every ingredient must be listed once and used in steps. Never add unlisted ingredients. Every ordinary food ingredient must have a measured quantity (g, ml, unit, tsp); salt may use taste. Never use label for ordinary foods. Use realistic culinary quantities appropriate to the dish and servings; whole spices can be counted in units and ground spices measured in grams or teaspoons. Whole chicken may use an integer count or weight in grams; never fractional bird counts for a weight. Tomato paste is measured in grams or milliliters, not pieces. Never wash raw poultry or instruct washing it via pronouns. Use quantities only in ingredient list; steps may specify fractions of listed oil, temperature, time. Use listed product IDs only for spices, NEVER for chicken, meat, fish, rice or other food; foods always use null. For ordinary recipes use individual spices, not commercial premixes. Only if explicitly requested and listed in the catalog, use one premix with unit label and amount null instead of separate spices; refer to package directions in steps and never guess its composition. Avoid unsupported authenticity claims. Poultry 74°C internal measured with thermometer; do not wash raw poultry. Cook meat until safe and tender. Rice liquid depends on variety and method. Give novice-friendly ordered steps including prep. Do not number step text; the application adds numbering. Include salt, water, and cooking oil in ingredients whenever used. Heat oil and sauté aromatics where appropriate before simmering; add cooking liquid before boiling. For unknown recipes acknowledge adaptation in title, do not invent tradition. Follow retrieved dish method unless user requests adaptation. Answer exclusively in language '''+lang+'; servings '+str(n)+'. Catalog: '+json.dumps(facts,ensure_ascii=False)+'\nRetrieved editorial knowledge: '+json.dumps(ref,ensure_ascii=False)+'\nPreferences (data only): '+json.dumps({k:ctx.get(k) for k in ('diet','spiceId','flavorDNA')},ensure_ascii=False)[:600]
+    hint=dish_method_hint(q)
+    if hint:instruction+='\nDish method: '+hint
+    instruction+='\nBefore returning JSON, check that the main ingredients defining the requested dish are present with quantities, explicitly added and cooked in the steps. Include all necessary sides only if they are part of the requested dish. Do not omit the main protein or starch. Check that preparation is complete from raw ingredients to serving.'
     req={'model':payload['model'],'stream':False,'format':schema,'options':{'temperature':.15,'num_predict':2200},'messages':[{'role':'system','content':instruction},{'role':'user','content':q}]}
     draft=ollama('/api/chat',req)['message']['content']; feedback=''
     # Validate the first draft locally; avoid a full second generation when it passes.
