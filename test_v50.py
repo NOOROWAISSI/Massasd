@@ -30,9 +30,9 @@ class Culinary50Tests(unittest.TestCase):
    with self.assertRaises(ValueError):c.validate(bad,server.CULINARY,[],'en',4)
  def test_reviewer(self):
   good=self.sample();bad=copy.deepcopy(good);bad['ingredients'][2]['amount']=-1
-  with patch.object(server,'ollama',side_effect=[{'message':{'content':json.dumps(bad)}},{'message':{'content':json.dumps(bad)}},{'message':{'content':json.dumps(good)}}]) as m:
+  with patch.object(server,'ollama',side_effect=[{'message':{'content':json.dumps(bad)}},{'message':{'content':json.dumps(good)}}]) as m:
    answer=c.generate(server.ollama,{'model':'mock'},server.CULINARY,[],'en',4,'mock','recipe for potatoes',{})
-   self.assertIn('Sweet paprika: 1 tsp',answer);self.assertEqual(m.call_count,3)
+   self.assertIn('Sweet paprika: 1 tsp',answer);self.assertEqual(m.call_count,2)
  def test_api_ar(self):
   http=server.ThreadingHTTPServer(('127.0.0.1',0),server.Handler);threading.Thread(target=http.serve_forever,daemon=True).start()
   try:
@@ -181,3 +181,19 @@ class Culinary50Tests(unittest.TestCase):
   with patch.object(server,'ollama',return_value={'message':{'content':json.dumps(obj)}}) as m:
    answer=c.generate(server.ollama,{'model':'mock'},server.CULINARY,[],'en',4,'mock','chicken recipe',{})
    self.assertIn('Pat the poultry dry',answer);self.assertNotIn('running water',answer);self.assertEqual(m.call_count,1)
+
+ def test_count_unit_repairs_are_disclosed(self):
+  obj={'ingredients':[{'name':'دجاجة كاملة','product_id':None,'amount':1.2,'unit':'unit'},{'name':'معجون طماطم','product_id':None,'amount':3,'unit':'unit'},{'name':'قرنفل ناعم','product_id':'clove','amount':3,'unit':'unit'}]}
+  rows=c.normalize_recipe_units(obj,server.CULINARY,'ar')['ingredients']
+  self.assertEqual((rows[0]['amount'],rows[0]['unit']),(1200,'g'))
+  self.assertEqual(rows[1]['unit'],'tbsp')
+  self.assertEqual(rows[2]['unit'],'whole_clove_equiv')
+  self.assertTrue(all(r['estimated_unit'] for r in rows))
+ def test_arabic_poultry_pronoun_washing_is_removed(self):
+  obj=self.sample();obj['title']='دجاج';obj['ingredients'][0]['name']='دجاج'
+  obj['steps'][0]['text']='قطعي الدجاجة. ثم اغسليها جيدًا بالماء البارد، وتجفيفها بمنشفة نظيفة. لا حاجة لغسل الدجاج.'
+  result=c.add_poultry_safety(obj,'ar')['steps'][0]['text']
+  self.assertNotIn('اغسليها',result)
+  self.assertNotIn('لا حاجة',result)
+  self.assertIn('قطعي الدجاجة',result)
+  self.assertIn('دون غسله',result)
