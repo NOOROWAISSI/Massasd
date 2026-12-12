@@ -25,11 +25,11 @@ class Culinary50Tests(unittest.TestCase):
    if mutation=='duplicate':bad['ingredients'].append(bad['ingredients'][0])
    if mutation=='unknown':bad['ingredients'][2]['product_id']='fake'
    if mutation=='unused':bad['steps'][1]['uses']=['oil']
-   if mutation=='large':bad['ingredients'][2]['amount']=20
+   if mutation=='large':bad['ingredients'][2]['amount']=10001
    if mutation=='premix':bad['ingredients'][2]['product_id']='maqluba-spice'
    with self.assertRaises(ValueError):c.validate(bad,server.CULINARY,[],'en',4)
  def test_reviewer(self):
-  good=self.sample();bad=copy.deepcopy(good);bad['ingredients'][2]['amount']=50
+  good=self.sample();bad=copy.deepcopy(good);bad['ingredients'][2]['amount']=-1
   with patch.object(server,'ollama',side_effect=[{'message':{'content':json.dumps(bad)}},{'message':{'content':json.dumps(bad)}},{'message':{'content':json.dumps(good)}}]) as m:
    answer=c.generate(server.ollama,{'model':'mock'},server.CULINARY,[],'en',4,'mock','recipe for potatoes',{})
    self.assertIn('Sweet paprika: 1 tsp',answer);self.assertEqual(m.call_count,3)
@@ -120,3 +120,10 @@ class Culinary50Tests(unittest.TestCase):
   self.assertIsNone(normalized['ingredients'][0]['amount'])
   obj['steps'][0]['text']='Add 2 teaspoons of seasoning.'
   self.assertEqual(c.normalize_catalog_rows(obj,server.CULINARY,'en',{'kabsa-coarse'})['ingredients'][0]['unit'],'tsp')
+
+ def test_realistic_spice_units_and_advisory_do_not_retry(self):
+  for amount,unit in [(5,'tsp'),(8,'g'),(4,'unit'),(None,'taste')]:
+   good=self.sample();good['ingredients'][2].update(amount=amount,unit=unit)
+   with patch.object(server,'ollama',return_value={'message':{'content':json.dumps(good)}}) as m:
+    c.generate(server.ollama,{'model':'mock'},server.CULINARY,[],'en',4,'mock','recipe for potatoes',{})
+    self.assertEqual(m.call_count,1)
