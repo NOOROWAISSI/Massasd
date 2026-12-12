@@ -124,6 +124,9 @@ class Handler(SimpleHTTPRequestHandler):
             # All chat requests go to Ollama; no canned recipe bypass.
             language_rule='Arabic only. أجب بالعربية الفصحى الواضحة، واستخدم أسماء البهارات بالعربية.' if lang=='ar' else 'English only. Never answer in Dutch, even if previous turns are Dutch.' if lang=='en' else 'Nederlands uitsluitend. Antwoord niet in het Engels, ook als eerdere berichten Engels zijn.'
             question=clean[-1]['content']
+            resized=culinary50.resize_previous_recipe(clean,lang)
+            if resized and not ctx.get('diet') and not ctx.get('spiceId'):
+                return self.reply(200,{'answer':resized,'model':MODEL,'language':lang,'source':'local-serving-scale','intent':'recipe','cache':'bypass'})
             kind=('blend' if lang!='ar' and blend_intent(question) else culinary50.classify(question,lang))
             refs=culinary50.retrieve(question)
             if kind=='recipe' and not refs and len(clean)>1:
