@@ -146,3 +146,21 @@ class Culinary50Tests(unittest.TestCase):
   with patch.object(server,'ollama',return_value={'message':{'content':json.dumps(good)}}) as m:
    c.generate(server.ollama,{'model':'mock'},server.CULINARY,[],'en',4,'mock','recipe for potatoes',{'diet':'none','flavorDNA':{'heat':'balanced'},'spiceId':''})
    self.assertEqual(m.call_count,1)
+
+ def test_ordinary_food_cannot_use_package_label(self):
+  bad=self.sample();bad['ingredients'][0].update(amount=None,unit='label')
+  with self.assertRaisesRegex(ValueError,'Package label unit'):
+   c.validate(bad,server.CULINARY,[],'en',4)
+ def test_normal_recipe_schema_excludes_package_unit(self):
+  with patch.object(server,'ollama',return_value={'message':{'content':json.dumps(self.sample())}}) as m:
+   c.generate(server.ollama,{'model':'mock'},server.CULINARY,[],'en',4,'mock','recipe for potatoes',{})
+   units=m.call_args.args[1]['format']['properties']['ingredients']['items']['properties']['unit']['enum']
+   self.assertNotIn('label',units)
+   self.assertEqual(m.call_count,1)
+ def test_numbering_and_explicit_salt_reference_are_normalized(self):
+  obj=self.sample();obj['steps'][1]['text']='2. 2. Coat with oil and paprika; add salt to taste.'
+  fixed=c.normalize_recipe_steps(obj,'en')
+  self.assertTrue(fixed['steps'][1]['text'].startswith('Coat'))
+  self.assertIn('salt',fixed['steps'][1]['uses'])
+  self.assertEqual(fixed['ingredients'][-1]['unit'],'taste')
+  self.assertEqual(len(c.validate(fixed,server.CULINARY,[],'en',4)[0]),4)
