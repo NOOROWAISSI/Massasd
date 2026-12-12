@@ -1,4 +1,4 @@
-import json, os, urllib.request, urllib.error, hashlib, threading
+import json, os, urllib.request, urllib.error, hashlib, threading, time
 from urllib.parse import urlsplit, parse_qs
 from smart_cache_v52 import PersistentCache, public_recipe, public_blend, public_advice, public_chat_blends
 from load_guard_v52 import ModelGuard, BoundedHTTPServer, BusyError, DeadlineError
@@ -41,7 +41,15 @@ def ollama(path, payload=None):
     req=urllib.request.Request(BASE+path, data=json.dumps(payload).encode() if payload is not None else None, headers={'Content-Type':'application/json'})
     # Hold a model slot for the entire generation/review pipeline, not each subcall.
     timeout=min(180,GUARD.acquire()) if payload else 3
-    with urllib.request.urlopen(req,timeout=timeout) as r:return json.load(r)
+    started=time.monotonic()
+    if payload:print(f'[AI] START {payload.get("model")} tokens={payload.get("options",{}).get("num_predict")} timeout={timeout:.0f}s',flush=True)
+    try:
+        with urllib.request.urlopen(req,timeout=timeout) as r:result=json.load(r)
+        if payload:print(f'[AI] DONE {time.monotonic()-started:.1f}s prompt_tokens={result.get("prompt_eval_count")} generated_tokens={result.get("eval_count")}',flush=True)
+        return result
+    except Exception:
+        if payload:print(f'[AI] FAILED after {time.monotonic()-started:.1f}s',flush=True)
+        raise
 class Handler(SimpleHTTPRequestHandler):
     def end_headers(self):
         path=urlsplit(self.path)
