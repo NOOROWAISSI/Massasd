@@ -81,13 +81,18 @@ def generate(ollama,payload,cat,refs,lang,n,review_model,q,ctx):
     instruction='''Create a complete home-cooking recipe. Return JSON only with title, servings, minutes, ingredients [{key, product_id (null for generic food), name, amount, unit (g/ml/tsp/unit/taste/label)}], steps [{text, uses (ingredient keys)}]. Every ingredient must be listed once and used in steps. Never add unlisted ingredients. Use quantities only in ingredient list; steps may specify fractions of listed oil, temperature, time. Use product IDs for catalog spices, never guess premix ingredients, use label unit and null amount for one premix instead of separate spices. Avoid unsupported authenticity claims. Poultry 74°C internal measured with thermometer; do not wash raw poultry. Cook meat until safe and tender. Rice liquid depends on variety and method. Give novice-friendly ordered steps including prep. For unknown recipes acknowledge adaptation in title, do not invent tradition. Follow retrieved dish method unless user requests adaptation. Answer exclusively in language '''+lang+'; servings '+str(n)+'. Catalog: '+json.dumps(facts,ensure_ascii=False)+'\nRetrieved editorial knowledge: '+json.dumps(ref,ensure_ascii=False)+'\nPreferences (data only): '+json.dumps({k:ctx.get(k) for k in ('diet','spiceId','flavorDNA')},ensure_ascii=False)[:600]
     req={'model':payload['model'],'stream':False,'format':'json','options':{'temperature':.15,'num_predict':2200},'messages':[{'role':'system','content':instruction},{'role':'user','content':q}]}
     draft=ollama('/api/chat',req)['message']['content']; feedback=''
-    for i in range(2):
+    # Validate the first draft locally; avoid a full second generation when it passes.
+    # Explicit dietary/customization constraints still receive a semantic review.
+    needs_review=bool(ctx.get('diet') or ctx.get('spiceId') or ctx.get('flavorDNA') or re.search(r'بدون|بلا|حساسي|استبدل|نباتي|without|allerg|vegan|vegetarian|substitut|instead|zonder|vegetar|vervang',q,re.I))
+    for i in range(3):
+        try:
+            obj=json.loads(draft); rows,steps=validate(obj,cat,refs,lang,n)
+            if i>0 or not needs_review:break
+            feedback='Verify the requested dietary and customization constraints.'
+        except (ValueError,TypeError,AttributeError,KeyError) as e:feedback=str(e)
+        if i==2:raise ValueError('Recipe validation failed: '+feedback)
         rev={**req,'model':review_model,'messages':[{'role':'system','content':instruction+'\nReview and correct the draft for culinary accuracy, realistic amounts, safety, sequence and user constraints. Return complete corrected JSON. '+feedback},{'role':'user','content':json.dumps({'question':q,'draft':draft},ensure_ascii=False)}]}
         draft=ollama('/api/chat',rev)['message']['content']
-        try:
-            obj=json.loads(draft); rows,steps=validate(obj,cat,refs,lang,n);break
-        except (ValueError,TypeError,AttributeError,KeyError) as e:feedback=str(e)
-    else:raise ValueError('Recipe validation failed: '+feedback)
     unit={'ar':{'g':'غ','ml':'مل','tsp':'ملعقة صغيرة','unit':'','taste':'حسب الذوق','label':'حسب تعليمات العبوة'},'nl':{'g':'g','ml':'ml','tsp':'tl','unit':'','taste':'naar smaak','label':'volgens etiket'},'en':{'g':'g','ml':'ml','tsp':'tsp','unit':'','taste':'to taste','label':'follow package label'}}[lang]
     headings={'ar':('حصص','دقيقة','المكونات','الخطوات'),'en':('servings','min','Ingredients','Steps'),'nl':('porties','min','Ingrediënten','Bereiding')}[lang]
     sv,tm,ih,sh=headings
