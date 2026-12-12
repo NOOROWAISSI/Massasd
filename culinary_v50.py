@@ -181,7 +181,11 @@ def generate(ollama,payload,cat,refs,lang,n,review_model,q,ctx):
     draft=ollama('/api/chat',req)['message']['content']; feedback=''
     # Validate the first draft locally; avoid a full second generation when it passes.
     # Explicit dietary/customization constraints still receive a semantic review.
-    needs_review=bool(ctx.get('diet') or ctx.get('spiceId') or ctx.get('flavorDNA') or re.search(r'بدون|بلا|حساسي|استبدل|نباتي|without|allerg|vegan|vegetarian|substitut|instead|zonder|vegetar|vervang',q,re.I))
+    # Default UI values are not explicit customization. Only review actual
+    # dietary restrictions or user-requested adaptations.
+    diet=ctx.get('diet')
+    has_diet=bool(diet) and str(diet).strip().casefold() not in ('none','any','all','normal','default','no restrictions','no preference','بدون قيود','عادي','geen','geen voorkeur')
+    needs_review=bool(has_diet or re.search(r'بدون|بلا|حساسي|استبدل|نباتي|حسب ذوقي|بصمة|without|allerg|vegan|vegetarian|substitut|instead|my taste|my dna|zonder|vegetar|vervang|mijn smaak',q,re.I))
     for i in range(3):
         try:
             obj=add_poultry_safety(normalize_catalog_rows(normalize_recipe_shape(json.loads(draft)),cat,lang,explicit_blends),lang); rows,steps=validate(obj,cat,refs,lang,n)
