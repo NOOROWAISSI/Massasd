@@ -147,7 +147,7 @@ def validate(obj,cat,refs,lang,n):
     text=' '.join([title]+normalized+[s['text'] for s in steps]); nt=norm(text)
     if issues(re.sub(r'(?i)do not wash (?:raw )?chicken|was rauwe kip niet|was de rauwe kip niet','',text),lang):raise ValueError('Safety or language check failed')
     if re.search(r'(?i)(?<!not )wash (?:the |raw )?chicken|(?<!لا )اغسل(?:ي)? الدجاج|(?<!لا )تغسل الدجاج|غسل الدجاج الني|was de rauwe kip(?! niet)',text):raise ValueError('Do not wash raw poultry')
-    if any(x in nt for x in ('دجاج','chicken','kip')) and not re.search(r'74\s*°?\s*[cم]|74\s*درج',text):raise ValueError('Poultry requires thermometer target 74 C')
+    if any(x in nt for x in ('دجاج','chicken','kip')) and not re.search(r'74\s*°?\s*[cم]|74\s*درج',text,re.I):raise ValueError('Poultry requires thermometer target 74 C')
     for ref in refs:
         if any(x in nt for x in map(norm,ref.get('avoid',[]))):raise ValueError('Reference conflict: '+ref['title']['en'])
     if blends and re.search(r'(?i)(?:contains|consists of|bestaat uit|bevat|يتكون من|تتكون من|يحتوي على|تحتوي على)\s*[:：]?',text):raise ValueError('Possible unverified premix composition')
