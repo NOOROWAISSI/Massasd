@@ -164,3 +164,20 @@ class Culinary50Tests(unittest.TestCase):
   self.assertIn('salt',fixed['steps'][1]['uses'])
   self.assertEqual(fixed['ingredients'][-1]['unit'],'taste')
   self.assertEqual(len(c.validate(fixed,server.CULINARY,[],'en',4)[0]),4)
+
+ def test_poultry_washing_is_repaired_before_validation(self):
+  for lang,title,name,step in [
+      ('en','Chicken recipe','Chicken','Wash the raw chicken under running water. Cut into pieces.'),
+      ('ar','دجاج','دجاج','اغسلي الدجاجة بالماء. قطعيها إلى قطع.'),
+      ('nl','Kip','Kip','Was de rauwe kip onder stromend water. Snijd in stukken.')]:
+   obj=self.sample();obj['title']=title;obj['ingredients'][0]['name']=name
+   obj['steps'][0]['text']=step
+   fixed=c.add_poultry_safety(obj,lang)
+   self.assertNotEqual(fixed['steps'][0]['text'],step)
+   self.assertRegex(fixed['steps'][-1]['text'],r'74°[Cم]')
+  obj=self.sample();obj['title']='Chicken recipe';obj['ingredients'][0]['name']='Chicken'
+  obj['steps'][0]['text']='Wash the raw chicken under running water. Cut into pieces.'
+  obj['steps'][2]['text']='Roast the chicken until cooked.'
+  with patch.object(server,'ollama',return_value={'message':{'content':json.dumps(obj)}}) as m:
+   answer=c.generate(server.ollama,{'model':'mock'},server.CULINARY,[],'en',4,'mock','chicken recipe',{})
+   self.assertIn('Pat the poultry dry',answer);self.assertNotIn('running water',answer);self.assertEqual(m.call_count,1)
