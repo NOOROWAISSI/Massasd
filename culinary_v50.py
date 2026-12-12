@@ -92,3 +92,31 @@ def generate(ollama,payload,cat,refs,lang,n,review_model,q,ctx):
     headings={'ar':('حصص','دقيقة','المكونات','الخطوات'),'en':('servings','min','Ingredients','Steps'),'nl':('porties','min','Ingrediënten','Bereiding')}[lang]
     sv,tm,ih,sh=headings
     return f"## {obj['title']}\n{n} {sv} · {obj['minutes']} {tm}\n\n### {ih}\n"+'\n'.join(f'- {name}: '+(f'{a:g} ' if u not in ('taste','label') else '')+unit[u] for _,name,a,u in rows)+f'\n\n### {sh}\n'+'\n'.join(f"{i+1}. {s['text']}" for i,s in enumerate(steps))
+
+def resize_previous_recipe(messages,lang):
+    """Scale the previous structured ingredient list without another model call."""
+    if len(messages)<3 or messages[-2]['role']!='assistant':return None
+    q=norm(messages[-1]['content']).translate(str.maketrans('٠١٢٣٤٥٦٧٨٩','0123456789'))
+    # Only explicit serving-only requests; do not silently ignore other constraints.
+    patterns={'ar':r'(?:بدي\s+)?(?:اعملها|اعمل الوصفه|اخليها|خليها|عدل|عدلي|اضبط)\s*(?:المقادير\s*)?ل?\s*(\d+|ثمانيه|ثمان|سته|ست|اربعه|اربع|عشره|عشر|اثنين|شخصين)\s*(?:اشخاص|شخص|حصص)?(?:\s*بدل\s*(?:\d+|اربعه|اربع|سته|ست|ثمانيه|ثمان|اثنين))?\s*[,،]?\s*(?:عدلي المقادير|عدل المقادير)?[.!؟]?', 'en':r'(?:scale|adjust|make)(?:\s+(?:it|the recipe|the quantities))?\s+(?:for|to)\s+(\d+)\s*(?:people|servings)(?:\s+instead of\s+\d+)?[.!?]?', 'nl':r'(?:maak|pas)(?:\s+(?:het|dit|recept|de hoeveelheden))?\s+(?:voor|naar)\s+(\d+)\s*(?:personen|porties)(?:\s+in plaats van\s+\d+)?[.!?]?'}
+    m=re.fullmatch(patterns[lang],q.strip(),re.I)
+    if not m:return None
+    nums={'ثمانيه':8,'ثمان':8,'سته':6,'ست':6,'اربعه':4,'اربع':4,'عشره':10,'عشر':10,'اثنين':2,'شخصين':2}
+    token=m.group(1); target=int(token) if token.isdigit() else nums.get(token,0)
+    if not 1<=target<=20:return None
+    previous=messages[-2]['content']
+    sv,ih,sh,note={'ar':('حصص','المكونات','الخطوات','الكميات معدلة من وصفتك السابقة. لا تضاعف الحرارة أو مدة الطبخ؛ أضف الملح تدريجياً واضبط السائل حسب نوع الأرز.'),'en':('servings','Ingredients','Steps','Quantities scaled from your previous recipe. Do not multiply temperature or cooking time; adjust salt and liquid as needed.'),'nl':('porties','Ingrediënten','Bereiding','Hoeveelheden aangepast uit je vorige recept. Verdubbel temperatuur of kooktijd niet; pas zout en vocht zo nodig aan.')}[lang]
+    old=re.search(r'(?m)^(\d+)\s+'+sv+r'\s*·',previous)
+    section=re.search(r'(?ms)^### '+ih+r'\s*\n(.*?)\n### '+sh+r'\s*$',previous)
+    if not old or not section or not 1<=int(old.group(1))<=20:return None
+    rows=[]
+    for line in section.group(1).strip().splitlines():
+        match=re.fullmatch(r'(- .+?: )(\d+(?:\.\d+)?)(.*)',line)
+        if match:
+            amount=float(match.group(2))*target/int(old.group(1))
+            rows.append(match.group(1)+f'{amount:.4g}'+match.group(3))
+        elif re.fullmatch(r'- .+?: (?:حسب الذوق|حسب تعليمات العبوة|to taste|follow package label|naar smaak|volgens etiket)',line):rows.append(line)
+        else:return None
+    if not rows:return None
+    title=previous.splitlines()[0]
+    return title+'\n'+str(target)+' '+sv+' ·\n\n### '+ih+'\n'+'\n'.join(rows)+'\n\n'+note
