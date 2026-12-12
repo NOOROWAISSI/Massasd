@@ -41,3 +41,22 @@ class Culinary50Tests(unittest.TestCase):
     with urllib.request.urlopen(req) as f: result=json.load(f)
    self.assertEqual(result['source'],'editorial-reference-v50');self.assertIn('مقلوبة الدجاج',result['answer'])
   finally:http.shutdown();http.server_close()
+
+ def test_serving_followup_without_model(self):
+  previous=c.reference_answer(c.KB[0],'مقلوبة',{},'ar',server.CULINARY)
+  messages=[{'role':'user','content':'كيف اعمل مقلوبة؟'},{'role':'assistant','content':previous},{'role':'user','content':'بدي أعملها لثمانية أشخاص بدل أربعة، عدلي المقادير.'}]
+  result=c.resize_previous_recipe(messages,'ar')
+  self.assertIsNotNone(result);self.assertIn('8 حصص',result);self.assertIn('800 غ',result)
+  http=server.ThreadingHTTPServer(('127.0.0.1',0),server.Handler);threading.Thread(target=http.serve_forever,daemon=True).start()
+  try:
+   req=urllib.request.Request(f'http://127.0.0.1:{http.server_port}/api/chat',data=json.dumps({'messages':messages,'context':{'language':'ar','servings':4}}).encode(),headers={'Content-Type':'application/json'})
+   with patch.object(server,'ollama',side_effect=AssertionError('Scaling should not call model')):
+    with urllib.request.urlopen(req) as response: result=json.load(response)
+   self.assertEqual(result['source'],'local-serving-scale')
+  finally:http.shutdown();http.server_close()
+ def test_serving_followup_does_not_ignore_constraints(self):
+  previous=c.reference_answer(c.KB[0],'maqluba',{},'en',server.CULINARY)
+  messages=[{'role':'user','content':'maqluba recipe'},{'role':'assistant','content':previous},{'role':'user','content':'Make it for 8 people without eggplant'}]
+  self.assertIsNone(c.resize_previous_recipe(messages,'en'))
+  messages[-1]['content']='Make it for 8 people'
+  self.assertIn('8 servings',c.resize_previous_recipe(messages,'en'))
