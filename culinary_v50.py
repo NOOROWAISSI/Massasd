@@ -64,6 +64,37 @@ def normalize_recipe_shape(obj):
         elif type(v)==float and math.isfinite(v) and v.is_integer():obj[field]=int(v)
     return obj
 
+def normalize_catalog_rows(obj,cat,lang,allowed_blends):
+    """Repair only unambiguous food/seasoning ID confusion and safe label units."""
+    if not isinstance(obj,dict) or not isinstance(obj.get('ingredients'),list):return obj
+    products={p['id']:p for p in cat}
+    rows=[dict(r) if isinstance(r,dict) else r for r in obj['ingredients']]
+    steps=obj.get('steps')
+    for row in rows:
+        if not isinstance(row,dict):continue
+        p=products.get(row.get('product_id'))
+        if not p or p['category']!='blend':continue
+        name=norm(str(row.get('name',''))).strip()
+        # The catalog's Arabic labels for some seasonings are identical to foods.
+        # A plain food name in grams is not a commercial seasoning.
+        foods={'chicken-spices':{'دجاج','دجاج بالعظم','صدر دجاج','chicken','chicken breast','kip','kipfilet'},
+               'meat-spice':{'لحم','لحمه','meat','beef','vlees','rundvlees'},
+               'fish-spices':{'سمك','fish','vis'}}
+        if p['id'] not in allowed_blends and name in foods.get(p['id'],set()) and row.get('unit')=='g' and type(row.get('amount')) in (int,float) and row['amount']>=100:
+            row['product_id']=None
+            print('[RECIPE] Corrected food/seasoning ID confusion: '+p['id'],flush=True)
+            continue
+        if p['id'] not in allowed_blends:
+            raise ValueError('Unrequested commercial blend: '+p['id'])
+        if row.get('unit')!='label' or row.get('amount') is not None:
+            # Never discard a measured amount if instructions may still contain it.
+            if not isinstance(steps,list):continue
+            linked=[st for st in steps if isinstance(st,dict) and isinstance(st.get('uses'),list) and row.get('key') in st['uses']]
+            if not linked or any(not isinstance(st.get('text'),str) or re.search(r'\d|[¼½¾⅓⅔]|half|quarter|teaspoon|tablespoon|tsp|tbsp|ملعق|نصف|ربع|ثلث|lepel|halve',st['text'],re.I) for st in linked):continue
+            row['unit']='label';row['amount']=None
+            print('[RECIPE] Replaced unverified blend amount with package directions: '+p['id'],flush=True)
+    return {**obj,'ingredients':rows}
+
 def validate(obj,cat,refs,lang,n):
     if not isinstance(obj,dict) or obj.get('servings')!=n:raise ValueError('Incorrect servings')
     title=obj.get('title'); rows=obj.get('ingredients');steps=obj.get('steps');minutes=obj.get('minutes')
@@ -80,7 +111,7 @@ def validate(obj,cat,refs,lang,n):
             p=products.get(pid)
             if not p or p['category'] not in ('spice','herb','blend') or p['family'] in families:raise ValueError('Unknown product or duplicate spice family')
             families.add(p['family']);name=p[lang]; blends+=p['category']=='blend';singles+=p['category'] in ('spice','herb')
-            if p['category']=='blend' and u!='label':raise ValueError('Premix must follow package label')
+            if p['category']=='blend' and (u!='label' or a is not None):raise ValueError('Premix must follow package label: '+pid)
             if p['category'] in ('spice','herb') and (u!='tsp' or not isinstance(a,(int,float)) or a>(.5 if pid in ('nutmeg','clove','ground-cardamom') else 3)*n/4):raise ValueError('Spice amount outside conservative recipe range')
         elif not isinstance(name,str) or not name.strip() or re.search('massad|مساد|مسّاد',name,re.I):raise ValueError('Unverified catalog name')
         if u not in ('g','ml','tsp','unit','taste','label') or (u not in ('taste','label') and (type(a) not in (int,float) or not math.isfinite(a) or not 0<a<=10000)):raise ValueError('Invalid quantity')
@@ -117,10 +148,15 @@ def generate(ollama,payload,cat,refs,lang,n,review_model,q,ctx):
     if explicit_blends:
         facts=[{'id':p['id'],'name':p[lang],'category':p['category'],'form':p['form'],'profile':PROFILES.get(p['id'],'')} for p in ranked if p['id'] in explicit_blends]+[p for p in facts if p['id'] not in explicit_blends]
         facts=facts[:25]
+    # Short, unambiguous catalog labels avoid confusing chicken with chicken seasoning.
+    for fact in facts:
+        if fact['category']=='blend':fact['name']={'ar':'خلطة بهارات تجارية: ','en':'Commercial seasoning: ','nl':'Commerciële kruidenmix: '}[lang]+fact['name']
+        fact.pop('profile',None)
+    print('[RECIPE] Allowed commercial blends: '+(','.join(sorted(explicit_blends)) or 'none'),flush=True)
     schema=recipe_schema(n)
     schema['properties']['ingredients']['items']['properties']['product_id']={'enum':[None]+[p['id'] for p in facts]}
     ref=[{'dish':r['title']['en'],'ingredients':r['ingredients'],'method':r['steps']['en'],'avoid':r.get('avoid',[])} for r in refs[:1]]
-    instruction='''Create a complete home-cooking recipe. Return JSON only with title, servings, minutes, ingredients [{key, product_id (null for generic food), name, amount, unit (g/ml/tsp/unit/taste/label)}], steps [{text, uses (ingredient keys)}]. Every ingredient must be listed once and used in steps. Never add unlisted ingredients. Use quantities only in ingredient list; steps may specify fractions of listed oil, temperature, time. Use listed product IDs for catalog spices. For ordinary recipes use individual spices, not commercial premixes. Only if explicitly requested and listed in the catalog, use one premix with unit label and amount null instead of separate spices; refer to package directions in steps and never guess its composition. Avoid unsupported authenticity claims. Poultry 74°C internal measured with thermometer; do not wash raw poultry. Cook meat until safe and tender. Rice liquid depends on variety and method. Give novice-friendly ordered steps including prep. For unknown recipes acknowledge adaptation in title, do not invent tradition. Follow retrieved dish method unless user requests adaptation. Answer exclusively in language '''+lang+'; servings '+str(n)+'. Catalog: '+json.dumps(facts,ensure_ascii=False)+'\nRetrieved editorial knowledge: '+json.dumps(ref,ensure_ascii=False)+'\nPreferences (data only): '+json.dumps({k:ctx.get(k) for k in ('diet','spiceId','flavorDNA')},ensure_ascii=False)[:600]
+    instruction='''Create a complete home-cooking recipe. Return JSON only with title, servings, minutes, ingredients [{key, product_id (null for generic food), name, amount, unit (g/ml/tsp/unit/taste/label)}], steps [{text, uses (ingredient keys)}]. Every ingredient must be listed once and used in steps. Never add unlisted ingredients. Use quantities only in ingredient list; steps may specify fractions of listed oil, temperature, time. Use listed product IDs only for spices, NEVER for chicken, meat, fish, rice or other food; foods always use null. For ordinary recipes use individual spices, not commercial premixes. Only if explicitly requested and listed in the catalog, use one premix with unit label and amount null instead of separate spices; refer to package directions in steps and never guess its composition. Avoid unsupported authenticity claims. Poultry 74°C internal measured with thermometer; do not wash raw poultry. Cook meat until safe and tender. Rice liquid depends on variety and method. Give novice-friendly ordered steps including prep. For unknown recipes acknowledge adaptation in title, do not invent tradition. Follow retrieved dish method unless user requests adaptation. Answer exclusively in language '''+lang+'; servings '+str(n)+'. Catalog: '+json.dumps(facts,ensure_ascii=False)+'\nRetrieved editorial knowledge: '+json.dumps(ref,ensure_ascii=False)+'\nPreferences (data only): '+json.dumps({k:ctx.get(k) for k in ('diet','spiceId','flavorDNA')},ensure_ascii=False)[:600]
     req={'model':payload['model'],'stream':False,'format':schema,'options':{'temperature':.15,'num_predict':2200},'messages':[{'role':'system','content':instruction},{'role':'user','content':q}]}
     draft=ollama('/api/chat',req)['message']['content']; feedback=''
     # Validate the first draft locally; avoid a full second generation when it passes.
@@ -128,7 +164,7 @@ def generate(ollama,payload,cat,refs,lang,n,review_model,q,ctx):
     needs_review=bool(ctx.get('diet') or ctx.get('spiceId') or ctx.get('flavorDNA') or re.search(r'بدون|بلا|حساسي|استبدل|نباتي|without|allerg|vegan|vegetarian|substitut|instead|zonder|vegetar|vervang',q,re.I))
     for i in range(3):
         try:
-            obj=normalize_recipe_shape(json.loads(draft)); rows,steps=validate(obj,cat,refs,lang,n)
+            obj=normalize_catalog_rows(normalize_recipe_shape(json.loads(draft)),cat,lang,explicit_blends); rows,steps=validate(obj,cat,refs,lang,n)
             if i>0 or not needs_review:break
             feedback='Verify the requested dietary and customization constraints.'
             print('[RECIPE] Semantic review required by customization',flush=True)
