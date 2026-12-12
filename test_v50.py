@@ -127,3 +127,16 @@ class Culinary50Tests(unittest.TestCase):
    with patch.object(server,'ollama',return_value={'message':{'content':json.dumps(good)}}) as m:
     c.generate(server.ollama,{'model':'mock'},server.CULINARY,[],'en',4,'mock','recipe for potatoes',{})
     self.assertEqual(m.call_count,1)
+
+ def test_missing_poultry_temperature_does_not_regenerate(self):
+  for lang,title,name in [('en','Chicken recipe','Chicken'),('ar','دجاج','دجاج'),('nl','Kip','Kip')]:
+   obj=self.sample();obj['title']=title;obj['ingredients'][0]['name']=name
+   fixed=c.add_poultry_safety(obj,lang)
+   self.assertRegex(fixed['steps'][-1]['text'],r'74°[Cم]')
+   self.assertNotEqual(fixed['steps'][-1]['text'],obj['steps'][-1]['text'])
+  good=self.sample();good['title']='Chicken with paprika';good['ingredients'][0]['name']='Chicken'
+  good['steps'][0]['text']='Prepare the chicken.'
+  good['steps'][2]['text']='Roast the chicken until cooked.'
+  with patch.object(server,'ollama',return_value={'message':{'content':json.dumps(good)}}) as m:
+   answer=c.generate(server.ollama,{'model':'mock'},server.CULINARY,[],'en',4,'mock','chicken recipe',{})
+   self.assertIn('74°C',answer);self.assertEqual(m.call_count,1)
