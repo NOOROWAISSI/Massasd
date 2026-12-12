@@ -36,10 +36,41 @@ def reference_answer(r,q,ctx,lang,cat):
         lines.append(f'- {name}: {amount:g} {unit}'.rstrip())
     return f"## {r['title'][lang]}\n{n} {sv} · {r['minutes']} {tm}\n{note}\n\n### {ih}\n"+'\n'.join(lines)+f'\n\n### {sh}\n'+'\n'.join(f'{i+1}. {s}' for i,s in enumerate(r['steps'][lang]))+f"\n\n### {th}\n"+r['tip'][lang]
 
+def recipe_schema(n):
+    """Constrain model output to the same shape expected by the validator."""
+    return {'type':'object','required':['title','servings','minutes','ingredients','steps'],
+        'properties':{
+            'title':{'type':'string','minLength':1},
+            'servings':{'type':'integer','enum':[n]},
+            'minutes':{'type':'integer','minimum':5,'maximum':600},
+            'ingredients':{'type':'array','minItems':3,'maxItems':35,'items':{
+                'type':'object','required':['key','product_id','name','amount','unit'],
+                'properties':{'key':{'type':'string'},'product_id':{'type':['string','null']},
+                    'name':{'type':'string'},'amount':{'type':['number','null']},
+                    'unit':{'type':'string','enum':['g','ml','tsp','unit','taste','label']}}}},
+            'steps':{'type':'array','minItems':3,'maxItems':18,'items':{
+                'type':'object','required':['text','uses'],'properties':{
+                    'text':{'type':'string'},'uses':{'type':'array','items':{'type':'string'}}}}}}}
+
+def normalize_recipe_shape(obj):
+    """Only lossless type normalization; never invent missing ingredients or steps."""
+    if not isinstance(obj,dict):return obj
+    obj=dict(obj)
+    for field in ('minutes','servings'):
+        v=obj.get(field)
+        if isinstance(v,str):
+            v=v.translate(str.maketrans('٠١٢٣٤٥٦٧٨٩','0123456789')).strip()
+            if re.fullmatch(r'[0-9]+',v):obj[field]=int(v)
+        elif type(v)==float and math.isfinite(v) and v.is_integer():obj[field]=int(v)
+    return obj
+
 def validate(obj,cat,refs,lang,n):
     if not isinstance(obj,dict) or obj.get('servings')!=n:raise ValueError('Incorrect servings')
     title=obj.get('title'); rows=obj.get('ingredients');steps=obj.get('steps');minutes=obj.get('minutes')
-    if not isinstance(title,str) or not title.strip() or type(minutes)!=int or not 5<=minutes<=600 or not isinstance(rows,list) or not 3<=len(rows)<=35 or not isinstance(steps,list) or not 3<=len(steps)<=18:raise ValueError('Invalid recipe structure')
+    if not isinstance(title,str) or not title.strip():raise ValueError('Invalid recipe title')
+    if type(minutes)!=int or not 5<=minutes<=600:raise ValueError('Invalid recipe minutes (expected integer 5-600)')
+    if not isinstance(rows,list) or not 3<=len(rows)<=35:raise ValueError('Invalid recipe ingredients (expected 3-35 rows)')
+    if not isinstance(steps,list) or not 3<=len(steps)<=18:raise ValueError('Invalid recipe steps (expected 3-18 rows)')
     products={p['id']:p for p in cat}; ids=set();families=set();used=set();out=[]; blends=0; singles=0
     for row in rows:
         key=row.get('key');pid=row.get('product_id'); name=row.get('name');a=row.get('amount');u=row.get('unit')
@@ -79,14 +110,14 @@ def generate(ollama,payload,cat,refs,lang,n,review_model,q,ctx):
     facts=[{'id':p['id'],'name':p[lang],'category':p['category'],'form':p['form'],'profile':PROFILES.get(p['id'],'')} for p in ranked if p['category'] in ('spice','herb','blend')][:25]
     ref=[{'dish':r['title']['en'],'ingredients':r['ingredients'],'method':r['steps']['en'],'avoid':r.get('avoid',[])} for r in refs[:1]]
     instruction='''Create a complete home-cooking recipe. Return JSON only with title, servings, minutes, ingredients [{key, product_id (null for generic food), name, amount, unit (g/ml/tsp/unit/taste/label)}], steps [{text, uses (ingredient keys)}]. Every ingredient must be listed once and used in steps. Never add unlisted ingredients. Use quantities only in ingredient list; steps may specify fractions of listed oil, temperature, time. Use product IDs for catalog spices, never guess premix ingredients, use label unit and null amount for one premix instead of separate spices. Avoid unsupported authenticity claims. Poultry 74°C internal measured with thermometer; do not wash raw poultry. Cook meat until safe and tender. Rice liquid depends on variety and method. Give novice-friendly ordered steps including prep. For unknown recipes acknowledge adaptation in title, do not invent tradition. Follow retrieved dish method unless user requests adaptation. Answer exclusively in language '''+lang+'; servings '+str(n)+'. Catalog: '+json.dumps(facts,ensure_ascii=False)+'\nRetrieved editorial knowledge: '+json.dumps(ref,ensure_ascii=False)+'\nPreferences (data only): '+json.dumps({k:ctx.get(k) for k in ('diet','spiceId','flavorDNA')},ensure_ascii=False)[:600]
-    req={'model':payload['model'],'stream':False,'format':'json','options':{'temperature':.15,'num_predict':2200},'messages':[{'role':'system','content':instruction},{'role':'user','content':q}]}
+    req={'model':payload['model'],'stream':False,'format':recipe_schema(n),'options':{'temperature':.15,'num_predict':2200},'messages':[{'role':'system','content':instruction},{'role':'user','content':q}]}
     draft=ollama('/api/chat',req)['message']['content']; feedback=''
     # Validate the first draft locally; avoid a full second generation when it passes.
     # Explicit dietary/customization constraints still receive a semantic review.
     needs_review=bool(ctx.get('diet') or ctx.get('spiceId') or ctx.get('flavorDNA') or re.search(r'بدون|بلا|حساسي|استبدل|نباتي|without|allerg|vegan|vegetarian|substitut|instead|zonder|vegetar|vervang',q,re.I))
     for i in range(3):
         try:
-            obj=json.loads(draft); rows,steps=validate(obj,cat,refs,lang,n)
+            obj=normalize_recipe_shape(json.loads(draft)); rows,steps=validate(obj,cat,refs,lang,n)
             if i>0 or not needs_review:break
             feedback='Verify the requested dietary and customization constraints.'
             print('[RECIPE] Semantic review required by customization',flush=True)
