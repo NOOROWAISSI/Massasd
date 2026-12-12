@@ -60,3 +60,14 @@ class Culinary50Tests(unittest.TestCase):
   self.assertIsNone(c.resize_previous_recipe(messages,'en'))
   messages[-1]['content']='Make it for 8 people'
   self.assertIn('8 servings',c.resize_previous_recipe(messages,'en'))
+
+ def test_valid_draft_skips_redundant_review(self):
+  good=self.sample()
+  with patch.object(server,'ollama',return_value={'message':{'content':json.dumps(good)}}) as m:
+   answer=c.generate(server.ollama,{'model':'mock'},server.CULINARY,[],'en',4,'mock','recipe for potatoes',{})
+   self.assertIn('Sweet paprika: 1 tsp',answer);self.assertEqual(m.call_count,1)
+ def test_dietary_constraint_keeps_review(self):
+  good=self.sample()
+  with patch.object(server,'ollama',return_value={'message':{'content':json.dumps(good)}}) as m:
+   c.generate(server.ollama,{'model':'mock'},server.CULINARY,[],'en',4,'mock','recipe for potatoes without dairy',{'diet':'no dairy'})
+   self.assertEqual(m.call_count,2)
