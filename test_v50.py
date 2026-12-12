@@ -87,3 +87,17 @@ class Culinary50Tests(unittest.TestCase):
   bad=self.sample();bad.pop('steps')
   with self.assertRaisesRegex(ValueError,'Invalid recipe steps'):
    c.validate(c.normalize_recipe_shape(bad),server.CULINARY,[],'en',4)
+
+ def test_generic_recipe_schema_excludes_commercial_blends(self):
+  good=self.sample()
+  with patch.object(server,'ollama',return_value={'message':{'content':json.dumps(good)}}) as m:
+   c.generate(server.ollama,{'model':'mock'},server.CULINARY,[],'en',4,'mock','recipe for potatoes from scratch',{})
+   ids=m.call_args.args[1]['format']['properties']['ingredients']['items']['properties']['product_id']['enum']
+   self.assertIn(None,ids)
+   self.assertFalse(set(ids)&{p['id'] for p in server.CULINARY if p['category']=='blend'})
+ def test_explicit_commercial_blend_is_available_in_schema(self):
+  good=self.sample()
+  with patch.object(server,'ollama',return_value={'message':{'content':json.dumps(good)}}) as m:
+   c.generate(server.ollama,{'model':'mock'},server.CULINARY,[],'en',4,'mock','recipe using maqluba spice',{'spiceId':'maqluba-spice'})
+   ids=m.call_args.args[1]['format']['properties']['ingredients']['items']['properties']['product_id']['enum']
+   self.assertIn('maqluba-spice',ids)
