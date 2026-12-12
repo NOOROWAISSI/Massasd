@@ -125,6 +125,17 @@ def add_poultry_safety(obj,lang):
     if not poultry:return obj
     steps=[dict(st) if isinstance(st,dict) else st for st in obj['steps']]
     if not steps or not isinstance(steps[-1],dict) or not isinstance(steps[-1].get('text'),str):return obj
+    # Replace the washing phrase itself, preserving the rest of the preparation step.
+    wash_patterns=[
+        r'(?i)(?:(?:do not|don.t|never)\s+)?\b(?:wash|rinse)\s+(?:(?:the|raw|your|whole)\s+)*(?:chicken|poultry)\b',
+        r'(?i)\b(?:was|spoel)\s+(?:(?:de|rauwe|hele)\s+)*kip(?:\s+(?:niet|af))?\b',
+        r'(?:لا\s+)?(?:اغسل[يوا]*|إغسل[يوا]*|تغسل[يوا]*|غسل)\s+(?:الدجاج(?:ة)?|دجاج(?:ة)?)(?:\s+الني[ءئ]?)?'
+    ]
+    dry={'ar':'جفف الدجاج بمناديل المطبخ دون غسله','en':'Pat the poultry dry with paper towels','nl':'Dep het gevogelte droog met keukenpapier'}[lang]
+    for st in steps:
+        if not isinstance(st,dict) or not isinstance(st.get('text'),str):continue
+        for pattern in wash_patterns:
+            st['text']=re.sub(pattern,dry,st['text'])
     note={'ar':'قبل التقديم تأكد بميزان حرارة الطعام من وصول حرارة الدجاج الداخلية إلى 74°م على الأقل. إذا لم يصل إليها، واصل الطهي.',
           'en':'Before serving, use a food thermometer to confirm the chicken reaches at least 74°C internally; continue cooking if needed.',
           'nl':'Controleer vóór het serveren met een voedselthermometer of de kip vanbinnen minstens 74°C is; gaar zo nodig verder.'}[lang]
