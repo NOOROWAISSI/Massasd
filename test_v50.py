@@ -140,3 +140,9 @@ class Culinary50Tests(unittest.TestCase):
   with patch.object(server,'ollama',return_value={'message':{'content':json.dumps(good)}}) as m:
    answer=c.generate(server.ollama,{'model':'mock'},server.CULINARY,[],'en',4,'mock','chicken recipe',{})
    self.assertIn('74°C',answer);self.assertEqual(m.call_count,1)
+
+ def test_default_context_does_not_trigger_second_generation(self):
+  good=self.sample()
+  with patch.object(server,'ollama',return_value={'message':{'content':json.dumps(good)}}) as m:
+   c.generate(server.ollama,{'model':'mock'},server.CULINARY,[],'en',4,'mock','recipe for potatoes',{'diet':'none','flavorDNA':{'heat':'balanced'},'spiceId':''})
+   self.assertEqual(m.call_count,1)
