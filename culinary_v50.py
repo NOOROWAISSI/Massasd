@@ -135,7 +135,7 @@ def add_poultry_safety(obj,lang):
     for st in steps:
         if not isinstance(st,dict) or not isinstance(st.get('text'),str):continue
         for pattern in wash_patterns:
-            st['text']=re.sub(pattern,dry,st['text'])
+            st['text']=re.sub(pattern+r'(?:\s+(?:under|with|in|using|onder|met|بالماء|بالمياه|تحت الماء|بالماء الجاري|جيد[اًًا]*|بشكل جيد|بالماء البارد)[^.!?؛،,\n]*)?',dry,st['text'])
     note={'ar':'قبل التقديم تأكد بميزان حرارة الطعام من وصول حرارة الدجاج الداخلية إلى 74°م على الأقل. إذا لم يصل إليها، واصل الطهي.',
           'en':'Before serving, use a food thermometer to confirm the chicken reaches at least 74°C internally; continue cooking if needed.',
           'nl':'Controleer vóór het serveren met een voedselthermometer of de kip vanbinnen minstens 74°C is; gaar zo nodig verder.'}[lang]
