@@ -4,7 +4,10 @@ const base=new URL('assets/reference/',document.currentScript.src).href;
 const grid=document.querySelector('#grid'),stage=document.querySelector('#stage'),pid=document.querySelector('#pid');
 if(!grid||!stage||!pid)return;
 const logo=document.querySelector('.brand img');if(logo)logo.src=base+'logo.webp';
-let flippedId=null;
+let flippedId=null,page=0,lastKey='',lastGridSize=0; const pageSize=12;
+const pager=document.createElement('div');pager.className='catalog-pager';grid.after(pager);
+function paginate(){const cards=[...grid.querySelectorAll('.product-card')];const key=category+'|'+document.querySelector('#search').value+'|'+document.querySelector('#sort').value;if(key!==lastKey){page=0;lastKey=key}const pages=Math.max(1,Math.ceil(cards.length/pageSize));page=Math.min(page,pages-1);cards.forEach((c,i)=>c.hidden=i<page*pageSize||i>=(page+1)*pageSize);pager.replaceChildren();pager.hidden=pages<=1;if(pages<=1)return;const button=(label,delta)=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.disabled=delta<0?page===0:page===pages-1;b.onclick=()=>{page+=delta;flippedId=null;paginate();};return b};const label=document.createElement('span');label.textContent=(page+1)+' / '+pages;pager.append(button(lang==='ar'?'السابق':lang==='nl'?'Vorige':'Previous',-1),label,button(lang==='ar'?'التالي':lang==='nl'?'Volgende':'Next',1));}
+function qrFace(p,back){const img=document.createElement('img');img.className='flip-qr';img.alt='QR · '+p.id;const label=document.createElement('small');label.className='flip-qr-label';const load=()=>{const weight=size||100;const url='/api/qr/'+p.id+'?size='+weight;if(img.dataset.url===url)return;img.dataset.url=url;img.hidden=false;label.textContent=weight+' g · '+p.id;img.src=url};img.onerror=()=>{img.hidden=true;label.textContent=lang==='ar'?'اضبط عنوان الموقع لتوليد QR':'QR requires site URL'};back.append(img,label);img.hidden=true;return load;}
 function palette(p,el){
  const a=p.colors?.[0]||'#8b6942',b=p.colors?.[1]||a;
  const rgb=/^#([0-9a-f]{6})$/i.exec(a)?.[1];
@@ -38,10 +41,11 @@ function refresh(){
   const inner=document.createElement('span');inner.className='flip-inner';
   const front=document.createElement('span');front.className='flip-face flip-front';
   const back=document.createElement('span');back.className='flip-face flip-back';
-  front.append(filledJar(p));
-  back.append(specimen(p));inner.append(front,back);wrap.append(inner);old.replaceWith(wrap);
-  c.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'){flippedId=flippedId===p.id?null:p.id;c.classList.toggle('touch-flipped',flippedId===p.id)}});
+  front.append(filledJar(p),specimen(p));
+  const loadQR=qrFace(p,back);c.addEventListener('pointerenter',loadQR);c.addEventListener('focus',loadQR);if(flippedId===p.id)loadQR();inner.append(front,back);wrap.append(inner);old.replaceWith(wrap);
+  c.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'){flippedId=flippedId===p.id?null:p.id;if(flippedId===p.id)loadQR();c.classList.toggle('touch-flipped',flippedId===p.id)}});
  }
+ paginate();
  const p=products.find(x=>x.id===pid.textContent);if(p){palette(p,stage);stage.classList.remove('reference-first');stage.querySelector('.reference-detail')?.remove();const texture=stage.querySelector('#texture');if(texture&&!texture.querySelector('.filled-jar')){texture.querySelector('.detail-jar')?.remove();texture.prepend(filledJar(p));}}
 }
 let pending=false;function schedule(){if(pending)return;pending=true;requestAnimationFrame(()=>{pending=false;refresh()})}
