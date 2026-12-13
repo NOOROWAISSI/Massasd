@@ -1,0 +1,1 @@
+document.addEventListener('click',e=>{if(e.target.closest('#lang'))localStorage.setItem('massad-lang',JSON.stringify(lang));});document.querySelectorAll('a[href^="/studio.html"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();openStudio(false)}));

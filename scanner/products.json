@@ -1,0 +1,1874 @@
+[
+  {
+    "id": "MSD-001",
+    "catalogId": "black-pepper-coarse",
+    "ar": "فلفل أسود مجروش خشن",
+    "en": "Coarse crushed black pepper",
+    "nl": "Grof gebroken zwarte peper",
+    "img": 1,
+    "profile": "pepper",
+    "colors": [
+      "#30291f",
+      "#78634b"
+    ],
+    "visualLabel": "whole / ground pepper",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-002",
+    "catalogId": "black-pepper-fine-crushed",
+    "ar": "فلفل أسود مجروش ناعم",
+    "en": "Fine crushed black pepper",
+    "nl": "Fijn gebroken zwarte peper",
+    "img": 2,
+    "profile": "pepper",
+    "colors": [
+      "#30291f",
+      "#78634b"
+    ],
+    "visualLabel": "whole / ground pepper",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-003",
+    "catalogId": "black-pepper-whole",
+    "ar": "فلفل أسود حب",
+    "en": "Whole black pepper",
+    "nl": "Zwarte peperkorrels",
+    "img": 3,
+    "profile": "pepper",
+    "colors": [
+      "#30291f",
+      "#78634b"
+    ],
+    "visualLabel": "whole / ground pepper",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-004",
+    "catalogId": "black-pepper",
+    "ar": "فلفل أسود بودرة",
+    "en": "Black pepper powder",
+    "nl": "Gemalen zwarte peper",
+    "img": 4,
+    "profile": "pepper",
+    "colors": [
+      "#30291f",
+      "#78634b"
+    ],
+    "visualLabel": "whole / ground pepper",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-005",
+    "catalogId": "white-pepper",
+    "ar": "فلفل أبيض ناعم",
+    "en": "Ground white pepper",
+    "nl": "Gemalen witte peper",
+    "img": 0,
+    "profile": "whitepepper",
+    "colors": [
+      "#d7cdb8",
+      "#f3ead8"
+    ],
+    "visualLabel": "white pepper",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-006",
+    "catalogId": "nutmeg",
+    "ar": "جوزة الطيب ناعمة",
+    "en": "Ground nutmeg",
+    "nl": "Gemalen nootmuskaat",
+    "img": 1,
+    "profile": "nutmeg",
+    "colors": [
+      "#91613c",
+      "#c49a68"
+    ],
+    "visualLabel": "nutmeg",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-007",
+    "catalogId": "ground-cumin",
+    "ar": "كمون ناعم",
+    "en": "Ground cumin",
+    "nl": "Gemalen komijn",
+    "img": 2,
+    "profile": "cumin",
+    "colors": [
+      "#8c642c",
+      "#c49a54"
+    ],
+    "visualLabel": "cumin",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-008",
+    "catalogId": "potato-seasoning",
+    "ar": "بهار بطاطا",
+    "en": "Potato seasoning",
+    "nl": "Aardappelkruiden",
+    "img": 3,
+    "profile": "potato",
+    "colors": [
+      "#b88a35",
+      "#e3c36b"
+    ],
+    "visualLabel": "seasoning blend",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-009",
+    "catalogId": "allspice",
+    "ar": "بهار سادة ناعم",
+    "en": "Ground allspice",
+    "nl": "Gemalen piment",
+    "img": 4,
+    "profile": "brown",
+    "colors": [
+      "#795332",
+      "#b18451"
+    ],
+    "visualLabel": "spice blend",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-010",
+    "catalogId": "rice-spice",
+    "ar": "أرز ناعم",
+    "en": "Fine rice seasoning",
+    "nl": "Fijne rijstkruiden",
+    "img": 0,
+    "profile": "rice",
+    "colors": [
+      "#b58a4b",
+      "#e0c58c"
+    ],
+    "visualLabel": "rice spice",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-011",
+    "catalogId": "mandi-coarse",
+    "ar": "مندي خشن",
+    "en": "Coarse mandi seasoning",
+    "nl": "Grove mandi-kruiden",
+    "img": 1,
+    "profile": "mandi",
+    "colors": [
+      "#a96b2c",
+      "#d7a65c"
+    ],
+    "visualLabel": "mandi blend",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-012",
+    "catalogId": "rice-coarse",
+    "ar": "أرز خشن",
+    "en": "Coarse rice seasoning",
+    "nl": "Grove rijstkruiden",
+    "img": 2,
+    "profile": "rice",
+    "colors": [
+      "#b58a4b",
+      "#e0c58c"
+    ],
+    "visualLabel": "rice spice",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-013",
+    "catalogId": "biryani-coarse",
+    "ar": "برياني خشن",
+    "en": "Coarse biryani seasoning",
+    "nl": "Grove biryanikruiden",
+    "img": 3,
+    "profile": "biryani",
+    "colors": [
+      "#b95b24",
+      "#e0a14b"
+    ],
+    "visualLabel": "biryani blend",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-014",
+    "catalogId": "fish-spices",
+    "ar": "سمك",
+    "en": "Fish seasoning",
+    "nl": "Viskruiden",
+    "img": 4,
+    "profile": "fish",
+    "colors": [
+      "#b9a26b",
+      "#dfd0a4"
+    ],
+    "visualLabel": "fish seasoning",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-015",
+    "catalogId": "season",
+    "ar": "سيزون",
+    "en": "Season",
+    "nl": "Season",
+    "img": 0,
+    "profile": "brown",
+    "colors": [
+      "#795332",
+      "#b18451"
+    ],
+    "visualLabel": "spice blend",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": false,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-016",
+    "catalogId": "ground-ginger",
+    "ar": "زنجبيل ناعم",
+    "en": "Ground ginger",
+    "nl": "Gemalen gember",
+    "img": 1,
+    "profile": "ginger",
+    "colors": [
+      "#c99c51",
+      "#e9cf8d"
+    ],
+    "visualLabel": "ginger",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-017",
+    "catalogId": "ginger-whole",
+    "ar": "زنجبيل عود",
+    "en": "Whole dried ginger",
+    "nl": "Hele gedroogde gember",
+    "img": 2,
+    "profile": "ginger",
+    "colors": [
+      "#c99c51",
+      "#e9cf8d"
+    ],
+    "visualLabel": "ginger",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-018",
+    "catalogId": "shawarma-spice",
+    "ar": "شورما",
+    "en": "Shawarma seasoning",
+    "nl": "Shoarmakruiden",
+    "img": 0,
+    "profile": "spice",
+    "colors": [
+      "#795332",
+      "#C69B65"
+    ],
+    "visualLabel": "product colour identity · illustrative",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-019",
+    "catalogId": "laban",
+    "ar": "لبن",
+    "en": "Laban",
+    "nl": "Laban",
+    "img": 4,
+    "profile": "yogurt",
+    "colors": [
+      "#c5b28b",
+      "#eee0bf"
+    ],
+    "visualLabel": "yogurt seasoning",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": false,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-020",
+    "catalogId": "maqluba-spice",
+    "ar": "مقلوبة",
+    "en": "Maqluba seasoning",
+    "nl": "Maqluba-kruiden",
+    "img": 0,
+    "profile": "maqluba",
+    "colors": [
+      "#9b6a37",
+      "#d0a05b"
+    ],
+    "visualLabel": "maqluba blend",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-021",
+    "catalogId": "barbecue-spices",
+    "ar": "مشاوي",
+    "en": "Grill seasoning",
+    "nl": "Grillkruiden",
+    "img": 1,
+    "profile": "grill",
+    "colors": [
+      "#8a4c2d",
+      "#c17b45"
+    ],
+    "visualLabel": "grill blend",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-022",
+    "catalogId": "meat-spice",
+    "ar": "لحمة",
+    "en": "Meat seasoning",
+    "nl": "Vleeskruiden",
+    "img": 2,
+    "profile": "meat",
+    "colors": [
+      "#99562f",
+      "#c9864b"
+    ],
+    "visualLabel": "meat seasoning",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-023",
+    "catalogId": "chicken-spices",
+    "ar": "دجاج",
+    "en": "Chicken seasoning",
+    "nl": "Kipkruiden",
+    "img": 3,
+    "profile": "chicken",
+    "colors": [
+      "#b78a42",
+      "#e0bd76"
+    ],
+    "visualLabel": "chicken seasoning",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-024",
+    "catalogId": "biryani-fine",
+    "ar": "برياني ناعم",
+    "en": "Fine biryani seasoning",
+    "nl": "Fijne biryanikruiden",
+    "img": 4,
+    "profile": "biryani",
+    "colors": [
+      "#b95b24",
+      "#e0a14b"
+    ],
+    "visualLabel": "biryani blend",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-025",
+    "catalogId": "ground-cinnamon",
+    "ar": "قرفة ناعمة",
+    "en": "Ground cinnamon",
+    "nl": "Gemalen kaneel",
+    "img": 0,
+    "profile": "cinnamon",
+    "colors": [
+      "#8c4824",
+      "#c47a42"
+    ],
+    "visualLabel": "cinnamon",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-026",
+    "catalogId": "falafel-spice",
+    "ar": "فلافل",
+    "en": "Falafel seasoning",
+    "nl": "Falafelkruiden",
+    "img": 1,
+    "profile": "falafel",
+    "colors": [
+      "#8a8b42",
+      "#c4bd65"
+    ],
+    "visualLabel": "falafel blend",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-027",
+    "catalogId": "mixed-spices",
+    "ar": "مشكل بني",
+    "en": "Brown mixed spices",
+    "nl": "Bruine kruidenmix",
+    "img": 2,
+    "profile": "brown",
+    "colors": [
+      "#795332",
+      "#b18451"
+    ],
+    "visualLabel": "spice blend",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-028",
+    "catalogId": "mixed-yellow",
+    "ar": "مشكل أصفر",
+    "en": "Yellow mixed spices",
+    "nl": "Gele kruidenmix",
+    "img": 3,
+    "profile": "yellow",
+    "colors": [
+      "#b58b28",
+      "#e2c04f"
+    ],
+    "visualLabel": "spice blend",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-029",
+    "catalogId": "soup-coarse",
+    "ar": "شوربة خشن",
+    "en": "Coarse soup seasoning",
+    "nl": "Grove soepkruiden",
+    "img": 4,
+    "profile": "soup",
+    "colors": [
+      "#a27b3d",
+      "#d2ad68"
+    ],
+    "visualLabel": "soup blend",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-030",
+    "catalogId": "cake-spice",
+    "ar": "كعك",
+    "en": "Kaak seasoning",
+    "nl": "Kaakkruiden",
+    "img": 0,
+    "profile": "kaak",
+    "colors": [
+      "#a8793b",
+      "#d4aa68"
+    ],
+    "visualLabel": "kaak spice",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-031",
+    "catalogId": "cajun-spices",
+    "ar": "كيجن",
+    "en": "Cajun seasoning",
+    "nl": "Cajunkruiden",
+    "img": 1,
+    "profile": "cajun",
+    "colors": [
+      "#a44428",
+      "#d46b3b"
+    ],
+    "visualLabel": "cajun blend",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-032",
+    "catalogId": "clove",
+    "ar": "قرنفل ناعم",
+    "en": "Ground cloves",
+    "nl": "Gemalen kruidnagel",
+    "img": 2,
+    "profile": "clove",
+    "colors": [
+      "#543a2c",
+      "#8b6043"
+    ],
+    "visualLabel": "clove",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-033",
+    "catalogId": "ouzi-spices",
+    "ar": "أوزي ناعم",
+    "en": "Fine ouzi seasoning",
+    "nl": "Fijne ouzi-kruiden",
+    "img": 3,
+    "profile": "ouzi",
+    "colors": [
+      "#9a6c37",
+      "#c59b58"
+    ],
+    "visualLabel": "ouzi blend",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-034",
+    "catalogId": "qidra-spice",
+    "ar": "قدرة",
+    "en": "Qidra seasoning",
+    "nl": "Qidra-kruiden",
+    "img": 4,
+    "profile": "qidreh",
+    "colors": [
+      "#8e5a2e",
+      "#c58a4d"
+    ],
+    "visualLabel": "qidreh blend",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-035",
+    "catalogId": "mandi-fine",
+    "ar": "مندي ناعم",
+    "en": "Fine mandi seasoning",
+    "nl": "Fijne mandi-kruiden",
+    "img": 0,
+    "profile": "mandi",
+    "colors": [
+      "#a96b2c",
+      "#d7a65c"
+    ],
+    "visualLabel": "mandi blend",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-036",
+    "catalogId": "caraway-blond",
+    "ar": "كراويا شقرا",
+    "en": "Light caraway",
+    "nl": "Licht karwijzaad",
+    "img": 0,
+    "profile": "spice",
+    "colors": [
+      "#795332",
+      "#C69B65"
+    ],
+    "visualLabel": "product colour identity · illustrative",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-037",
+    "catalogId": "caraway-medium",
+    "ar": "كراويا وسط",
+    "en": "Medium caraway",
+    "nl": "Karwij (medium variant)",
+    "img": 0,
+    "profile": "spice",
+    "colors": [
+      "#795332",
+      "#C69B65"
+    ],
+    "visualLabel": "product colour identity · illustrative",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-038",
+    "catalogId": "ground-cardamom",
+    "ar": "هيل ناعم",
+    "en": "Ground cardamom",
+    "nl": "Gemalen kardemom",
+    "img": 3,
+    "profile": "cardamom",
+    "colors": [
+      "#8a7651",
+      "#c6ad7d"
+    ],
+    "visualLabel": "cardamom",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-039",
+    "catalogId": "zaatar",
+    "ar": "زعتر",
+    "en": "Za'atar",
+    "nl": "Za'atar",
+    "img": 4,
+    "profile": "zaatar",
+    "colors": [
+      "#66703c",
+      "#a6a76a"
+    ],
+    "visualLabel": "zaatar",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-040",
+    "catalogId": "sumac-coarse",
+    "ar": "سماق خشن",
+    "en": "Coarse sumac",
+    "nl": "Grove sumak",
+    "img": 0,
+    "profile": "sumac",
+    "colors": [
+      "#71352f",
+      "#a8544b"
+    ],
+    "visualLabel": "sumac",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-041",
+    "catalogId": "sumac",
+    "ar": "سماق بلدي وسط",
+    "en": "Local medium sumac",
+    "nl": "Lokale sumak (medium)",
+    "img": 1,
+    "profile": "sumac",
+    "colors": [
+      "#71352f",
+      "#a8544b"
+    ],
+    "visualLabel": "sumac",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-042",
+    "catalogId": "sumac-turkish",
+    "ar": "سماق تركي",
+    "en": "Turkish sumac",
+    "nl": "Turkse sumak",
+    "img": 2,
+    "profile": "sumac",
+    "colors": [
+      "#71352f",
+      "#a8544b"
+    ],
+    "visualLabel": "sumac",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-043",
+    "catalogId": "amba",
+    "ar": "عمبا",
+    "en": "Amba seasoning",
+    "nl": "Amba-kruiden",
+    "img": 3,
+    "profile": "amba",
+    "colors": [
+      "#b58a24",
+      "#e3bf48"
+    ],
+    "visualLabel": "amba blend",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-044",
+    "catalogId": "anise-ground",
+    "ar": "يانسون ناعم",
+    "en": "Ground anise",
+    "nl": "Gemalen anijs",
+    "img": 0,
+    "profile": "spice",
+    "colors": [
+      "#795332",
+      "#C69B65"
+    ],
+    "visualLabel": "product colour identity · illustrative",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-045",
+    "catalogId": "anise-whole",
+    "ar": "يانسون حب",
+    "en": "Whole anise",
+    "nl": "Anijszaad",
+    "img": 0,
+    "profile": "spice",
+    "colors": [
+      "#795332",
+      "#C69B65"
+    ],
+    "visualLabel": "product colour identity · illustrative",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-046",
+    "catalogId": "fennel-ground",
+    "ar": "شومر ناعم",
+    "en": "Ground fennel",
+    "nl": "Gemalen venkel",
+    "img": 0,
+    "profile": "spice",
+    "colors": [
+      "#795332",
+      "#C69B65"
+    ],
+    "visualLabel": "product colour identity · illustrative",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-047",
+    "catalogId": "fennel-whole",
+    "ar": "شومر حب",
+    "en": "Whole fennel",
+    "nl": "Venkelzaad",
+    "img": 0,
+    "profile": "spice",
+    "colors": [
+      "#795332",
+      "#C69B65"
+    ],
+    "visualLabel": "product colour identity · illustrative",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-048",
+    "catalogId": "chicken-boil",
+    "ar": "سلق دجاج",
+    "en": "Chicken broth seasoning",
+    "nl": "Kruiden voor kippenbouillon",
+    "img": 1,
+    "profile": "chicken",
+    "colors": [
+      "#b78a42",
+      "#e0bd76"
+    ],
+    "visualLabel": "chicken seasoning",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-049",
+    "catalogId": "kabsa-coarse",
+    "ar": "كبسة خشنة",
+    "en": "Coarse kabsa seasoning",
+    "nl": "Grove kabsa-kruiden",
+    "img": 2,
+    "profile": "kabsa",
+    "colors": [
+      "#9c5d2b",
+      "#d0914b"
+    ],
+    "visualLabel": "kabsa blend",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-050",
+    "catalogId": "philadelphia",
+    "ar": "فيلادلفيا",
+    "en": "Philadelphia seasoning",
+    "nl": "Philadelphia-kruiden",
+    "img": 3,
+    "profile": "brown",
+    "colors": [
+      "#795332",
+      "#b18451"
+    ],
+    "visualLabel": "spice blend",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": false,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-051",
+    "catalogId": "garlic-powder",
+    "ar": "ثومة ناعمة",
+    "en": "Garlic powder",
+    "nl": "Knoflookpoeder",
+    "img": 0,
+    "profile": "garlic",
+    "colors": [
+      "#d2c29b",
+      "#f0e5c9"
+    ],
+    "visualLabel": "garlic",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-052",
+    "catalogId": "garlic-granulated",
+    "ar": "ثومة سميدية",
+    "en": "Granulated garlic",
+    "nl": "Knoflookgranulaat",
+    "img": 1,
+    "profile": "garlic",
+    "colors": [
+      "#d2c29b",
+      "#f0e5c9"
+    ],
+    "visualLabel": "garlic",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-053",
+    "catalogId": "garlic-diced",
+    "ar": "ثومة مربعة",
+    "en": "Diced garlic",
+    "nl": "Knoflookblokjes",
+    "img": 2,
+    "profile": "garlic",
+    "colors": [
+      "#d2c29b",
+      "#f0e5c9"
+    ],
+    "visualLabel": "garlic",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-054",
+    "catalogId": "garlic-peel",
+    "ar": "ثومة قشر",
+    "en": "Garlic peel",
+    "nl": "Knoflookschil",
+    "img": 3,
+    "profile": "garlic",
+    "colors": [
+      "#d2c29b",
+      "#f0e5c9"
+    ],
+    "visualLabel": "garlic",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": false,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-055",
+    "catalogId": "onion-powder",
+    "ar": "بصل ناعم",
+    "en": "Onion powder",
+    "nl": "Uienpoeder",
+    "img": 4,
+    "profile": "onion",
+    "colors": [
+      "#b99b70",
+      "#e1cda9"
+    ],
+    "visualLabel": "onion",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-056",
+    "catalogId": "onion-white-sliced",
+    "ar": "بصل شرائح أبيض",
+    "en": "White onion flakes",
+    "nl": "Witte uienvlokken",
+    "img": 0,
+    "profile": "onion",
+    "colors": [
+      "#b99b70",
+      "#e1cda9"
+    ],
+    "visualLabel": "onion",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-057",
+    "catalogId": "onion-fried",
+    "ar": "بصل مقلي شرائح",
+    "en": "Fried onion slices",
+    "nl": "Gebakken uien",
+    "img": 1,
+    "profile": "onion",
+    "colors": [
+      "#b99b70",
+      "#e1cda9"
+    ],
+    "visualLabel": "onion",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-058",
+    "catalogId": "sweet-paprika",
+    "ar": "ببركا حلوة",
+    "en": "Sweet paprika",
+    "nl": "Zoet paprikapoeder",
+    "img": 0,
+    "profile": "spice",
+    "colors": [
+      "#795332",
+      "#C69B65"
+    ],
+    "visualLabel": "product colour identity · illustrative",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-059",
+    "catalogId": "hot-paprika",
+    "ar": "ببركا حارة",
+    "en": "Hot paprika",
+    "nl": "Heet paprikapoeder",
+    "img": 0,
+    "profile": "spice",
+    "colors": [
+      "#795332",
+      "#C69B65"
+    ],
+    "visualLabel": "product colour identity · illustrative",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-060",
+    "catalogId": "coriander-ground",
+    "ar": "كزبرة ناعمة",
+    "en": "Ground coriander",
+    "nl": "Gemalen koriander",
+    "img": 0,
+    "profile": "spice",
+    "colors": [
+      "#795332",
+      "#C69B65"
+    ],
+    "visualLabel": "product colour identity · illustrative",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-061",
+    "catalogId": "coriander-whole",
+    "ar": "كزبرة حب",
+    "en": "Whole coriander",
+    "nl": "Korianderzaad",
+    "img": 0,
+    "profile": "spice",
+    "colors": [
+      "#795332",
+      "#C69B65"
+    ],
+    "visualLabel": "product colour identity · illustrative",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-062",
+    "catalogId": "chili-whole",
+    "ar": "فلفل قرون حب",
+    "en": "Whole chili peppers",
+    "nl": "Hele chilipepers",
+    "img": 0,
+    "profile": "chili",
+    "colors": [
+      "#a52e22",
+      "#df5834"
+    ],
+    "visualLabel": "chili",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-063",
+    "catalogId": "curry-spices",
+    "ar": "كاري",
+    "en": "Curry seasoning",
+    "nl": "Currykruiden",
+    "img": 1,
+    "profile": "curry",
+    "colors": [
+      "#a78a22",
+      "#ddbd42"
+    ],
+    "visualLabel": "curry",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-064",
+    "catalogId": "ground-turmeric",
+    "ar": "كركم",
+    "en": "Turmeric",
+    "nl": "Kurkuma",
+    "img": 2,
+    "profile": "turmeric",
+    "colors": [
+      "#bd8b13",
+      "#e9bf2f"
+    ],
+    "visualLabel": "turmeric",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-065",
+    "catalogId": "persian-thyme",
+    "ar": "زعتر فارسي",
+    "en": "Persian za'atar",
+    "nl": "Perzische za'atar",
+    "img": 3,
+    "profile": "zaatar",
+    "colors": [
+      "#66703c",
+      "#a6a76a"
+    ],
+    "visualLabel": "zaatar",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": false,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-066",
+    "catalogId": "alum",
+    "ar": "شبة ناعمة",
+    "en": "Ground alum",
+    "nl": "Gemalen aluin",
+    "img": 4,
+    "profile": "herb",
+    "colors": [
+      "#637044",
+      "#a2a975"
+    ],
+    "visualLabel": "herb",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": false,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-067",
+    "catalogId": "ladys-mantle",
+    "ar": "رجل الأسد",
+    "en": "Lady's mantle",
+    "nl": "Vrouwenmantel",
+    "img": 0,
+    "profile": "herb",
+    "colors": [
+      "#637044",
+      "#a2a975"
+    ],
+    "visualLabel": "herb",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": false,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-068",
+    "catalogId": "senna-ground",
+    "ar": "سنمكة ناعمة",
+    "en": "Ground senna",
+    "nl": "Gemalen senna",
+    "img": 1,
+    "profile": "senna",
+    "colors": [
+      "#71804b",
+      "#b2bd79"
+    ],
+    "visualLabel": "senna",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": false,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-069",
+    "catalogId": "senna-leaf",
+    "ar": "سنمكة ورق",
+    "en": "Senna leaves",
+    "nl": "Sennabladeren",
+    "img": 2,
+    "profile": "senna",
+    "colors": [
+      "#71804b",
+      "#b2bd79"
+    ],
+    "visualLabel": "senna",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": false,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-070",
+    "catalogId": "oregano",
+    "ar": "أورجانو",
+    "en": "Oregano",
+    "nl": "Oregano",
+    "img": 0,
+    "profile": "spice",
+    "colors": [
+      "#795332",
+      "#C69B65"
+    ],
+    "visualLabel": "product colour identity · illustrative",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-071",
+    "catalogId": "marjoram",
+    "ar": "بردقوش",
+    "en": "Marjoram",
+    "nl": "Marjolein",
+    "img": 4,
+    "profile": "marjoram",
+    "colors": [
+      "#6f7948",
+      "#b0b783"
+    ],
+    "visualLabel": "marjoram",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  },
+  {
+    "id": "MSD-072",
+    "catalogId": "fine-sugar",
+    "ar": "سكر ناعم",
+    "en": "Fine sugar",
+    "nl": "Fijne suiker",
+    "img": 0,
+    "profile": "sugar",
+    "colors": [
+      "#eee4ce",
+      "#fff9ed"
+    ],
+    "visualLabel": "powdered sugar",
+    "sizes": [
+      100,
+      110,
+      200,
+      250
+    ],
+    "culinary": true,
+    "officialDataStatus": "needs_company_approval",
+    "ingredients": null,
+    "allergens": null,
+    "storage": null,
+    "ingredientsVerified": false
+  }
+]
