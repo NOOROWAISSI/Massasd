@@ -63,3 +63,7 @@
  #atlas44 .a45jars {grid-template-rows:repeat(2,auto);}
  #atlas44 .a45dish {flex-basis:85%;}
 }
+
+/* Fill the library panel with four rows on desktop. */
+@media(min-width:1151px){#atlas44 .a45jars{grid-template-rows:repeat(4,auto);grid-auto-rows:auto;align-content:start}#atlas44 .a45jar .a46jar{height:clamp(64px,9vh,92px)}#atlas44 .a45jar b{min-height:2.1em;font-size:clamp(10px,.75vw,12px)}#atlas44 .a45jar{padding:3px 2px;gap:3px}}
+#atlas44 .a45mentor .a45ai{max-height:none;overflow:visible}
