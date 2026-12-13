@@ -6,7 +6,7 @@ renderDNA=function(){
  root.classList.add('dna18');hero.append(profile);hero.querySelector('p')?.remove();hero.querySelector('.dna16-kicker')?.remove();
  const lang=$('.dna16-lang');hero.append(lang);const note=wrap.querySelector(':scope > .dna-note');
  const toolbar=document.createElement('div');toolbar.className='dna18-toolbar';wrap.append(toolbar);
- function drawer(title,content,show=false){const d=document.createElement('dialog');d.className='dna18-drawer';d.innerHTML=`<header><div><small>MASAD / FLAVOR DNA</small><h2>${title}</h2></div><button type="button" aria-label="${t('Close','Sluiten')}">×</button></header>`;const body=document.createElement('div');body.className='dna18-drawer-body';d.append(body);content.forEach(e=>{e.hidden=false;body.append(e)});root.append(d);d.querySelector('header button').onclick=()=>d.close();if(show) d.showModal();return d;}
+ function drawer(title,content,show=false){const d=document.createElement('dialog');d.className='dna18-drawer';d.innerHTML=`<header><div><small>MASSAD / FLAVOR DNA</small><h2>${title}</h2></div><button type="button" aria-label="${t('Close','Sluiten')}">×</button></header>`;const body=document.createElement('div');body.className='dna18-drawer-body';d.append(body);content.forEach(e=>{e.hidden=false;body.append(e)});root.append(d);d.querySelector('header button').onclick=()=>d.close();if(show) d.showModal();return d;}
  function trigger(label,action){const b=document.createElement('button');b.className='dna-small';b.textContent=label;b.onclick=action;toolbar.append(b);return b;}
  const quizDialog=drawer(t('Your taste journey','Jouw smaakreis'),[quiz]);
  const showQuiz=()=>{quizDialog.showModal();}; // original listeners reset wizard step
