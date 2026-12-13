@@ -23,9 +23,9 @@ function refresh(){
   const inner=document.createElement('span');inner.className='flip-inner';
   const front=document.createElement('span');front.className='flip-face flip-front';
   const back=document.createElement('span');back.className='flip-face flip-back';
-  const jar=old.querySelector('img:not(.specimen)');if(jar){jar.className='flip-jar';front.append(jar)}
+  const jar=old.cloneNode(true);front.append(jar);
   back.append(specimen(p));inner.append(front,back);wrap.append(inner);old.replaceWith(wrap);
-  c.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')flippedId=flippedId===p.id?null:p.id});
+  c.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'){flippedId=flippedId===p.id?null:p.id;c.classList.toggle('touch-flipped',flippedId===p.id)}});
  }
  const p=products.find(x=>x.id===pid.textContent);if(p){palette(p,stage);stage.classList.remove('reference-first');stage.querySelector('.reference-detail')?.remove();}
 }
