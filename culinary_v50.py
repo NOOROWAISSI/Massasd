@@ -72,7 +72,18 @@ def normalize_catalog_rows(obj,cat,lang,allowed_blends):
     steps=obj.get('steps')
     for row in rows:
         if not isinstance(row,dict):continue
-        p=products.get(row.get('product_id'))
+        pid=row.get('product_id')
+        p=products.get(pid) if isinstance(pid,str) else None
+        if pid is not None and (not p or p['category'] not in ('spice','herb','blend')):
+            name=row.get('name')
+            matches=[x for x in cat if x['category'] in ('spice','herb','blend') and isinstance(name,str) and any(norm(name).strip()==norm(x[l]).strip() for l in ('ar','en','nl'))]
+            if len(matches)==1:
+                p=matches[0];row['product_id']=p['id']
+            elif isinstance(name,str) and name.strip() and not re.search(r'massad|مساد|مسّاد',name,re.I) and row.get('unit')!='label':
+                # A non-catalog ingredient may still be used, without a brand claim.
+                row['product_id']=None;p=None
+                print('[RECIPE] Removed unverified catalog association',flush=True)
+            else:raise ValueError('Unverified catalog product')
         if not p or p['category']!='blend':continue
         name=norm(str(row.get('name',''))).strip()
         # The catalog's Arabic labels for some seasonings are identical to foods.
@@ -246,7 +257,8 @@ def validate(obj,cat,refs,lang,n,strict_metadata=True):
         ids.add(key)
         if pid is not None:
             p=products.get(pid)
-            if not p or p['category'] not in ('spice','herb','blend') or p['family'] in families:raise ValueError('Unknown product or duplicate spice family')
+            if not p or p['category'] not in ('spice','herb','blend'):raise ValueError('Unknown catalog product: '+str(pid))
+            if p['family'] in families:print('[RECIPE] Multiple forms of spice family: '+str(p['family']),flush=True)
             families.add(p['family']);name=p[lang]; blends+=p['category']=='blend';singles+=p['category'] in ('spice','herb')
             if p['category']=='blend' and (u!='label' or a is not None):raise ValueError('Premix must follow package label: '+pid)
             if p['category'] in ('spice','herb'):
