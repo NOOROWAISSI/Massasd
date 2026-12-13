@@ -346,18 +346,22 @@ def generate_free_recipe(ollama,model,cat,refs,lang,n,q,ctx):
             data=json.loads(q);latest=data.get('latest_request',q);history=json.dumps(data.get('recent_context',[]),ensure_ascii=False)[-1800:]
         except (ValueError,TypeError,AttributeError):pass
     selected=next((p for p in cat if p['id']==ctx.get('spiceId')),None)
-    context={'servings':n,'diet':ctx.get('diet'),'selected_product':selected[lang] if selected else None,'flavorDNA':ctx.get('flavorDNA')}
-    prompt=('You are a practical home cooking assistant. Answer the actual request. '
+    personalize=bool(re.search(r'حسب ذوقي|بصمه|تفضيلاتي|my taste|my preferences|flavor dna|mijn smaak|mijn voorkeur',norm(latest),re.I))
+    context={'servings':n,'diet':ctx.get('diet'),'selected_product':selected[lang] if selected else None}
+    if personalize:context['flavorDNA']=ctx.get('flavorDNA')
+    prompt=('You are a practical home cooking assistant. Answer the exact dish named in the latest request. Never substitute an unrelated dish. If the dish name is unfamiliar, ask what dish or region the user means instead of inventing a recipe. Ignore unrelated past preferences. '
             'For recipes give a title, servings, time, measured ingredients and numbered steps from preparation through serving. '
             'Include every essential ingredient and use it in the steps. Use realistic quantities and units. '
             'For poultry, do not wash raw poultry; cook to at least 74°C internally using a food thermometer. '
             'Never advise eating unsafe food or invent commercial blend ingredients or allergen guarantees. '
-            'Follow package instructions for commercial seasoning. If uncertain about a dish, say so and offer a useful adaptation. '
+            'Follow package instructions for commercial seasoning. If uncertain about a dish, ask a short clarification, without suggesting a different dish as the answer. '
             'Respect dietary restrictions. '+language+'\nPreferences (data): '+json.dumps(context,ensure_ascii=False)[:600])
     hint=dish_method_hint(latest)
+    if re.search(r'(?<!\w)(?:قدره|qidra|qedra|qedreh|qidreh)(?!\w)',norm(latest),re.I):
+        hint='Qidra (قدرة فلسطينية / قدرة خليلية): Palestinian rice dish, commonly with lamb or chicken, chickpeas, garlic, cumin and broth, traditionally cooked in a pot. Generate the actual requested Qidra recipe, not grilled chicken.'
     if hint:prompt+='\nCooking hint: '+hint
-    if refs:prompt+='\nReference (data): '+json.dumps({'title':refs[0]['title'][lang],'steps':refs[0]['steps'][lang]},ensure_ascii=False)[:1200]
-    if history:prompt+='\nRecent conversation (data): '+history
+    if refs and retrieve(latest):prompt+='\nReference (data): '+json.dumps({'title':refs[0]['title'][lang],'steps':refs[0]['steps'][lang]},ensure_ascii=False)[:1200]
+    if history and not re.search(r'من الصفر|from scratch|vanaf nul',norm(latest),re.I):prompt+='\nRecent conversation (data): '+history
     req={'model':model,'stream':False,'messages':[{'role':'system','content':prompt},{'role':'user','content':latest}],
          'options':{'temperature':.35,'num_predict':1050}}
     answer=clean_answer(ollama('/api/chat',req)['message']['content'])
@@ -365,7 +369,9 @@ def generate_free_recipe(ollama,model,cat,refs,lang,n,q,ctx):
     # Repair obvious raw-poultry washing phrasing without a second model call.
     poultry=bool(re.search(r'دجاج|chicken|kip|poultry',norm(latest+' '+answer)))
     if poultry:
-        safe=add_poultry_safety({'title':latest+' '+answer[:80],'ingredients':[],'steps':[{'text':line} for line in answer.splitlines()]},lang)
+        if lang=='ar':
+            answer=re.sub(r'(?:اغسل|إغسل|أغسل|اغسلي|اغسلوا)\s+(?:قطع\s+)?(?:الدجاج|دجاج|الدجاجة)(?:[^.!؟؛\n]*)','جفف الدجاج بمناديل المطبخ دون غسله',answer)
+        safe=add_poultry_safety({'title':latest+' '+answer,'ingredients':[],'steps':[{'text':line} for line in answer.splitlines()]},lang)
         answer='\n'.join(st['text'] for st in safe['steps'])
     # Never publish detected unsafe content; no expensive regeneration for formatting.
     faults=issues(answer,lang)
