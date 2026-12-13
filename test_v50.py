@@ -215,3 +215,30 @@ class Culinary50Tests(unittest.TestCase):
   obj['steps'][-1]['text']='Cook chicken to 74°C using a food thermometer.'
   fixed=c.add_poultry_safety(obj,'en')
   self.assertEqual(fixed['steps'][-1]['text'],obj['steps'][-1]['text'])
+
+ def test_followup_intents_across_languages(self):
+  for q,lang,kind in [
+    ('ما عندي هيل وكركم، شو ممكن أستخدم بدلهم وكيف أعدل الوصفة؟','ar','substitution'),
+    ('What can I use instead of cardamom in this recipe?','en','substitution'),
+    ('Ik heb geen kardemom, hoe pas ik het recept aan?','nl','substitution'),
+    ('كيف أعمل كبسة دجاج لأربعة أشخاص؟','ar','recipe'),
+    ('اكتب الوصفة كاملة بدون هيل','ar','recipe'),
+    ('كيف اصلح الوصفة اذا حار كثير','ar','rescue')]:
+   self.assertEqual(c.classify(q,lang),kind,q)
+ def test_known_substitution_without_model(self):
+  q='ما عندي هيل وكركم، شو ممكن أستخدم بدلهم وكيف أعدل الوصفة؟'
+  a=c.local_substitution(q,'ar')
+  self.assertIsNotNone(a);self.assertIn('الهيل',a);self.assertIn('الكركم',a)
+  self.assertIsNone(c.local_substitution('ما عندي هيل وكركم وكمون','ar'))
+  self.assertIsNone(c.local_substitution('حساسية من هيل','ar'))
+ def test_reference_kabsa_with_neutral_defaults(self):
+  r=c.retrieve('كبسة')[0]
+  a=c.reference_answer(r,'كيف أعمل كبسة دجاج؟',{'diet':'none','spiceId':'any'},'ar',server.CULINARY)
+  self.assertIn('400 غ',a);self.assertIn('74°م',a)
+  self.assertIsNone(c.reference_answer(r,'كبسة بدون دجاج',{},'ar',server.CULINARY))
+ def test_followup_does_not_inherit_premix_from_history(self):
+  q=json.dumps({'latest_request':'chicken recipe','recent_context':[{'role':'assistant','content':'Follow the package label for Chicken seasoning.'}]})
+  with patch.object(server,'ollama',return_value={'message':{'content':json.dumps(self.sample())}}) as m:
+   c.generate(server.ollama,{'model':'mock'},server.CULINARY,[],'en',4,'mock',q,{})
+   ids=m.call_args.args[1]['format']['properties']['ingredients']['items']['properties']['product_id']['enum']
+   self.assertNotIn('chicken-spices',ids)
