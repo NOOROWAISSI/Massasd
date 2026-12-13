@@ -103,3 +103,31 @@ body{background:#e9d6b1!important;overflow-x:hidden!important}
 @media(max-width:1100px) and (min-width:1000px){.product-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
 @media(max-width:999px){.browser{grid-template-columns:minmax(0,1fr)!important}.product-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}.product-card{aspect-ratio:auto;min-height:185px!important}}
 @media(max-width:600px){.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+
+/* Branded, scan-friendly QR product ticket */
+#qrModal{backdrop-filter:blur(7px);background:#171b10b8}
+#qrModal .qr-premium{box-sizing:border-box;width:min(620px,96vw)!important;max-height:94dvh;overflow:auto;padding:0!important;border:1px solid #b89a58;border-radius:16px!important;background:#f2e4c6!important;box-shadow:0 30px 100px #0008}
+#qrModal.open .qr-premium{animation:qr-card-in .32s cubic-bezier(.2,.75,.25,1) both}
+@keyframes qr-card-in{from{opacity:0;transform:translateY(22px) scale(.96)}to{opacity:1;transform:none}}
+#qrModal .qr-brand{display:flex;align-items:center;justify-content:center;gap:16px;padding:19px 42px;background:radial-gradient(ellipse at 30% 0,#626440,#282d19 80%);color:#e7c785;border-bottom:2px solid #b89958}
+#qrModal .qr-brand img{width:76px!important;height:54px!important;object-fit:contain;padding:0!important;margin:0!important;background:none!important}
+#qrModal .qr-brand b{display:block;font:700 21px 'DM Sans',sans-serif;letter-spacing:4px}
+#qrModal .qr-brand small{font:9px 'DM Sans',sans-serif;letter-spacing:1.4px;color:#e8d6ad}
+#qrModal .close{z-index:2;color:#f7e6c3!important;left:10px;top:10px;width:32px;height:32px;border:1px solid #c7ab6b66;border-radius:50%;line-height:26px}
+#qrModal .qr-body{padding:20px 28px 18px;background:radial-gradient(ellipse at 50% 20%,#fff4dcdd,#e1c79b55),url('/assets/parchment-v36.webp') center/420px}
+#qrModal .qr-body .eyebrow{justify-content:center;font-size:10px;letter-spacing:2px}
+#qrModal h3{font-size:34px!important;margin:5px 0!important;color:#292d19}
+#qrModal #qrProduct{font-size:14px;color:#55462e;margin:5px 0 18px;line-height:1.6}
+#qrModal .qr-ticket{display:grid;grid-template-columns:1fr 1fr;direction:ltr;align-items:stretch;border:1px solid #bda16b;border-radius:10px;overflow:hidden;background:#fff5df;box-shadow:0 6px 18px #79572c20}
+#qrModal .qr-pack,#qrModal .qr-scan{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:15px 10px;min-width:0}
+#qrModal .qr-pack{background:radial-gradient(ellipse at 50% 35%,#fff1d0,#d6b57d80),url('/assets/parchment-v36.webp') center/250px;border-right:1px dashed #bda16b}
+#qrModal .qr-pack img{width:100%!important;height:clamp(115px,22vh,190px)!important;object-fit:contain;background:none!important;padding:0!important;margin:0!important;filter:drop-shadow(0 7px 6px #4d361f44)}
+#qrModal .qr-ticket span{font:9px 'DM Sans',sans-serif;letter-spacing:1.5px;color:#74603e;text-align:center}
+#qrModal #qrImage{display:block;width:min(100%,210px)!important;height:auto!important;aspect-ratio:1;object-fit:contain;padding:8px!important;margin:0!important;background:#fff!important;image-rendering:pixelated;box-sizing:border-box}
+#qrModal #qrImage[hidden]{display:none!important}
+#qrModal #qrUrl{font:11px/1.5 'DM Sans',sans-serif;color:#665437;overflow-wrap:anywhere;margin:14px 0}
+#qrModal #downloadQr{display:block;width:100%;padding:13px 18px;background:linear-gradient(125deg,#42472b,#292d19)!important;color:#f5e5bf!important;border:1px solid #a68c51;border-radius:6px;font-size:14px}
+#qrModal .qr-disclaimer{display:block;font-size:10px;color:#746448;margin-top:10px;line-height:1.6}
+#qrModal .qr-footer{display:flex;align-items:center;justify-content:space-between;padding:10px 24px;background:#292d19;color:#dfc68f;font:9px 'DM Sans',sans-serif;letter-spacing:1.3px}
+@media(max-width:480px){#qrModal{padding:10px}#qrModal .qr-body{padding:14px}#qrModal .qr-brand{gap:8px;padding:14px 35px}#qrModal .qr-brand b{font-size:17px}#qrModal .qr-brand small{font-size:7px}#qrModal .qr-ticket span{font-size:7px;letter-spacing:.5px}}
+@media(prefers-reduced-motion:reduce){#qrModal.open .qr-premium{animation:none}}
