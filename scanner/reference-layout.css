@@ -157,3 +157,10 @@ main .chef-section .chat-input{background:#171d1280!important;border:1px solid #
 main .chef-section .chat-input span:last-child{background:#d8b56e!important;color:#292d19!important;display:grid;place-items:center;width:32px;height:32px;border-radius:5px}
 main .chef-section .demo-caption{color:#d7c7a4!important;font-size:11px!important}
 @media(max-width:850px){main .chef-section{grid-template-columns:1fr!important;padding:42px 7%!important}main .chef-section .chef-card{justify-self:center!important}}
+
+/* Package preview follows the selected net weight, without moving the spice bowl. */
+#texture>.filled-jar[data-shape]{left:24%!important;width:56%!important;top:auto!important;bottom:5%!important;transform-origin:50% 100%;transition:height .2s ease,width .2s ease}
+#texture>.filled-jar[data-weight="100"]{height:82%!important}
+#texture>.filled-jar[data-weight="110"]{height:91%!important}
+#texture>.filled-jar[data-weight="200"]{height:83%!important;width:51%!important;left:27%!important}
+#texture>.filled-jar[data-weight="250"]{height:94%!important}
