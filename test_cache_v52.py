@@ -101,7 +101,7 @@ class HTTPTests(unittest.TestCase):
         calls=[];start=threading.Barrier(10)
         def generate(*args):self.guard.acquire();calls.append(1);time.sleep(.25);return 'Validated soup recipe'
         def work(_):start.wait();return self.request('Recipe for tomato soup')
-        with patch.object(server.culinary50,'generate',side_effect=generate):
+        with patch.object(server.culinary50,'generate_free_recipe',side_effect=generate):
             with ThreadPoolExecutor(max_workers=10) as pool:rows=list(pool.map(work,range(10)))
             self.assertEqual(len(calls),1);self.assertTrue(all(status==200 and d['answer']=='Validated soup recipe' for status,d in rows));self.assertEqual(self.request('How do I make tomato soup?')[1]['cache'],'hit')
         self.assertEqual(self.guard.stats()['active'],0)
@@ -109,7 +109,7 @@ class HTTPTests(unittest.TestCase):
         self.assertEqual(self.request('Recipe for maqluba')[0],200)
         entered=threading.Event();release=threading.Event()
         def generate(*args):self.guard.acquire();entered.set();release.wait(3);return 'Validated recipe'
-        with patch.object(server.culinary50,'generate',side_effect=generate):
+        with patch.object(server.culinary50,'generate_free_recipe',side_effect=generate):
             with ThreadPoolExecutor(max_workers=3) as pool:
                 f=pool.submit(self.request,'Recipe for tomato soup');self.assertTrue(entered.wait(2))
                 g=pool.submit(self.request,'Recipe for pizza')
@@ -133,9 +133,9 @@ class HTTPTests(unittest.TestCase):
             status,d=self.request('اي بهارات سمك',{'language':'ar','servings':4})
             self.assertEqual(status,200);self.assertEqual(d['cache'],'hit');self.assertEqual(m.call_count,2)
     def test_failed_recipe_never_cached(self):
-        with patch.object(server.culinary50,'generate',side_effect=ValueError('bad')):
+        with patch.object(server.culinary50,'generate_free_recipe',side_effect=ValueError('bad')):
             self.assertEqual(self.request('Recipe for pizza')[0],502)
-        with patch.object(server.culinary50,'generate',return_value='Valid') as m:
+        with patch.object(server.culinary50,'generate_free_recipe',return_value='Valid') as m:
             self.assertEqual(self.request('Recipe for pizza')[1]['cache'],'miss');m.assert_called_once()
             self.assertEqual(self.request('Recipe for pizza')[1]['cache'],'hit');m.assert_called_once()
 
