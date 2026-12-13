@@ -434,10 +434,10 @@ def generate_free_recipe(ollama,model,cat,refs,lang,n,q,ctx):
     """One natural-language generation; no schema, product IDs or culinary caps."""
     from culinary_v30 import clean_answer
     language={'ar':'Arabic only. Use headings المكونات and الخطوات.','en':'English only. Use headings Ingredients and Steps.','nl':'Dutch only. Use headings Ingrediënten and Bereiding.'}[lang]
-    latest=q; history=''
+    latest=q; history=''; scale_only=False
     if q.startswith('{'):
         try:
-            data=json.loads(q);latest=data.get('latest_request',q);history=json.dumps(data.get('recent_context',[]),ensure_ascii=False)[-1800:]
+            data=json.loads(q);latest=data.get('latest_request',q);history=json.dumps(data.get('recent_context',[]),ensure_ascii=False)[-4000:];scale_only=data.get('scale_only') is True
         except (ValueError,TypeError,AttributeError):pass
     selected=next((p for p in cat if p['id']==ctx.get('spiceId')),None)
     personalize=bool(re.search(r'حسب ذوقي|بصمه|تفضيلاتي|my taste|my preferences|flavor dna|mijn smaak|mijn voorkeur',norm(latest),re.I))
@@ -458,7 +458,8 @@ def generate_free_recipe(ollama,model,cat,refs,lang,n,q,ctx):
     facts=retrieve_dish_facts(latest)
     if facts:prompt+='\nDish identity and cooking facts (use these, not a different recipe): '+ ' '.join(facts[:2])
     # New dish requests are independent. Only genuine follow-ups inherit conversation.
-    if history and not facts and not retrieve(latest) and re.search(r'بدل|عدل|نفس|الحصص|الوصفه السابقه|instead|adjust|previous|same|servings|replace|vorige|pas aan|vervang',norm(latest),re.I):prompt+='\nRecent conversation (data): '+history
+    if scale_only and history:prompt+='\nScale ONLY the exact previous recipe below. Preserve its title, every ingredient, preparation and method. Change quantities proportionally to the target servings; do not introduce or remove ingredients. Keep temperatures and cooking times appropriate. Previous recipe: '+history
+    elif history and not facts and not retrieve(latest) and re.search(r'بدل|عدل|نفس|الحصص|الوصفه السابقه|instead|adjust|previous|same|servings|replace|vorige|pas aan|vervang',norm(latest),re.I):prompt+='\nRecent conversation (data): '+history
     req={'model':model,'stream':False,'messages':[{'role':'system','content':prompt},{'role':'user','content':latest}],
          'options':{'temperature':.2,'num_predict':1050}}
     answer=clean_answer(ollama('/api/chat',req)['message']['content'])
