@@ -262,3 +262,12 @@ class Culinary50Tests(unittest.TestCase):
     with urllib.request.urlopen(req) as response: result=json.load(response)
     self.assertEqual(result['source'],'direct-local-ai');self.assertEqual(m.call_count,1)
   finally:http.shutdown();http.server_close()
+
+ def test_direct_arabic_recipe_not_discovery(self):
+  for q in ('كيف اعمل قدرة فلسطينية','كيف أعمل قدرة من الصفر','كيف اعمل قدرة','كيف اعمل مسخن','طريقة تحضير البرياني'):
+   self.assertEqual(c.classify(q,'ar'),'recipe',q)
+ def test_profile_is_opt_in(self):
+  with patch.object(server,'ollama',return_value={'message':{'content':'## Qidra\n### Ingredients\nRice, lamb, chickpeas.\n### Steps\nCook rice with the broth.'}}) as m:
+   c.generate_free_recipe(server.ollama,'mock',server.CULINARY,[],'en',4,'Qidra recipe',{'flavorDNA':{'traits':{'Smoky':95}}})
+   p=m.call_args.args[1]['messages'][0]['content']
+   self.assertNotIn('Smoky',p);self.assertIn('rice dish',p)
