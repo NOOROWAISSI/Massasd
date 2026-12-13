@@ -31,19 +31,19 @@
         "nl": "Grof gebroken zwarte peper"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -89,19 +89,19 @@
         "nl": "Fijn gebroken zwarte peper"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -147,19 +147,19 @@
         "nl": "Zwarte peperkorrels"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -205,19 +205,19 @@
         "nl": "Gemalen zwarte peper"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -263,19 +263,19 @@
         "nl": "Gemalen witte peper"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -321,19 +321,19 @@
         "nl": "Gemalen nootmuskaat"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -379,19 +379,19 @@
         "nl": "Gemalen komijn"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -437,19 +437,19 @@
         "nl": "Paprika, knoflook, ui, peper"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "لم تُدرج حبوب تحتوي على الغلوتين في التركيبة التجريبية؛ حالة العبوة غير مؤكدة.",
-        "en": "No gluten-containing cereals listed in the sample formulation; package status unverified.",
-        "nl": "Geen glutenbevattende granen vermeld in de voorbeeldsamenstelling; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -495,19 +495,19 @@
         "nl": "Gemalen piment"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -553,19 +553,19 @@
         "nl": "Komijn, kurkuma, kardemom, kaneel"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "لم تُدرج حبوب تحتوي على الغلوتين في التركيبة التجريبية؛ حالة العبوة غير مؤكدة.",
-        "en": "No gluten-containing cereals listed in the sample formulation; package status unverified.",
-        "nl": "Geen glutenbevattende granen vermeld in de voorbeeldsamenstelling; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -611,19 +611,19 @@
         "nl": "Komijn, koriander, kardemom, peper"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "لم تُدرج حبوب تحتوي على الغلوتين في التركيبة التجريبية؛ حالة العبوة غير مؤكدة.",
-        "en": "No gluten-containing cereals listed in the sample formulation; package status unverified.",
-        "nl": "Geen glutenbevattende granen vermeld in de voorbeeldsamenstelling; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -669,19 +669,19 @@
         "nl": "Komijn, kurkuma, kardemom, kaneel"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "لم تُدرج حبوب تحتوي على الغلوتين في التركيبة التجريبية؛ حالة العبوة غير مؤكدة.",
-        "en": "No gluten-containing cereals listed in the sample formulation; package status unverified.",
-        "nl": "Geen glutenbevattende granen vermeld in de voorbeeldsamenstelling; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -727,19 +727,19 @@
         "nl": "Komijn, koriander, kardemom, kaneel, kruidnagel"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "لم تُدرج حبوب تحتوي على الغلوتين في التركيبة التجريبية؛ حالة العبوة غير مؤكدة.",
-        "en": "No gluten-containing cereals listed in the sample formulation; package status unverified.",
-        "nl": "Geen glutenbevattende granen vermeld in de voorbeeldsamenstelling; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -785,19 +785,19 @@
         "nl": "Komijn, koriander, knoflook, paprika"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "لم تُدرج حبوب تحتوي على الغلوتين في التركيبة التجريبية؛ حالة العبوة غير مؤكدة.",
-        "en": "No gluten-containing cereals listed in the sample formulation; package status unverified.",
-        "nl": "Geen glutenbevattende granen vermeld in de voorbeeldsamenstelling; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -869,19 +869,19 @@
         "nl": "Gemalen gember"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -927,19 +927,19 @@
         "nl": "Hele gedroogde gember"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -985,19 +985,19 @@
         "nl": "Komijn, koriander, paprika, kaneel"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "لم تُدرج حبوب تحتوي على الغلوتين في التركيبة التجريبية؛ حالة العبوة غير مؤكدة.",
-        "en": "No gluten-containing cereals listed in the sample formulation; package status unverified.",
-        "nl": "Geen glutenbevattende granen vermeld in de voorbeeldsamenstelling; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1069,19 +1069,19 @@
         "nl": "Piment, kaneel, kardemom, peper"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "لم تُدرج حبوب تحتوي على الغلوتين في التركيبة التجريبية؛ حالة العبوة غير مؤكدة.",
-        "en": "No gluten-containing cereals listed in the sample formulation; package status unverified.",
-        "nl": "Geen glutenbevattende granen vermeld in de voorbeeldsamenstelling; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1127,19 +1127,19 @@
         "nl": "Paprika, knoflook, peper, komijn"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "لم تُدرج حبوب تحتوي على الغلوتين في التركيبة التجريبية؛ حالة العبوة غير مؤكدة.",
-        "en": "No gluten-containing cereals listed in the sample formulation; package status unverified.",
-        "nl": "Geen glutenbevattende granen vermeld in de voorbeeldsamenstelling; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1185,19 +1185,19 @@
         "nl": "Peper, piment, kaneel, komijn"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "لم تُدرج حبوب تحتوي على الغلوتين في التركيبة التجريبية؛ حالة العبوة غير مؤكدة.",
-        "en": "No gluten-containing cereals listed in the sample formulation; package status unverified.",
-        "nl": "Geen glutenbevattende granen vermeld in de voorbeeldsamenstelling; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1243,19 +1243,19 @@
         "nl": "Paprika, knoflook, kurkuma, peper"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "لم تُدرج حبوب تحتوي على الغلوتين في التركيبة التجريبية؛ حالة العبوة غير مؤكدة.",
-        "en": "No gluten-containing cereals listed in the sample formulation; package status unverified.",
-        "nl": "Geen glutenbevattende granen vermeld in de voorbeeldsamenstelling; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1301,19 +1301,19 @@
         "nl": "Komijn, koriander, kardemom, kaneel, kruidnagel"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "لم تُدرج حبوب تحتوي على الغلوتين في التركيبة التجريبية؛ حالة العبوة غير مؤكدة.",
-        "en": "No gluten-containing cereals listed in the sample formulation; package status unverified.",
-        "nl": "Geen glutenbevattende granen vermeld in de voorbeeldsamenstelling; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1359,19 +1359,19 @@
         "nl": "Gemalen kaneel"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1417,19 +1417,19 @@
         "nl": "Komijn, koriander, knoflook, peper"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "لم تُدرج حبوب تحتوي على الغلوتين في التركيبة التجريبية؛ حالة العبوة غير مؤكدة.",
-        "en": "No gluten-containing cereals listed in the sample formulation; package status unverified.",
-        "nl": "Geen glutenbevattende granen vermeld in de voorbeeldsamenstelling; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1475,19 +1475,19 @@
         "nl": "Piment, kaneel, peper, kruidnagel"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "لم تُدرج حبوب تحتوي على الغلوتين في التركيبة التجريبية؛ حالة العبوة غير مؤكدة.",
-        "en": "No gluten-containing cereals listed in the sample formulation; package status unverified.",
-        "nl": "Geen glutenbevattende granen vermeld in de voorbeeldsamenstelling; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1533,19 +1533,19 @@
         "nl": "Piment, kaneel, peper, kruidnagel"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "لم تُدرج حبوب تحتوي على الغلوتين في التركيبة التجريبية؛ حالة العبوة غير مؤكدة.",
-        "en": "No gluten-containing cereals listed in the sample formulation; package status unverified.",
-        "nl": "Geen glutenbevattende granen vermeld in de voorbeeldsamenstelling; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1591,19 +1591,19 @@
         "nl": "Peper, kurkuma, ui, knoflook"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "لم تُدرج حبوب تحتوي على الغلوتين في التركيبة التجريبية؛ حالة العبوة غير مؤكدة.",
-        "en": "No gluten-containing cereals listed in the sample formulation; package status unverified.",
-        "nl": "Geen glutenbevattende granen vermeld in de voorbeeldsamenstelling; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1649,19 +1649,19 @@
         "nl": "Anijs, venkel, mahleb"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "لم تُدرج حبوب تحتوي على الغلوتين في التركيبة التجريبية؛ حالة العبوة غير مؤكدة.",
-        "en": "No gluten-containing cereals listed in the sample formulation; package status unverified.",
-        "nl": "Geen glutenbevattende granen vermeld in de voorbeeldsamenstelling; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1707,19 +1707,19 @@
         "nl": "Paprika, knoflook, ui, chili"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "لم تُدرج حبوب تحتوي على الغلوتين في التركيبة التجريبية؛ حالة العبوة غير مؤكدة.",
-        "en": "No gluten-containing cereals listed in the sample formulation; package status unverified.",
-        "nl": "Geen glutenbevattende granen vermeld in de voorbeeldsamenstelling; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1765,19 +1765,19 @@
         "nl": "Gemalen kruidnagel"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1823,19 +1823,19 @@
         "nl": "Piment, kaneel, kardemom, peper"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "لم تُدرج حبوب تحتوي على الغلوتين في التركيبة التجريبية؛ حالة العبوة غير مؤكدة.",
-        "en": "No gluten-containing cereals listed in the sample formulation; package status unverified.",
-        "nl": "Geen glutenbevattende granen vermeld in de voorbeeldsamenstelling; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1881,19 +1881,19 @@
         "nl": "Komijn, kurkuma, kardemom, peper"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "لم تُدرج حبوب تحتوي على الغلوتين في التركيبة التجريبية؛ حالة العبوة غير مؤكدة.",
-        "en": "No gluten-containing cereals listed in the sample formulation; package status unverified.",
-        "nl": "Geen glutenbevattende granen vermeld in de voorbeeldsamenstelling; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1939,19 +1939,19 @@
         "nl": "Komijn, koriander, kardemom, peper"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "لم تُدرج حبوب تحتوي على الغلوتين في التركيبة التجريبية؛ حالة العبوة غير مؤكدة.",
-        "en": "No gluten-containing cereals listed in the sample formulation; package status unverified.",
-        "nl": "Geen glutenbevattende granen vermeld in de voorbeeldsamenstelling; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1997,19 +1997,19 @@
         "nl": "Licht karwijzaad"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2055,19 +2055,19 @@
         "nl": "Karwij (medium variant)"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2113,19 +2113,19 @@
         "nl": "Gemalen kardemom"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2171,19 +2171,19 @@
         "nl": "Tijm, sumak, sesam"
       },
       "allergens": {
-        "ar": "السمسم (ضمن التركيبة التجريبية). مسببات الحساسية الأخرى غير محددة.",
-        "en": "Sesame (in the sample formulation). Other allergens undetermined.",
-        "nl": "Sesam (in de voorbeeldsamenstelling). Andere allergenen niet vastgesteld."
+        "ar": "السمسم",
+        "en": "Sesame",
+        "nl": "Sesam"
       },
       "gluten": {
-        "ar": "لم تُدرج حبوب تحتوي على الغلوتين في التركيبة التجريبية؛ حالة العبوة غير مؤكدة.",
-        "en": "No gluten-containing cereals listed in the sample formulation; package status unverified.",
-        "nl": "Geen glutenbevattende granen vermeld in de voorbeeldsamenstelling; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2229,19 +2229,19 @@
         "nl": "Grove sumak"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2287,19 +2287,19 @@
         "nl": "Lokale sumak (medium)"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2345,19 +2345,19 @@
         "nl": "Turkse sumak"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2403,19 +2403,19 @@
         "nl": "Mango, kurkuma, fenegriek, mosterd"
       },
       "allergens": {
-        "ar": "الخردل (ضمن التركيبة التجريبية). مسببات الحساسية الأخرى غير محددة.",
-        "en": "Mustard (in the sample formulation). Other allergens undetermined.",
-        "nl": "Mosterd (in de voorbeeldsamenstelling). Andere allergenen niet vastgesteld."
+        "ar": "الخردل",
+        "en": "Mustard",
+        "nl": "Mosterd"
       },
       "gluten": {
-        "ar": "لم تُدرج حبوب تحتوي على الغلوتين في التركيبة التجريبية؛ حالة العبوة غير مؤكدة.",
-        "en": "No gluten-containing cereals listed in the sample formulation; package status unverified.",
-        "nl": "Geen glutenbevattende granen vermeld in de voorbeeldsamenstelling; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2461,19 +2461,19 @@
         "nl": "Gemalen anijs"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2519,19 +2519,19 @@
         "nl": "Anijszaad"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2577,19 +2577,19 @@
         "nl": "Gemalen venkel"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2635,19 +2635,19 @@
         "nl": "Venkelzaad"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2693,19 +2693,19 @@
         "nl": "Kurkuma, peper, ui, knoflook"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "لم تُدرج حبوب تحتوي على الغلوتين في التركيبة التجريبية؛ حالة العبوة غير مؤكدة.",
-        "en": "No gluten-containing cereals listed in the sample formulation; package status unverified.",
-        "nl": "Geen glutenbevattende granen vermeld in de voorbeeldsamenstelling; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2751,19 +2751,19 @@
         "nl": "Kardemom, kaneel, kruidnagel, gedroogde limoen"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "لم تُدرج حبوب تحتوي على الغلوتين في التركيبة التجريبية؛ حالة العبوة غير مؤكدة.",
-        "en": "No gluten-containing cereals listed in the sample formulation; package status unverified.",
-        "nl": "Geen glutenbevattende granen vermeld in de voorbeeldsamenstelling; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2835,19 +2835,19 @@
         "nl": "Knoflookpoeder"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2893,19 +2893,19 @@
         "nl": "Knoflookgranulaat"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2951,19 +2951,19 @@
         "nl": "Knoflookblokjes"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -3035,19 +3035,19 @@
         "nl": "Uienpoeder"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -3093,19 +3093,19 @@
         "nl": "Witte uienvlokken"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -3146,24 +3146,24 @@
     "ingredientsVerified": false,
     "generalGuidance": {
       "ingredients": {
-        "ar": "تختلف المكونات حسب طريقة التحضير.",
-        "en": "Ingredients vary by preparation.",
-        "nl": "Ingrediënten verschillen per bereiding."
+        "ar": "بصل، دقيق قمح، زيت نباتي، ملح",
+        "en": "Onion, wheat flour, vegetable oil, salt",
+        "nl": "Ui, tarwebloem, plantaardige olie, zout"
       },
       "allergens": {
-        "ar": "غير محددة؛ قد تختلف مكونات تغليف البصل المقلي وزيت القلي.",
-        "en": "Undetermined; fried onion coating and frying oil ingredients may vary.",
-        "nl": "Niet vastgesteld; ingrediënten van het laagje en de frituurolie kunnen verschillen."
+        "ar": "القمح (الغلوتين)",
+        "en": "Wheat (gluten)",
+        "nl": "Tarwe (gluten)"
       },
       "gluten": {
-        "ar": "غير محدد؛ قد يحتوي تغليف البصل المقلي على دقيق القمح.",
-        "en": "Undetermined; fried onion coating may contain wheat flour.",
-        "nl": "Niet vastgesteld; het laagje rond gebakken ui kan tarwebloem bevatten."
+        "ar": "يحتوي على القمح في الوصفة النموذجية",
+        "en": "Contains wheat in sample recipe",
+        "nl": "Bevat tarwe in voorbeeldrecept"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -3209,19 +3209,19 @@
         "nl": "Zoet paprikapoeder"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -3267,19 +3267,19 @@
         "nl": "Heet paprikapoeder"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -3325,19 +3325,19 @@
         "nl": "Gemalen koriander"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -3383,19 +3383,19 @@
         "nl": "Korianderzaad"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -3441,19 +3441,19 @@
         "nl": "Hele chilipepers"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -3499,19 +3499,19 @@
         "nl": "Kurkuma, koriander, komijn, fenegriek"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "لم تُدرج حبوب تحتوي على الغلوتين في التركيبة التجريبية؛ حالة العبوة غير مؤكدة.",
-        "en": "No gluten-containing cereals listed in the sample formulation; package status unverified.",
-        "nl": "Geen glutenbevattende granen vermeld in de voorbeeldsamenstelling; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -3557,19 +3557,19 @@
         "nl": "Kurkuma"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -3745,19 +3745,19 @@
         "nl": "Oregano"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -3803,19 +3803,19 @@
         "nl": "Marjolein"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -3861,19 +3861,19 @@
         "nl": "Fijne suiker"
       },
       "allergens": {
-        "ar": "لا تظهر مسببات حساسية إلزامية في المكونات المدرجة تجريبياً؛ التركيبة الفعلية غير مؤكدة.",
-        "en": "No mandatory-declaration allergens identified in the listed sample ingredients; actual formulation unverified.",
-        "nl": "Geen verplicht te vermelden allergenen geïdentificeerd in de voorbeeldingrediënten; werkelijke samenstelling niet geverifieerd."
+        "ar": "لا يوجد في المكونات المعروضة",
+        "en": "None in listed ingredients",
+        "nl": "Geen in vermelde ingrediënten"
       },
       "gluten": {
-        "ar": "المكوّن الأساسي لا يحتوي على الغلوتين بطبيعته؛ حالة العبوة غير مؤكدة.",
-        "en": "The base ingredient is naturally gluten-free; package status unverified.",
-        "nl": "Het basisingrediënt is van nature glutenvrij; verpakkingsstatus niet geverifieerd."
+        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
+        "en": "No gluten-containing cereals in listed ingredients",
+        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
       },
       "crossContact": {
-        "ar": "احتمال التلامس أثناء التصنيع غير معروف.",
-        "en": "Manufacturing cross-contact unknown.",
-        "nl": "Kruiscontact tijdens productie onbekend."
+        "ar": "غير محدد",
+        "en": "Not specified",
+        "nl": "Niet gespecificeerd"
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
