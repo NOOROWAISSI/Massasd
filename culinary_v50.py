@@ -42,6 +42,7 @@ def local_substitution(q,lang):
     remainder=t
     for pattern,_ in found:remainder=re.sub(pattern,' ',remainder,flags=re.I)
     remainder=re.sub(r'(?<!\w)(?:و)?(?:ما|مش|عندي|شو|ممكن|استخدم|بدلهم|بدلها|بدله|بديل|بدائل|وكيف|كيف|اعدل|الوصفه|وصفه|الكبسه|كبسه|الدجاج|دجاج|ماذا|يمكن|ان|استبدل|بماذا|من|دون|بدون|بدي|اريد|i|do|not|don.t|have|what|can|use|instead|of|and|how|adjust|the|recipe|substitute|for|kabsa|chicken|ik|heb|geen|wat|kan|in|plaats|van|gebruiken|en|hoe|pas|het|recept|aan|vervangen|alternatief|alternatieven)(?!\w)',' ',remainder,flags=re.I)
+    remainder=re.sub(r'(?<!\w)و(?!\w)',' ',remainder)
     if re.search(r'\w',remainder):return None
     tail={'ar':'باقي المقادير وخطوات الطبخ تبقى كما هي؛ لا تضاعف كمية البهارات الموجودة لتعويض الناقص.','en':'Keep the other ingredients and cooking steps unchanged; do not double existing spices to compensate.','nl':'Laat de overige ingrediënten en bereidingsstappen ongewijzigd; verdubbel de aanwezige specerijen niet.'}[lang]
     return '\n\n'.join([x[1] for x in found]+[tail])
