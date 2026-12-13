@@ -14,6 +14,7 @@ def retrieve(q):
     q=norm(q); return [r for r in KB if any(re.search(r'(?<!\w)'+re.escape(norm(a))+r'(?!\w)',q) for a in r['aliases'])]
 def classify(q,lang):
     t=norm(q)
+    t=re.sub(r'[\u0640\u200b\u200c\u200d\ufeff]', '', t)
     # A request for a complete rewritten recipe is different from targeted advice.
     full=bool(re.search(r'وصفه كامله|اعد كتابه الوصفه|اكتب الوصفه من جديد|full recipe|rewrite (?:the )?recipe|complete recipe|volledig recept|schrijf.*recept opnieuw',t,re.I))
     if not full:
@@ -22,8 +23,12 @@ def classify(q,lang):
         if re.search(r'توافق|يناسب بعض|مع بعض|compatible|pairing|passen.*samen',t,re.I):return 'compatibility'
         if re.search(r'الفرق بين|مقارنه|difference|compare|verschil|vergelijk',t,re.I):return 'comparison'
         if re.search(r'شو بهار|اي بهار|بهارات مناسبه',t):return 'spice_advice'
-    if full or re.search(r'كيف\s*(?:اعمل|بعمل|بنعمل|اسوي|اطبخ|احضر)|طريقه|وصفه|خطوات|من الصفر|مقادير|how (?:do i|to) (?:make|cook|prepare)|hoe (?:maak|kook|bereid)|\b(?:recipe|recept)\b',t,re.I):return 'recipe'
-    return intent(q)
+    if full or re.search(r'كيف\s*(?:اعمل|بعمل|بنعمل|اسوي|اطبخ|احضر|اقدر اعمل|بتنعمل|نعمل)|طريقه|وصفه|خطوات|من الصفر|مقادير|how (?:do i|to) (?:make|cook|prepare)|hoe (?:maak|kook|bereid)|\b(?:recipe|recept)\b',t,re.I):return 'recipe'
+    if re.search(r'^(?:كيف|شلون|ازاي)\s+.*(?:قدره|كبسه|مقلوبه|مسخن)|(?<!\w)(?:قدره فلسطينيه|قدره خليليه)(?!\w)',t) and not re.search(r'ما هي|شو هي|الفرق|مقارنه',t):return 'recipe'
+    k=intent(q)
+    # Only explicit requests for multiple ideas may enter the discovery renderer.
+    if k=='discovery' and not re.search(r'اقترح|اقتراحات|افكار|خيارات|شو اطبخ|ماذا اطبخ|suggest|ideas|options|what (?:can|should) i cook|gerechten voorstellen|ideeen|ideeën|wat kan ik koken',t,re.I):return 'general'
+    return k
 
 def local_substitution(q,lang):
     """Conservative targeted alternatives for a bounded set of common spices.
