@@ -341,6 +341,93 @@ def dish_method_hint(q):
     ]
     return next((hint for pattern,hint in methods if re.search(pattern,q,re.I)),'')
 
+DISH_FACTS = [
+  [
+    "منسف|mansaf",
+    "Mansaf: lamb cooked until tender, jameed (dried fermented yogurt) reconstituted into a sauce, rice cooked separately, shrak bread underneath, lamb and sauce over rice; toasted nuts optional. Jameed sauce is essential to traditional identity. No chickpeas or raisins as defaults."
+  ],
+  [
+    "قدره|qidra|qedra|qedreh|qidreh",
+    "Palestinian Qidra: rice, lamb or chicken, chickpeas, garlic, cumin, turmeric and broth. Cook protein until tender first; cook drained rice with measured hot broth (roughly 1.5–2 volumes per volume dry rice depending on rice), covered on low heat about 15–25 minutes, then rest. Rice is part of the dish, not a side. No barley seasoning."
+  ],
+  [
+    "مجدرة|مجدرة|mujadara|mujaddara",
+    "Mujadara: lentils, rice or bulgur, browned onions, oil, salt and cumin optional. Cook lentils partially before adding grain; do not substitute meat."
+  ],
+  [
+    "ملوخيه|molokhia|mulukhiyah",
+    "Molokhia: jute leaves cooked in broth with garlic and coriander; regional methods differ. Serve with rice and optional chicken."
+  ],
+  [
+    "فلافل|falafel",
+    "Falafel: soaked dried chickpeas, drained and ground with herbs, onion and spices; form patties, fry until cooked. Do not use canned chickpeas as the default for traditional fried falafel."
+  ],
+  [
+    "كشري|koshari|kushari",
+    "Egyptian koshari: rice, lentils, pasta, chickpeas, tomato sauce and crisp fried onions; cook components separately, then assemble."
+  ],
+  [
+    "فتوش|fattoush",
+    "Fattoush: fresh vegetables, toasted or fried flatbread, sumac and lemon-olive oil dressing; add bread just before serving."
+  ],
+  [
+    "تبوله|tabbouleh|tabouleh",
+    "Tabbouleh: parsley-forward salad with mint, tomato, fine bulgur, lemon and olive oil; not a rice dish."
+  ],
+  [
+    "شاورما|shawarma",
+    "Shawarma: thinly sliced seasoned meat or chicken, cooked thoroughly, served with flatbread and suitable sauces; home skillet or oven is an adaptation."
+  ],
+  [
+    "برياني|biryani",
+    "Biryani: seasoned protein or vegetables and basmati rice, typically parboiled then layered and finished covered; regional variants differ."
+  ],
+  [
+    "كنافه|kunafa|knafeh",
+    "Kunafa: shredded pastry or semolina crust, suitable cheese or cream filling, butter or ghee and sugar syrup; distinguish regional styles."
+  ],
+  [
+    "مندي|mandi",
+    "Mandi: fragrant rice and seasoned tender meat or chicken; traditional pit cooking, home oven is an adaptation. Rice and protein must both be prepared."
+  ],
+  [
+    "شكشوكه|shakshuka",
+    "Shakshuka: eggs cooked in a tomato and pepper sauce; do not confuse with scrambled eggs."
+  ],
+  [
+    "محشي|mahshi",
+    "Mahshi: hollowed vegetables or leaves stuffed with seasoned rice, sometimes meat; cook in appropriate liquid until filling is done."
+  ],
+  [
+    "ملفوف|malfouf",
+    "Malfouf: cabbage leaves wrapped around rice filling, often with meat, cooked with garlic and lemon until tender."
+  ],
+  [
+    "stamppot|ستامبوت",
+    "Dutch stamppot: mashed potatoes combined with cooked vegetables, often served with sausage; variations include kale and carrot/onion."
+  ],
+  [
+    "carbonara|كاربونارا",
+    "Traditional carbonara: pasta, eggs, pecorino, guanciale and black pepper; combine off heat, use pasta water to emulsify; cream is an adaptation."
+  ],
+  [
+    "risotto|ريزوتو",
+    "Risotto: short-grain risotto rice, hot stock gradually added while stirring, finish with butter and cheese as appropriate."
+  ],
+  [
+    "لازانيا|lasagna|lasagne",
+    "Lasagna: layered pasta sheets, sauce and cheese or bechamel; bake until cooked through."
+  ],
+  [
+    "حمص|hummus",
+    "Hummus dip: cooked chickpeas, tahini, lemon, garlic and salt blended; distinguish chickpeas as an ingredient from the dish."
+  ]
+]
+
+def retrieve_dish_facts(question):
+    q=norm(question)
+    return [fact for aliases,fact in DISH_FACTS if re.search(r'(?<!\w)(?:'+aliases+r')(?!\w)',q,re.I)]
+
 def generate_free_recipe(ollama,model,cat,refs,lang,n,q,ctx):
     """One natural-language generation; no schema, product IDs or culinary caps."""
     from culinary_v30 import clean_answer
@@ -366,9 +453,12 @@ def generate_free_recipe(ollama,model,cat,refs,lang,n,q,ctx):
         hint='Qidra (قدرة فلسطينية / قدرة خليلية): Palestinian rice dish, commonly with lamb or chicken, chickpeas, garlic, cumin and broth, traditionally cooked in a pot. Generate the actual requested Qidra recipe, not grilled chicken.'
     if hint:prompt+='\nCooking hint: '+hint
     if refs and retrieve(latest):prompt+='\nReference (data): '+json.dumps({'title':refs[0]['title'][lang],'steps':refs[0]['steps'][lang]},ensure_ascii=False)[:1200]
-    if history and not re.search(r'من الصفر|from scratch|vanaf nul',norm(latest),re.I):prompt+='\nRecent conversation (data): '+history
+    facts=retrieve_dish_facts(latest)
+    if facts:prompt+='\nDish identity and cooking facts (use these, not a different recipe): '+ ' '.join(facts[:2])
+    # New dish requests are independent. Only genuine follow-ups inherit conversation.
+    if history and not facts and not retrieve(latest) and re.search(r'بدل|عدل|نفس|الحصص|الوصفه السابقه|instead|adjust|previous|same|servings|replace|vorige|pas aan|vervang',norm(latest),re.I):prompt+='\nRecent conversation (data): '+history
     req={'model':model,'stream':False,'messages':[{'role':'system','content':prompt},{'role':'user','content':latest}],
-         'options':{'temperature':.35,'num_predict':1050}}
+         'options':{'temperature':.2,'num_predict':1050}}
     answer=clean_answer(ollama('/api/chat',req)['message']['content'])
     if not answer:raise ValueError('Empty recipe response')
     # Repair obvious raw-poultry washing phrasing without a second model call.
