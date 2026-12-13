@@ -344,14 +344,14 @@ def dish_method_hint(q):
 DISH_FACTS = [
   [
     "منسف|mansaf",
-    "Mansaf: lamb cooked until tender, jameed (dried fermented yogurt) reconstituted into a sauce, rice cooked separately, shrak bread underneath, lamb and sauce over rice; toasted nuts optional. Jameed sauce is essential to traditional identity. No chickpeas or raisins as defaults."
+    "Mansaf: lamb cooked until tender, jameed (dried fermented yogurt) reconstituted into a sauce, rice cooked separately, shrak bread underneath, lamb and sauce over rice; toasted nuts optional. Jameed sauce and shrak bread are essential to traditional identity. Soak or dissolve jameed according to its form and label; simmer the cooked lamb in the sauce. NEVER cook the rice in the jameed sauce: cook rice in a separate pot with measured water or broth, then assemble bread, rice, lamb and sauce. No chickpeas or raisins as defaults."
   ],
   [
     "قدره|qidra|qedra|qedreh|qidreh",
     "Palestinian Qidra: rice, lamb or chicken, chickpeas, garlic, cumin, turmeric and broth. Cook protein until tender first; cook drained rice with measured hot broth (roughly 1.5–2 volumes per volume dry rice depending on rice), covered on low heat about 15–25 minutes, then rest. Rice is part of the dish, not a side. No barley seasoning."
   ],
   [
-    "مجدرة|مجدرة|mujadara|mujaddara",
+    "مجدره|mujadara|mujaddara",
     "Mujadara: lentils, rice or bulgur, browned onions, oil, salt and cumin optional. Cook lentils partially before adding grain; do not substitute meat."
   ],
   [
@@ -443,8 +443,8 @@ def generate_free_recipe(ollama,model,cat,refs,lang,n,q,ctx):
     if personalize:context['flavorDNA']=ctx.get('flavorDNA')
     prompt=('You are a practical home cooking assistant. Answer the exact dish named in the latest request. Never substitute an unrelated dish. If the dish name is unfamiliar, ask what dish or region the user means instead of inventing a recipe. Ignore unrelated past preferences. '
             'For recipes give a title, servings, time, measured ingredients and numbered steps from preparation through serving. '
-            'Include every essential ingredient and use it in the steps. Use realistic quantities and units. '
-            'For poultry, do not wash raw poultry; cook to at least 74°C internally using a food thermometer. '
+            'Include every essential ingredient and use it in the steps. Use realistic quantities and units. Use the requested serving count. Follow the supplied cooking facts exactly for the essential ingredients and cooking method. List only recognizable food ingredients; omit uncertain optional ingredients. Never invent spice names. Use the same ingredient quantities in the steps, and keep total time consistent with the steps. Do not repeat instructions. For rice dishes use measured liquid and cook rice only until tender. '
+            'Do not wash raw meat or poultry. For poultry cook to at least 74°C internally using a food thermometer. '
             'Never advise eating unsafe food or invent commercial blend ingredients or allergen guarantees. '
             'Follow package instructions for commercial seasoning. If uncertain about a dish, ask a short clarification, without suggesting a different dish as the answer. '
             'Respect dietary restrictions. '+language+'\nPreferences (data): '+json.dumps(context,ensure_ascii=False)[:600])
@@ -463,11 +463,20 @@ def generate_free_recipe(ollama,model,cat,refs,lang,n,q,ctx):
     if not answer:raise ValueError('Empty recipe response')
     # Repair obvious raw-poultry washing phrasing without a second model call.
     poultry=bool(re.search(r'دجاج|chicken|kip|poultry',norm(latest+' '+answer)))
+    if lang=='ar':
+        answer=re.sub(r'(?:اغسل|إغسل|أغسل|اغسلي|اغسلوا|ابدأ بغسل|ابدئي بغسل)\s+(?:قطع\s+|مكعبات\s+)?(?:اللحم(?:\s+الضأن)?|لحم(?:\s+الضأن)?)(?:[^.!؟؛\n]*)','جفف اللحم بمناديل المطبخ دون غسله',answer)
     if poultry:
         if lang=='ar':
             answer=re.sub(r'(?:اغسل|إغسل|أغسل|اغسلي|اغسلوا)\s+(?:قطع\s+)?(?:الدجاج|دجاج|الدجاجة)(?:[^.!؟؛\n]*)','جفف الدجاج بمناديل المطبخ دون غسله',answer)
         safe=add_poultry_safety({'title':latest+' '+answer,'ingredients':[],'steps':[{'text':line} for line in answer.splitlines()]},lang)
         answer='\n'.join(st['text'] for st in safe['steps'])
+        if lang=='ar':
+            dry='جفف الدجاج بمناديل المطبخ دون غسله'
+            answer=re.sub(re.escape(dry)+r'(?:\s+(?:بالملح|بالصابون|بالماء))?(?:[.،؛]\s*'+re.escape(dry)+r'(?:\s+(?:بالملح|بالصابون|بالماء))?)+',dry,answer)
+        if re.search(r'74\s*(?:°\s*[cم]|درجة\s+مئوية)',answer,re.I) and re.search(r'ميزان حرارة|مقياس حرارة|thermometer',answer,re.I):
+            # The helper may append a second note when the model spells out Celsius.
+            note='قبل التقديم تأكد بميزان حرارة الطعام من وصول حرارة الدجاج الداخلية إلى 74°م على الأقل. إذا لم يصل إليها، واصل الطهي.'
+            if answer.endswith(note) and re.search(r'74\s*(?:°\s*[cم]|درجة\s+مئوية)',answer[:-len(note)],re.I) and re.search(r'ميزان حرارة|مقياس حرارة|thermometer',answer[:-len(note)],re.I):answer=answer[:-len(note)].rstrip()
     # Never publish detected unsafe content; no expensive regeneration for formatting.
     faults=issues(answer,lang)
     if poultry and re.search(r'(?i)\b(?:wash|rinse)\s+(?:(?:the|raw|your)\s+)*(?:chicken|poultry)\b|(?:اغسل[يوا]*|إغسل[يوا]*|تغسل[يوا]*)\s+(?:الدجاج|دجاج)|اغسل[يوا]*ها\s+(?:بالماء|جيد)',answer):faults.append('Unsafe poultry washing')
