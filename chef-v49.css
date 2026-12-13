@@ -68,3 +68,24 @@ dialog.chef-inspiration-v53::backdrop{background:#23190fb3;backdrop-filter:blur(
 .chef-inspiration-grid figure:first-child img{aspect-ratio:8/3}
 .chef9 .chef-voice-primary{display:inline-flex;margin:10px 0!important;background:#85481f!important;border-color:#85481f!important;padding:11px 20px!important}
 @media(max-width:650px){.chef-inspiration-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.chef-inspiration-grid figure:first-child{grid-column:span 2}.chef-inspiration-grid figure:first-child img{aspect-ratio:4/3}}
+
+/* V54 campaign viewer, designed around the actual portrait campaign assets. */
+dialog.chef-campaign-v54{box-sizing:border-box;width:min(950px,94vw);max-width:94vw;max-height:92vh;padding:0;margin:auto;border:1px solid #b7a379;border-radius:24px;background:#f7f0df;color:#273e2b;overflow:auto;box-shadow:0 30px 100px #17271c80}
+.chef-campaign-v54::backdrop{background:#12291ed1;backdrop-filter:blur(8px)}
+.campaign-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:0}
+.campaign-art{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:radial-gradient(ellipse at top,#31563d,#142d20);padding:22px}
+.campaign-art .campaign-main{display:block;width:auto;max-width:100%;height:min(65vh,560px);object-fit:contain;border-radius:9px;box-shadow:0 10px 35px #0006}
+.campaign-controls{display:flex;align-items:center;gap:20px;color:#f8e9c8;font:12px Arial,sans-serif;letter-spacing:2px}
+.campaign-controls button{width:36px;height:36px;border-radius:50%;border:1px solid #ffffff55;background:#ffffff12;color:#fff;font-size:26px;line-height:1;cursor:pointer}
+.campaign-copy{padding:clamp(20px,4vw,44px);display:flex;flex-direction:column;justify-content:space-between;gap:24px;min-width:0;background:linear-gradient(140deg,#fffaf0,#f3e8d0)}
+.campaign-copy header{display:flex;align-items:center;justify-content:space-between;gap:8px;font:700 10px Arial,sans-serif;letter-spacing:2px}
+.campaign-copy header button{border:1px solid #c5b58f;border-radius:50%;background:transparent;color:#273e2b;font-size:26px;width:38px;height:38px;cursor:pointer}
+.campaign-kicker{font:700 10px Arial,sans-serif;letter-spacing:2.5px;color:#927037}
+.campaign-copy h2{font:700 clamp(30px,4vw,54px)/1.03 Georgia,serif;letter-spacing:-.02em;color:#23412c;margin:12px 0 18px}
+.campaign-copy p{font:16px/1.6 Georgia,serif;color:#665a43;margin:0}
+.campaign-thumbs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px}
+.campaign-thumbs button{padding:3px;border:1px solid transparent;border-radius:8px;background:none;cursor:pointer;opacity:.65;transition:opacity .15s,border-color .15s}
+.campaign-thumbs button[aria-pressed=true]{opacity:1;border:2px solid #31563d;background:#e0e4ce}
+.campaign-thumbs img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:contain;border-radius:4px}
+.campaign-copy small{font:11px/1.5 Arial,sans-serif;color:#796b50}
+@media(max-width:650px){.campaign-layout{grid-template-columns:1fr}.campaign-art{padding:14px}.campaign-art .campaign-main{height:min(48vh,400px)}.campaign-copy{padding:20px;gap:16px}.campaign-copy h2{font-size:32px}.campaign-thumbs{max-width:340px}.campaign-copy header{position:static}}
