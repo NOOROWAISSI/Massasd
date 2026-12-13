@@ -52,3 +52,19 @@ html[dir=rtl] .chef9 .chef-chat-head h2,html[dir=rtl] .chef9 h2{font-family:Aria
 .chef9.chef-expanded>.st-card:last-child{display:none!important}
 
 .cache-v52-tag{display:block;font-size:11px;opacity:.75;margin:8px 0;color:inherit}
+
+/* Final chef usability pass: editorial inspiration gallery and prominent voice action */
+dialog.chef-inspiration-v53{box-sizing:border-box;width:min(1040px,94vw)!important;max-width:94vw!important;height:auto!important;max-height:88vh!important;margin:auto!important;padding:clamp(18px,3vw,32px)!important;border-radius:24px!important;background:#fff8ec!important;color:#422719;border:1px solid #d4b98f;box-shadow:0 24px 90px #281b1255;overflow:auto}
+dialog.chef-inspiration-v53::backdrop{background:#23190fb3;backdrop-filter:blur(5px)}
+.chef-inspiration-v53 header{display:flex;justify-content:space-between;align-items:center;gap:12px;position:sticky;top:0;z-index:2;background:#fff8ec;padding:0 0 12px}
+.chef-inspiration-v53 header h2{font:700 clamp(24px,3vw,36px)/1.2 Georgia,serif;margin:0}
+.chef-inspiration-v53 header button{border:1px solid #d4b98f;background:#efe1c9;color:#422719;width:40px;height:40px;border-radius:50%;font-size:26px;cursor:pointer}
+.chef-inspiration-v53>p{font-size:13px;color:#765a43;margin:0 0 18px}
+.chef-inspiration-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.chef-inspiration-grid figure{margin:0;overflow:hidden;border-radius:16px;border:1px solid #dac7a9;background:#f6e9d6}
+.chef-inspiration-grid img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;background:#f1e4d0}
+.chef-inspiration-grid figcaption{padding:9px 12px;font-size:10px;letter-spacing:2px;color:#67482f}
+.chef-inspiration-grid figure:first-child{grid-column:span 2}
+.chef-inspiration-grid figure:first-child img{aspect-ratio:8/3}
+.chef9 .chef-voice-primary{display:inline-flex;margin:10px 0!important;background:#85481f!important;border-color:#85481f!important;padding:11px 20px!important}
+@media(max-width:650px){.chef-inspiration-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.chef-inspiration-grid figure:first-child{grid-column:span 2}.chef-inspiration-grid figure:first-child img{aspect-ratio:4/3}}
