@@ -342,6 +342,8 @@ def dish_method_hint(q):
     return next((hint for pattern,hint in methods if re.search(pattern,q,re.I)),'')
 
 DISH_FACTS = [
+  ["صنيه دجاج|صينيه دجاج|صينيه الدجاج|صنيه الدجاج|chicken tray bake|chicken traybake|kip ovenschotel", "Chicken tray bake: arrange chicken pieces, potatoes, onions and optional tomatoes in an oven tray with oil and seasonings. Bake in a preheated oven around 190–200°C until potatoes are tender and chicken reaches 74°C internally. Do not turn it into a rice pot dish. Rice is optional separately."],
+  ["شوربه فريكه|شوربه الفريكه|freekeh soup|frikeh soup|freekehsoep", "Freekeh is roasted green wheat, not chickpeas. For a simple soup for four use approximately 100–150 g dry freekeh, onion and 1–1.5 litres broth, adjust consistency as needed. Rinse grain and simmer until tender according to its form. Chicken pieces are optional; chicken broth alone does not require poultry cooking temperature."],
   [
     "منسف|mansaf",
     "Mansaf: lamb cooked until tender, jameed (dried fermented yogurt) reconstituted into a sauce, rice cooked separately, shrak bread underneath, lamb and sauce over rice; toasted nuts optional. Jameed sauce and shrak bread are essential to traditional identity. Soak or dissolve jameed according to its form and label; simmer the cooked lamb in the sauce. NEVER cook the rice in the jameed sauce: cook rice in a separate pot with measured water or broth, then assemble bread, rice, lamb and sauce. No chickpeas or raisins as defaults."
@@ -462,7 +464,9 @@ def generate_free_recipe(ollama,model,cat,refs,lang,n,q,ctx):
     answer=clean_answer(ollama('/api/chat',req)['message']['content'])
     if not answer:raise ValueError('Empty recipe response')
     # Repair obvious raw-poultry washing phrasing without a second model call.
-    poultry=bool(re.search(r'دجاج|chicken|kip|poultry',norm(latest+' '+answer)))
+    poultry_text=norm(latest+' '+answer)
+    poultry_text=re.sub(r'(?:مرق[هة]?|مرقه|مكعب مرق[هة]?|نكهه|بهار|بهارات)\s*(?:ال)?دجاج|(?:chicken|poultry)\s+(?:stock|broth|bouillon|seasoning|flavour|flavor)|kippenbouillon|kipbouillon|kipkruiden', '',poultry_text,flags=re.I)
+    poultry=bool(re.search(r'دجاج|chicken|kip|poultry',poultry_text))
     if lang=='ar':
         answer=re.sub(r'(?:اغسل|إغسل|أغسل|اغسلي|اغسلوا|ابدأ بغسل|ابدئي بغسل)\s+(?:قطع\s+|مكعبات\s+)?(?:اللحم(?:\s+الضأن)?|لحم(?:\s+الضأن)?)(?:[^.!؟؛\n]*)','جفف اللحم بمناديل المطبخ دون غسله',answer)
     if poultry:
