@@ -667,5 +667,150 @@
       "nl": "Kipkruiden zijn een alternatief volgens het etiket."
     },
     "avoid": []
+  },
+  {
+    "title": {
+      "ar": "كبسة الدجاج",
+      "en": "Chicken kabsa",
+      "nl": "Kabsa met kip"
+    },
+    "aliases": [
+      "كبسة",
+      "الكبسة",
+      "kabsa",
+      "kabsah"
+    ],
+    "minutes": 75,
+    "ingredients": [
+      {
+        "name": {
+          "ar": "دجاج بالعظم",
+          "en": "Bone-in chicken",
+          "nl": "Kip met bot"
+        },
+        "amount": 1000,
+        "unit": "g"
+      },
+      {
+        "name": {
+          "ar": "أرز بسمتي",
+          "en": "Basmati rice",
+          "nl": "Basmatirijst"
+        },
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "name": {
+          "ar": "بصل",
+          "en": "Onion",
+          "nl": "Ui"
+        },
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "name": {
+          "ar": "طماطم",
+          "en": "Tomatoes",
+          "nl": "Tomaten"
+        },
+        "amount": 250,
+        "unit": "g"
+      },
+      {
+        "name": {
+          "ar": "معجون طماطم",
+          "en": "Tomato paste",
+          "nl": "Tomatenpuree"
+        },
+        "amount": 30,
+        "unit": "g"
+      },
+      {
+        "name": {
+          "ar": "زيت نباتي",
+          "en": "Vegetable oil",
+          "nl": "Plantaardige olie"
+        },
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "name": {
+          "ar": "ماء أو مرق دجاج غير مملح",
+          "en": "Water or unsalted chicken stock",
+          "nl": "Water of ongezouten kippenbouillon"
+        },
+        "amount": 1000,
+        "unit": "ml"
+      },
+      {
+        "name": {
+          "ar": "ملح (كمية ابتدائية)",
+          "en": "Salt (starting amount)",
+          "nl": "Zout (beginhoeveelheid)"
+        },
+        "amount": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "allspice",
+        "amount": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "ground-cinnamon",
+        "amount": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "ground-cardamom",
+        "amount": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "black-pepper",
+        "amount": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "ground-turmeric",
+        "amount": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": {
+      "ar": [
+        "اغسل الأرز وانقعه 20 دقيقة ثم صفّه. جفف الدجاج بمناديل المطبخ دون غسله.",
+        "قطّع البصل والطماطم. سخّن الزيت في قدر واسع وشوّح البصل حتى يلين، ثم حمّر قطع الدجاج من الجانبين.",
+        "أضف البهارات ومعجون الطماطم وقلّب قليلًا، ثم أضف الطماطم والماء أو المرق والملح.",
+        "اتركه يغلي ثم خفّف النار وغطِّ القدر حتى يصل الدجاج إلى 74°م داخليًا بميزان حرارة الطعام. ارفع الدجاج واحتفظ بالمرق.",
+        "أضف الأرز المصفّى إلى القدر مع نحو 1.8 مل من المرق لكل غرام أرز جاف كبداية، واضبط السائل حسب تعليمات العبوة. اتركه يغلي ثم غطّه على نار هادئة 15–20 دقيقة أو حتى ينضج.",
+        "اترك الأرز يرتاح مغطى 10 دقائق، ثم قدّمه مع الدجاج الساخن. اضبط الملح حسب الذوق."
+      ],
+      "en": [
+        "Rinse rice, soak 20 minutes and drain. Pat chicken dry without rinsing.",
+        "Chop onion and tomatoes. Heat oil, soften onion and brown chicken on both sides.",
+        "Stir in spices and tomato paste, then add tomatoes, water or stock and salt.",
+        "Bring to a boil, cover and simmer until chicken reaches 74°C internally on a food thermometer. Remove chicken and reserve broth.",
+        "Add drained rice with about 1.8 ml broth per gram of dry rice as a starting amount; adjust to package directions. Bring to a boil, cover and simmer 15–20 minutes or until tender.",
+        "Rest rice covered for 10 minutes and serve with hot chicken. Adjust salt to taste."
+      ],
+      "nl": [
+        "Spoel rijst, week 20 minuten en giet af. Dep kip droog zonder af te spoelen.",
+        "Snijd ui en tomaten. Verhit olie, fruit ui en bak kip rondom bruin.",
+        "Roer specerijen en tomatenpuree erdoor; voeg tomaten, water of bouillon en zout toe.",
+        "Breng aan de kook, dek af en laat garen tot de kip minstens 74°C vanbinnen bereikt volgens een voedselthermometer. Haal kip uit de pan en bewaar bouillon.",
+        "Voeg uitgelekte rijst toe met circa 1,8 ml bouillon per gram droge rijst als uitgangspunt; pas aan volgens verpakking. Breng aan de kook, dek af en laat 15–20 minuten zacht koken tot gaar.",
+        "Laat rijst 10 minuten afgedekt rusten en serveer met warme kip. Breng op smaak met zout."
+      ]
+    },
+    "tip": {
+      "ar": "هذه وصفة مرجعية منزلية. يمكن استخدام خلطة الكبسة التجارية بدل البهارات الفردية حسب تعليمات العبوة.",
+      "en": "Home-style editorial reference. A commercial kabsa blend may replace the individual spices according to its label.",
+      "nl": "Redactioneel thuisrecept. Gebruik eventueel kabsa-kruidenmix in plaats van losse specerijen volgens het etiket."
+    },
+    "avoid": []
   }
 ]
