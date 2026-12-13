@@ -8,6 +8,7 @@ PRODUCTS=json.loads((ROOT/'scanner/products.json').read_text(encoding='utf-8'))
 BY_ID={p['id']:p for p in PRODUCTS}
 SITE_URL=os.environ.get('SITE_URL','').rstrip('/')
 PORT=int(os.environ.get('MASSAD_PORT','3090'))
+HOST=os.environ.get('MASSAD_HOST','127.0.0.1')
 class Handler(studio.Handler):
     def html(self,body):
         b=body.encode('utf-8');self.send_response(200);self.send_header('Content-Type','text/html; charset=utf-8');self.send_header('Content-Length',str(len(b)));self.end_headers();self.wfile.write(b)
@@ -46,5 +47,7 @@ class Handler(studio.Handler):
         if self.path=='/api/scanner-chef-disabled':return self.reply(410,{'error':'Use MASSAD AI Studio.'})
         return super().do_POST()
 if __name__=='__main__':
-    print(f'MASSAD integrated: http://127.0.0.1:{PORT}/',flush=True)
-    studio.BoundedHTTPServer(('127.0.0.1',PORT),Handler).serve_forever()
+    print(f'MASSAD integrated: http://127.0.0.1:{PORT}/ (bind: {HOST})',flush=True)
+    if HOST != '127.0.0.1':
+        print('LAN mode: use only on a trusted private network. No authentication is configured.',flush=True)
+    studio.BoundedHTTPServer((HOST,PORT),Handler).serve_forever()
