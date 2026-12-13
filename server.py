@@ -149,8 +149,8 @@ class Handler(SimpleHTTPRequestHandler):
             if kind=='recipe':
                 def produce_recipe():
                     answer=culinary50.reference_answer(refs[0],question,ctx,lang,CULINARY) if len(refs)==1 and culinary50.retrieve(question) else None
-                    source='editorial-reference-v50' if answer else 'reviewed-local-ai-v50'
-                    if not answer:answer=culinary50.generate(ollama,{'model':MODEL},CULINARY,refs,lang,culinary50.servings(question,ctx),REVIEW_MODEL,recipe_question,ctx)
+                    source='editorial-reference-v50' if answer else 'direct-local-ai'
+                    if not answer:answer=culinary50.generate_free_recipe(ollama,MODEL,CULINARY,refs,lang,culinary50.servings(question,ctx),recipe_question,ctx)
                     return {'answer':answer,'model':MODEL,'language':lang,'source':source,'intent':kind}
                 try:
                     result,cache_status=CACHE.run(public_recipe(clean,ctx,lang,culinary50.servings(question,ctx)),produce_recipe)
