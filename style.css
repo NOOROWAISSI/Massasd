@@ -29,3 +29,5 @@ body.chef-active .st-hero,body.chef-active .st-wrap>footer{display:none}body.che
 /* Keep scrolling functional while hiding native scrollbar chrome throughout the studio. */
 html,body,*{scrollbar-width:none!important;-ms-overflow-style:none!important}
 *::-webkit-scrollbar{display:none!important;width:0!important;height:0!important}
+
+#unifiedNav .unified-brand{display:flex;align-items:center;gap:10px;text-align:start;white-space:nowrap}#unifiedNav .unified-brand img{width:54px;height:44px;object-fit:contain;background:#fff3d5;border-radius:7px;padding:3px}#unifiedNav .unified-brand span{display:block}#unifiedNav .unified-brand small{letter-spacing:3px}
