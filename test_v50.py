@@ -242,3 +242,23 @@ class Culinary50Tests(unittest.TestCase):
    c.generate(server.ollama,{'model':'mock'},server.CULINARY,[],'en',4,'mock',q,{})
    ids=m.call_args.args[1]['format']['properties']['ingredients']['items']['properties']['product_id']['enum']
    self.assertNotIn('chicken-spices',ids)
+
+ def test_free_recipe_uses_one_unstructured_model_call(self):
+  draft='## Qidra\n4 servings\n### Ingredients\n- 400 g rice\n- 500 g lamb\n- 200 g chickpeas\n### Steps\n1. Cook the lamb.\n2. Add rice and chickpeas.\n3. Simmer until tender.'
+  with patch.object(server,'ollama',return_value={'message':{'content':draft}}) as m:
+   answer=c.generate_free_recipe(server.ollama,'mock',server.CULINARY,[],'en',4,'Qidra recipe',{})
+   self.assertEqual(answer,draft);self.assertEqual(m.call_count,1)
+   self.assertNotIn('format',m.call_args.args[1])
+ def test_free_recipe_repeated_spices_do_not_trigger_regeneration(self):
+  draft='## Rice\n### Ingredients\n- 400 g rice\n- 1 tsp black pepper\n- 1 tsp black pepper\n### Steps\n1. Cook rice with the seasoning.'
+  with patch.object(server,'ollama',return_value={'message':{'content':draft}}) as m:
+   self.assertIn('400 g rice',c.generate_free_recipe(server.ollama,'mock',server.CULINARY,[],'en',4,'rice recipe',{}))
+   self.assertEqual(m.call_count,1)
+ def test_free_recipe_http_path_uses_direct_ai(self):
+  http=server.ThreadingHTTPServer(('127.0.0.1',0),server.Handler);threading.Thread(target=http.serve_forever,daemon=True).start()
+  try:
+   req=urllib.request.Request(f'http://127.0.0.1:{http.server_port}/api/chat',data=json.dumps({'messages':[{'role':'user','content':'Qidra recipe from scratch'}],'context':{'language':'en','servings':4,'diet':'test context'}}).encode(),headers={'Content-Type':'application/json'})
+   with patch.object(server,'ollama',return_value={'message':{'content':'## Qidra\n### Ingredients\n- Rice and lamb\n### Steps\n1. Cook until tender.'}}) as m:
+    with urllib.request.urlopen(req) as response: result=json.load(response)
+    self.assertEqual(result['source'],'direct-local-ai');self.assertEqual(m.call_count,1)
+  finally:http.shutdown();http.server_close()
