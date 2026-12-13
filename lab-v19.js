@@ -120,7 +120,7 @@ function l23schedule(){
 function l21buddyFace(mood){
   const eyes=mood==='sleepy'?'— —':mood==='warning'?'• •':'• •';
   const mouth=mood==='happy'?'◡':mood==='thinking'?'~':mood==='warning'?'︵':'◠';
-  return `<div class="l21buddy ${mood}"><div class="l21cap"></div><div class="l21body"><div class="l21pow"></div><div class="l21label">MASAD</div></div><div class="l21face"><span>${eyes}</span><b>${mouth}</b></div><div class="l21arm left"></div><div class="l21arm right"></div></div>`;
+  return `<div class="l21buddy ${mood}"><div class="l21cap"></div><div class="l21body"><div class="l21pow"></div><div class="l21label">MASSAD</div></div><div class="l21face"><span>${eyes}</span><b>${mouth}</b></div><div class="l21arm left"></div><div class="l21arm right"></div></div>`;
 }
 function l21applyFix(type,id,amt){
   if(!L28MIX.some(p=>p.id===id))return;
