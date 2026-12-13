@@ -26,7 +26,10 @@ def servings(q,ctx):
 
 def reference_answer(r,q,ctx,lang,cat):
     # Canonical method only when no customization beyond serving count is requested.
-    if ctx.get('diet') or ctx.get('spiceId') or (ctx.get('flavorDNA') and re.search(r'حسب ذوقي|بصمة|my taste|my dna|mijn smaak',q,re.I)) or re.search(r'بدون|بلا|نباتي|حساسية|حساسيه|لحم|لحمة|بدجاج|استبدل|باذنجان فقط|بهار المقلوبة الجاهز|ما عندي|ما عندي|خفيف|حار|without|vegan|vegetarian|lamb|beef|allerg|substitut|mild|zonder|vegetar|rund|lam|pittig|using only|only have|no eggplant|no cauliflower|air fryer|airfryer',q,re.I):return None
+    diet=str(ctx.get('diet') or '').strip().casefold()
+    spice=str(ctx.get('spiceId') or '').strip().casefold()
+    if diet not in ('','none','any','all','normal','default','no restrictions','no preference','بدون قيود','عادي','geen','geen voorkeur') or spice not in ('','any','all','none','default') or (ctx.get('flavorDNA') and re.search(r'حسب ذوقي|بصمة|my taste|my dna|mijn smaak',q,re.I)) or re.search(r'بدون|بلا|نباتي|حساسية|حساسيه|لحم|لحمة|بدجاج|استبدل|باذنجان فقط|بهار المقلوبة الجاهز|ما عندي|ما عندي|خفيف|حار|without|vegan|vegetarian|lamb|beef|allerg|substitut|mild|zonder|vegetar|rund|lam|pittig|using only|only have|no eggplant|no cauliflower|air fryer|airfryer',q,re.I):return None
+    if 'kabsa' in r['aliases'] and re.search(r'بدون|باللحم|لحم|لحمه|نباتي|سمك|روبيان|جمبري|بالخضار|بديل|استبدل|without|lamb|beef|fish|shrimp|vegetar|vegan|turkey|duck|rund|lam|vis|garnalen|kalkoen|eend|مندي|برياني',norm(q),re.I):return None
     if r is KB[0] and re.search(r'بطاطا|بطاطس|potato|aardappel',q,re.I):return None
     n=servings(q,ctx); f=n/4; names={p['id']:p[lang] for p in cat}; labels={'ar':('حصص','دقيقة تقريبًا','المكونات','الخطوات','نصيحة البهارات','ملعقة صغيرة','غ','مل','وصفة مرجعية إرشادية؛ عدّل حسب نوع المكونات.'),'en':('servings','min approx.','Ingredients','Steps','Spice tip','tsp','g','ml','Editorial reference; adjust for your ingredients.'),'nl':('porties','min ongeveer','Ingrediënten','Bereiding','Kruidentip','tl','g','ml','Redactioneel basisrecept; pas aan je ingrediënten aan.')}[lang]
     sv,tm,ih,sh,th,tsp,g,ml,note=labels; lines=[]
