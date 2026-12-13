@@ -31,19 +31,19 @@
         "nl": "Grof gebroken zwarte peper"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "الفلفل (قد يسبب حساسية فردية لدى بعض الأشخاص).",
+        "en": "Pepper (individual allergic reactions are possible).",
+        "nl": "Peper (individuele allergische reacties zijn mogelijk)."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -54,6 +54,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1155,
+        "energyKcal": 276,
+        "fat": 3.3,
+        "saturates": 0.6,
+        "carbohydrate": 39,
+        "sugars": 8,
+        "fibre": 25,
+        "protein": 10,
+        "salt": 0.05
       }
     }
   },
@@ -89,19 +100,19 @@
         "nl": "Fijn gebroken zwarte peper"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "الفلفل (قد يسبب حساسية فردية لدى بعض الأشخاص).",
+        "en": "Pepper (individual allergic reactions are possible).",
+        "nl": "Peper (individuele allergische reacties zijn mogelijk)."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -112,6 +123,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1155,
+        "energyKcal": 276,
+        "fat": 3.3,
+        "saturates": 0.6,
+        "carbohydrate": 39,
+        "sugars": 8,
+        "fibre": 25,
+        "protein": 10,
+        "salt": 0.05
       }
     }
   },
@@ -147,19 +169,19 @@
         "nl": "Zwarte peperkorrels"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "الفلفل (قد يسبب حساسية فردية لدى بعض الأشخاص).",
+        "en": "Pepper (individual allergic reactions are possible).",
+        "nl": "Peper (individuele allergische reacties zijn mogelijk)."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -170,6 +192,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1155,
+        "energyKcal": 276,
+        "fat": 3.3,
+        "saturates": 0.6,
+        "carbohydrate": 39,
+        "sugars": 8,
+        "fibre": 25,
+        "protein": 10,
+        "salt": 0.05
       }
     }
   },
@@ -205,19 +238,19 @@
         "nl": "Gemalen zwarte peper"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "الفلفل (قد يسبب حساسية فردية لدى بعض الأشخاص).",
+        "en": "Pepper (individual allergic reactions are possible).",
+        "nl": "Peper (individuele allergische reacties zijn mogelijk)."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -228,6 +261,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1155,
+        "energyKcal": 276,
+        "fat": 3.3,
+        "saturates": 0.6,
+        "carbohydrate": 39,
+        "sugars": 8,
+        "fibre": 25,
+        "protein": 10,
+        "salt": 0.05
       }
     }
   },
@@ -263,19 +307,19 @@
         "nl": "Gemalen witte peper"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "الفلفل (قد يسبب حساسية فردية لدى بعض الأشخاص).",
+        "en": "Pepper (individual allergic reactions are possible).",
+        "nl": "Peper (individuele allergische reacties zijn mogelijk)."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -286,6 +330,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1183,
+        "energyKcal": 282,
+        "fat": 2,
+        "saturates": 0.4,
+        "carbohydrate": 43,
+        "sugars": 9,
+        "fibre": 26,
+        "protein": 10,
+        "salt": 0.02
       }
     }
   },
@@ -321,19 +376,19 @@
         "nl": "Gemalen nootmuskaat"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -344,6 +399,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 2078,
+        "energyKcal": 502,
+        "fat": 36,
+        "saturates": 23.4,
+        "carbohydrate": 28,
+        "sugars": 6,
+        "fibre": 21,
+        "protein": 6,
+        "salt": 0.04
       }
     }
   },
@@ -379,19 +445,19 @@
         "nl": "Gemalen komijn"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -402,6 +468,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1786,
+        "energyKcal": 428,
+        "fat": 22,
+        "saturates": 4,
+        "carbohydrate": 34,
+        "sugars": 7,
+        "fibre": 11,
+        "protein": 18,
+        "salt": 0.4
       }
     }
   },
@@ -437,19 +514,19 @@
         "nl": "Paprika, knoflook, ui, peper"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -460,6 +537,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1359,
+        "energyKcal": 325,
+        "fat": 9,
+        "saturates": 1.6,
+        "carbohydrate": 38,
+        "sugars": 8,
+        "fibre": 22,
+        "protein": 12,
+        "salt": 2
       }
     }
   },
@@ -495,19 +583,19 @@
         "nl": "Gemalen piment"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -518,6 +606,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1478,
+        "energyKcal": 353,
+        "fat": 9,
+        "saturates": 1.6,
+        "carbohydrate": 51,
+        "sugars": 10,
+        "fibre": 22,
+        "protein": 6,
+        "salt": 0.2
       }
     }
   },
@@ -553,19 +652,19 @@
         "nl": "Komijn, kurkuma, kardemom, kaneel"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -576,6 +675,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1359,
+        "energyKcal": 325,
+        "fat": 9,
+        "saturates": 1.6,
+        "carbohydrate": 38,
+        "sugars": 8,
+        "fibre": 22,
+        "protein": 12,
+        "salt": 2
       }
     }
   },
@@ -611,19 +721,19 @@
         "nl": "Komijn, koriander, kardemom, peper"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -634,6 +744,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1359,
+        "energyKcal": 325,
+        "fat": 9,
+        "saturates": 1.6,
+        "carbohydrate": 38,
+        "sugars": 8,
+        "fibre": 22,
+        "protein": 12,
+        "salt": 2
       }
     }
   },
@@ -669,19 +790,19 @@
         "nl": "Komijn, kurkuma, kardemom, kaneel"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -692,6 +813,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1359,
+        "energyKcal": 325,
+        "fat": 9,
+        "saturates": 1.6,
+        "carbohydrate": 38,
+        "sugars": 8,
+        "fibre": 22,
+        "protein": 12,
+        "salt": 2
       }
     }
   },
@@ -727,19 +859,19 @@
         "nl": "Komijn, koriander, kardemom, kaneel, kruidnagel"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -750,6 +882,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1359,
+        "energyKcal": 325,
+        "fat": 9,
+        "saturates": 1.6,
+        "carbohydrate": 38,
+        "sugars": 8,
+        "fibre": 22,
+        "protein": 12,
+        "salt": 2
       }
     }
   },
@@ -785,19 +928,19 @@
         "nl": "Komijn, koriander, knoflook, paprika"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -808,6 +951,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1359,
+        "energyKcal": 325,
+        "fat": 9,
+        "saturates": 1.6,
+        "carbohydrate": 38,
+        "sugars": 8,
+        "fibre": 22,
+        "protein": 12,
+        "salt": 2
       }
     }
   },
@@ -869,19 +1023,19 @@
         "nl": "Gemalen gember"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -892,6 +1046,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1382,
+        "energyKcal": 328,
+        "fat": 4,
+        "saturates": 0.7,
+        "carbohydrate": 57,
+        "sugars": 11,
+        "fibre": 14,
+        "protein": 9,
+        "salt": 0.08
       }
     }
   },
@@ -927,19 +1092,19 @@
         "nl": "Hele gedroogde gember"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -950,6 +1115,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1382,
+        "energyKcal": 328,
+        "fat": 4,
+        "saturates": 0.7,
+        "carbohydrate": 57,
+        "sugars": 11,
+        "fibre": 14,
+        "protein": 9,
+        "salt": 0.08
       }
     }
   },
@@ -985,19 +1161,19 @@
         "nl": "Komijn, koriander, paprika, kaneel"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1008,6 +1184,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1359,
+        "energyKcal": 325,
+        "fat": 9,
+        "saturates": 1.6,
+        "carbohydrate": 38,
+        "sugars": 8,
+        "fibre": 22,
+        "protein": 12,
+        "salt": 2
       }
     }
   },
@@ -1069,19 +1256,19 @@
         "nl": "Piment, kaneel, kardemom, peper"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1092,6 +1279,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1359,
+        "energyKcal": 325,
+        "fat": 9,
+        "saturates": 1.6,
+        "carbohydrate": 38,
+        "sugars": 8,
+        "fibre": 22,
+        "protein": 12,
+        "salt": 2
       }
     }
   },
@@ -1127,19 +1325,19 @@
         "nl": "Paprika, knoflook, peper, komijn"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1150,6 +1348,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1359,
+        "energyKcal": 325,
+        "fat": 9,
+        "saturates": 1.6,
+        "carbohydrate": 38,
+        "sugars": 8,
+        "fibre": 22,
+        "protein": 12,
+        "salt": 2
       }
     }
   },
@@ -1185,19 +1394,19 @@
         "nl": "Peper, piment, kaneel, komijn"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1208,6 +1417,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1359,
+        "energyKcal": 325,
+        "fat": 9,
+        "saturates": 1.6,
+        "carbohydrate": 38,
+        "sugars": 8,
+        "fibre": 22,
+        "protein": 12,
+        "salt": 2
       }
     }
   },
@@ -1243,19 +1463,19 @@
         "nl": "Paprika, knoflook, kurkuma, peper"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1266,6 +1486,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1359,
+        "energyKcal": 325,
+        "fat": 9,
+        "saturates": 1.6,
+        "carbohydrate": 38,
+        "sugars": 8,
+        "fibre": 22,
+        "protein": 12,
+        "salt": 2
       }
     }
   },
@@ -1301,19 +1532,19 @@
         "nl": "Komijn, koriander, kardemom, kaneel, kruidnagel"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1324,6 +1555,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1359,
+        "energyKcal": 325,
+        "fat": 9,
+        "saturates": 1.6,
+        "carbohydrate": 38,
+        "sugars": 8,
+        "fibre": 22,
+        "protein": 12,
+        "salt": 2
       }
     }
   },
@@ -1359,19 +1601,19 @@
         "nl": "Gemalen kaneel"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1382,6 +1624,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 995,
+        "energyKcal": 241,
+        "fat": 1.2,
+        "saturates": 0.2,
+        "carbohydrate": 27,
+        "sugars": 5,
+        "fibre": 53,
+        "protein": 4,
+        "salt": 0.03
       }
     }
   },
@@ -1417,19 +1670,19 @@
         "nl": "Komijn, koriander, knoflook, peper"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1440,6 +1693,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1359,
+        "energyKcal": 325,
+        "fat": 9,
+        "saturates": 1.6,
+        "carbohydrate": 38,
+        "sugars": 8,
+        "fibre": 22,
+        "protein": 12,
+        "salt": 2
       }
     }
   },
@@ -1475,19 +1739,19 @@
         "nl": "Piment, kaneel, peper, kruidnagel"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1498,6 +1762,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1359,
+        "energyKcal": 325,
+        "fat": 9,
+        "saturates": 1.6,
+        "carbohydrate": 38,
+        "sugars": 8,
+        "fibre": 22,
+        "protein": 12,
+        "salt": 2
       }
     }
   },
@@ -1533,19 +1808,19 @@
         "nl": "Piment, kaneel, peper, kruidnagel"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1556,6 +1831,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1359,
+        "energyKcal": 325,
+        "fat": 9,
+        "saturates": 1.6,
+        "carbohydrate": 38,
+        "sugars": 8,
+        "fibre": 22,
+        "protein": 12,
+        "salt": 2
       }
     }
   },
@@ -1591,19 +1877,19 @@
         "nl": "Peper, kurkuma, ui, knoflook"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1614,6 +1900,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1359,
+        "energyKcal": 325,
+        "fat": 9,
+        "saturates": 1.6,
+        "carbohydrate": 38,
+        "sugars": 8,
+        "fibre": 22,
+        "protein": 12,
+        "salt": 2
       }
     }
   },
@@ -1649,19 +1946,19 @@
         "nl": "Anijs, venkel, mahleb"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1672,6 +1969,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1359,
+        "energyKcal": 325,
+        "fat": 9,
+        "saturates": 1.6,
+        "carbohydrate": 38,
+        "sugars": 8,
+        "fibre": 22,
+        "protein": 12,
+        "salt": 2
       }
     }
   },
@@ -1707,19 +2015,19 @@
         "nl": "Paprika, knoflook, ui, chili"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1730,6 +2038,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1359,
+        "energyKcal": 325,
+        "fat": 9,
+        "saturates": 1.6,
+        "carbohydrate": 38,
+        "sugars": 8,
+        "fibre": 22,
+        "protein": 12,
+        "salt": 2
       }
     }
   },
@@ -1765,19 +2084,19 @@
         "nl": "Gemalen kruidnagel"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1788,6 +2107,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1382,
+        "energyKcal": 333,
+        "fat": 13,
+        "saturates": 2.3,
+        "carbohydrate": 31,
+        "sugars": 6,
+        "fibre": 34,
+        "protein": 6,
+        "salt": 0.7
       }
     }
   },
@@ -1823,19 +2153,19 @@
         "nl": "Piment, kaneel, kardemom, peper"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1846,6 +2176,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1359,
+        "energyKcal": 325,
+        "fat": 9,
+        "saturates": 1.6,
+        "carbohydrate": 38,
+        "sugars": 8,
+        "fibre": 22,
+        "protein": 12,
+        "salt": 2
       }
     }
   },
@@ -1881,19 +2222,19 @@
         "nl": "Komijn, kurkuma, kardemom, peper"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1904,6 +2245,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1359,
+        "energyKcal": 325,
+        "fat": 9,
+        "saturates": 1.6,
+        "carbohydrate": 38,
+        "sugars": 8,
+        "fibre": 22,
+        "protein": 12,
+        "salt": 2
       }
     }
   },
@@ -1939,19 +2291,19 @@
         "nl": "Komijn, koriander, kardemom, peper"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -1962,6 +2314,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1359,
+        "energyKcal": 325,
+        "fat": 9,
+        "saturates": 1.6,
+        "carbohydrate": 38,
+        "sugars": 8,
+        "fibre": 22,
+        "protein": 12,
+        "salt": 2
       }
     }
   },
@@ -1997,19 +2360,19 @@
         "nl": "Licht karwijzaad"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2020,6 +2383,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1403,
+        "energyKcal": 339,
+        "fat": 15,
+        "saturates": 2.7,
+        "carbohydrate": 12,
+        "sugars": 2,
+        "fibre": 38,
+        "protein": 20,
+        "salt": 0.05
       }
     }
   },
@@ -2055,19 +2429,19 @@
         "nl": "Karwij (medium variant)"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2078,6 +2452,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1403,
+        "energyKcal": 339,
+        "fat": 15,
+        "saturates": 2.7,
+        "carbohydrate": 12,
+        "sugars": 2,
+        "fibre": 38,
+        "protein": 20,
+        "salt": 0.05
       }
     }
   },
@@ -2113,19 +2498,19 @@
         "nl": "Gemalen kardemom"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2136,6 +2521,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1350,
+        "energyKcal": 323,
+        "fat": 7,
+        "saturates": 1.3,
+        "carbohydrate": 40,
+        "sugars": 8,
+        "fibre": 28,
+        "protein": 11,
+        "salt": 0.05
       }
     }
   },
@@ -2176,14 +2572,14 @@
         "nl": "Sesam"
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2194,6 +2590,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1744,
+        "energyKcal": 420,
+        "fat": 24,
+        "saturates": 4.3,
+        "carbohydrate": 27,
+        "sugars": 5,
+        "fibre": 22,
+        "protein": 13,
+        "salt": 2
       }
     }
   },
@@ -2229,19 +2636,19 @@
         "nl": "Grove sumak"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2252,6 +2659,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1313,
+        "energyKcal": 316,
+        "fat": 12,
+        "saturates": 2.2,
+        "carbohydrate": 32,
+        "sugars": 6,
+        "fibre": 30,
+        "protein": 5,
+        "salt": 0.1
       }
     }
   },
@@ -2287,19 +2705,19 @@
         "nl": "Lokale sumak (medium)"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2310,6 +2728,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1313,
+        "energyKcal": 316,
+        "fat": 12,
+        "saturates": 2.2,
+        "carbohydrate": 32,
+        "sugars": 6,
+        "fibre": 30,
+        "protein": 5,
+        "salt": 0.1
       }
     }
   },
@@ -2345,19 +2774,19 @@
         "nl": "Turkse sumak"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2368,6 +2797,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1313,
+        "energyKcal": 316,
+        "fat": 12,
+        "saturates": 2.2,
+        "carbohydrate": 32,
+        "sugars": 6,
+        "fibre": 30,
+        "protein": 5,
+        "salt": 0.1
       }
     }
   },
@@ -2408,14 +2848,14 @@
         "nl": "Mosterd"
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2426,6 +2866,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1359,
+        "energyKcal": 325,
+        "fat": 9,
+        "saturates": 1.6,
+        "carbohydrate": 38,
+        "sugars": 8,
+        "fibre": 22,
+        "protein": 12,
+        "salt": 2
       }
     }
   },
@@ -2461,19 +2912,19 @@
         "nl": "Gemalen anijs"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2484,6 +2935,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1613,
+        "energyKcal": 386,
+        "fat": 16,
+        "saturates": 2.9,
+        "carbohydrate": 35,
+        "sugars": 7,
+        "fibre": 15,
+        "protein": 18,
+        "salt": 0.04
       }
     }
   },
@@ -2519,19 +2981,19 @@
         "nl": "Anijszaad"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2542,6 +3004,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1613,
+        "energyKcal": 386,
+        "fat": 16,
+        "saturates": 2.9,
+        "carbohydrate": 35,
+        "sugars": 7,
+        "fibre": 15,
+        "protein": 18,
+        "salt": 0.04
       }
     }
   },
@@ -2577,19 +3050,19 @@
         "nl": "Gemalen venkel"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2600,6 +3073,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1351,
+        "energyKcal": 327,
+        "fat": 15,
+        "saturates": 2.7,
+        "carbohydrate": 12,
+        "sugars": 2,
+        "fibre": 40,
+        "protein": 16,
+        "salt": 0.2
       }
     }
   },
@@ -2635,19 +3119,19 @@
         "nl": "Venkelzaad"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2658,6 +3142,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1351,
+        "energyKcal": 327,
+        "fat": 15,
+        "saturates": 2.7,
+        "carbohydrate": 12,
+        "sugars": 2,
+        "fibre": 40,
+        "protein": 16,
+        "salt": 0.2
       }
     }
   },
@@ -2693,19 +3188,19 @@
         "nl": "Kurkuma, peper, ui, knoflook"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2716,6 +3211,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1359,
+        "energyKcal": 325,
+        "fat": 9,
+        "saturates": 1.6,
+        "carbohydrate": 38,
+        "sugars": 8,
+        "fibre": 22,
+        "protein": 12,
+        "salt": 2
       }
     }
   },
@@ -2751,19 +3257,19 @@
         "nl": "Kardemom, kaneel, kruidnagel, gedroogde limoen"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2774,6 +3280,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1359,
+        "energyKcal": 325,
+        "fat": 9,
+        "saturates": 1.6,
+        "carbohydrate": 38,
+        "sugars": 8,
+        "fibre": 22,
+        "protein": 12,
+        "salt": 2
       }
     }
   },
@@ -2835,19 +3352,19 @@
         "nl": "Knoflookpoeder"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2858,6 +3375,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1458,
+        "energyKcal": 344,
+        "fat": 0.7,
+        "saturates": 0.1,
+        "carbohydrate": 63,
+        "sugars": 13,
+        "fibre": 9,
+        "protein": 17,
+        "salt": 0.15
       }
     }
   },
@@ -2893,19 +3421,19 @@
         "nl": "Knoflookgranulaat"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2916,6 +3444,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1458,
+        "energyKcal": 344,
+        "fat": 0.7,
+        "saturates": 0.1,
+        "carbohydrate": 63,
+        "sugars": 13,
+        "fibre": 9,
+        "protein": 17,
+        "salt": 0.15
       }
     }
   },
@@ -2951,19 +3490,19 @@
         "nl": "Knoflookblokjes"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -2974,6 +3513,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1458,
+        "energyKcal": 344,
+        "fat": 0.7,
+        "saturates": 0.1,
+        "carbohydrate": 63,
+        "sugars": 13,
+        "fibre": 9,
+        "protein": 17,
+        "salt": 0.15
       }
     }
   },
@@ -3035,19 +3585,19 @@
         "nl": "Uienpoeder"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -3058,6 +3608,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1415,
+        "energyKcal": 335,
+        "fat": 1,
+        "saturates": 0.2,
+        "carbohydrate": 64,
+        "sugars": 13,
+        "fibre": 15,
+        "protein": 10,
+        "salt": 0.2
       }
     }
   },
@@ -3093,19 +3654,19 @@
         "nl": "Witte uienvlokken"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -3116,6 +3677,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1415,
+        "energyKcal": 335,
+        "fat": 1,
+        "saturates": 0.2,
+        "carbohydrate": 64,
+        "sugars": 13,
+        "fibre": 15,
+        "protein": 10,
+        "salt": 0.2
       }
     }
   },
@@ -3156,14 +3728,14 @@
         "nl": "Tarwe (gluten)"
       },
       "gluten": {
-        "ar": "يحتوي على القمح في الوصفة النموذجية",
-        "en": "Contains wheat in sample recipe",
-        "nl": "Bevat tarwe in voorbeeldrecept"
+        "ar": "القمح (يحتوي على الغلوتين).",
+        "en": "Wheat (contains gluten).",
+        "nl": "Tarwe (bevat gluten)."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -3174,6 +3746,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 2359,
+        "energyKcal": 568,
+        "fat": 42,
+        "saturates": 7.6,
+        "carbohydrate": 39,
+        "sugars": 8,
+        "fibre": 5,
+        "protein": 6,
+        "salt": 1.2
       }
     }
   },
@@ -3209,19 +3792,19 @@
         "nl": "Zoet paprikapoeder"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -3232,6 +3815,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1322,
+        "energyKcal": 319,
+        "fat": 13,
+        "saturates": 2.3,
+        "carbohydrate": 19,
+        "sugars": 4,
+        "fibre": 35,
+        "protein": 14,
+        "salt": 0.15
       }
     }
   },
@@ -3267,19 +3861,19 @@
         "nl": "Heet paprikapoeder"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -3290,6 +3884,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1322,
+        "energyKcal": 319,
+        "fat": 13,
+        "saturates": 2.3,
+        "carbohydrate": 19,
+        "sugars": 4,
+        "fibre": 35,
+        "protein": 14,
+        "salt": 0.15
       }
     }
   },
@@ -3325,19 +3930,19 @@
         "nl": "Gemalen koriander"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -3348,6 +3953,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1427,
+        "energyKcal": 346,
+        "fat": 18,
+        "saturates": 3.2,
+        "carbohydrate": 13,
+        "sugars": 3,
+        "fibre": 42,
+        "protein": 12,
+        "salt": 0.09
       }
     }
   },
@@ -3383,19 +3999,19 @@
         "nl": "Korianderzaad"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -3406,6 +4022,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1427,
+        "energyKcal": 346,
+        "fat": 18,
+        "saturates": 3.2,
+        "carbohydrate": 13,
+        "sugars": 3,
+        "fibre": 42,
+        "protein": 12,
+        "salt": 0.09
       }
     }
   },
@@ -3441,19 +4068,19 @@
         "nl": "Hele chilipepers"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -3464,6 +4091,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1448,
+        "energyKcal": 348,
+        "fat": 14,
+        "saturates": 2.5,
+        "carbohydrate": 30,
+        "sugars": 6,
+        "fibre": 27,
+        "protein": 12,
+        "salt": 0.1
       }
     }
   },
@@ -3499,19 +4137,19 @@
         "nl": "Kurkuma, koriander, komijn, fenegriek"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -3522,6 +4160,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1359,
+        "energyKcal": 325,
+        "fat": 9,
+        "saturates": 1.6,
+        "carbohydrate": 38,
+        "sugars": 8,
+        "fibre": 22,
+        "protein": 12,
+        "salt": 2
       }
     }
   },
@@ -3557,19 +4206,19 @@
         "nl": "Kurkuma"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -3580,6 +4229,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1224,
+        "energyKcal": 292,
+        "fat": 3.3,
+        "saturates": 0.6,
+        "carbohydrate": 44,
+        "sugars": 9,
+        "fibre": 23,
+        "protein": 10,
+        "salt": 0.1
       }
     }
   },
@@ -3745,19 +4405,19 @@
         "nl": "Oregano"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -3768,6 +4428,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1087,
+        "energyKcal": 262,
+        "fat": 4,
+        "saturates": 0.7,
+        "carbohydrate": 26,
+        "sugars": 5,
+        "fibre": 43,
+        "protein": 9,
+        "salt": 0.06
       }
     }
   },
@@ -3803,19 +4474,19 @@
         "nl": "Marjolein"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -3826,6 +4497,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1140,
+        "energyKcal": 275,
+        "fat": 7,
+        "saturates": 1.3,
+        "carbohydrate": 20,
+        "sugars": 4,
+        "fibre": 40,
+        "protein": 13,
+        "salt": 0.2
       }
     }
   },
@@ -3861,19 +4543,19 @@
         "nl": "Fijne suiker"
       },
       "allergens": {
-        "ar": "لا يوجد في المكونات المعروضة",
-        "en": "None in listed ingredients",
-        "nl": "Geen in vermelde ingrediënten"
+        "ar": "لا توجد مسببات حساسية إلزامية في الوصفة النموذجية.",
+        "en": "No mandatory allergens in the sample recipe.",
+        "nl": "Geen verplichte allergenen in het voorbeeldrecept."
       },
       "gluten": {
-        "ar": "لا توجد حبوب تحتوي على الغلوتين ضمن المكونات المعروضة",
-        "en": "No gluten-containing cereals in listed ingredients",
-        "nl": "Geen glutenbevattende granen in vermelde ingrediënten"
+        "ar": "لا يضاف القمح أو الشعير أو الجاودار إلى الوصفة النموذجية.",
+        "en": "No wheat, barley or rye added to the sample recipe.",
+        "nl": "Geen tarwe, gerst of rogge toegevoegd aan het voorbeeldrecept."
       },
       "crossContact": {
-        "ar": "غير محدد",
-        "en": "Not specified",
-        "nl": "Niet gespecificeerd"
+        "ar": "خط تعبئة افتراضي مشترك: السمسم والخردل والقمح.",
+        "en": "Sample shared packing line: sesame, mustard and wheat.",
+        "nl": "Voorbeeld gedeelde verpakkingslijn: sesam, mosterd en tarwe."
       },
       "storage": {
         "ar": "يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
@@ -3884,6 +4566,17 @@
         "ar": "تختلف حسب التركيبة والكمية.",
         "en": "Varies by formulation and serving size.",
         "nl": "Afhankelijk van samenstelling en portiegrootte."
+      },
+      "demoNutrition": {
+        "energyKj": 1700,
+        "energyKcal": 400,
+        "fat": 0,
+        "saturates": 0,
+        "carbohydrate": 100,
+        "sugars": 100,
+        "fibre": 0,
+        "protein": 0,
+        "salt": 0
       }
     }
   }
