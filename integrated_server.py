@@ -13,9 +13,9 @@ class Handler(studio.Handler):
         b=body.encode('utf-8');self.send_response(200);self.send_header('Content-Type','text/html; charset=utf-8');self.send_header('Content-Length',str(len(b)));self.end_headers();self.wfile.write(b)
     def do_GET(self):
         u=urlsplit(self.path);p=u.path;q=parse_qs(u.query)
-        if p in ('/','/index.html') or re.fullmatch(r'/product/MSD-\d+',p):
-            if p.startswith('/product/'):
-                self.send_response(302);self.send_header('Location','/?'+urlencode({'product':p.rsplit('/',1)[-1],'size':q.get('size',['100'])[0]}));self.end_headers();return
+        if re.fullmatch(r'/product/MSD-\d+',p) or (p in ('/','/index.html') and q.get('product')):
+            return self.html((ROOT/'scanner/product.html').read_text(encoding='utf-8'))
+        if p in ('/','/index.html'):
             return self.html((ROOT/'scanner/index.html').read_text(encoding='utf-8'))
         if p=='/studio.html':
             body=(ROOT/'index.html').read_text(encoding='utf-8').replace('MASAD AI Studio','MASSAD AI Studio')
@@ -28,7 +28,7 @@ class Handler(studio.Handler):
             if pid not in BY_ID:return self.reply(404,{'error':'Unknown product'})
             if not SITE_URL.startswith(('https://','http://')):return self.reply(503,{'error':'Set SITE_URL to the public website before generating QR codes.'})
             size=q.get('size',['100'])[0];size=size if size in ('100','110','200','250') else '100'
-            url=SITE_URL+'/?'+urlencode({'product':pid,'size':size})
+            url=SITE_URL+'/product/'+pid+'?'+urlencode({'size':size})
             if kind=='product-url':return self.reply(200,{'url':url})
             try:
                 import qrcode
