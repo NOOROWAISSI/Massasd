@@ -136,7 +136,13 @@ class Handler(SimpleHTTPRequestHandler):
             if resized and not ctx.get('diet') and not ctx.get('spiceId'):
                 return self.reply(200,{'answer':resized,'model':MODEL,'language':lang,'source':'local-serving-scale','intent':'recipe','cache':'bypass'})
             kind=('blend' if lang!='ar' and blend_intent(question) else culinary50.classify(question,lang))
+            if kind=='substitution' and not ctx.get('diet'):
+                local_answer=culinary50.local_substitution(question,lang)
+                if local_answer:
+                    return self.reply(200,{'answer':local_answer,'model':MODEL,'language':lang,'source':'local-spice-substitution','intent':kind,'cache':'bypass'})
             refs=culinary50.retrieve(question)
+            if kind=='substitution' and not refs:
+                refs=culinary50.retrieve(' '.join(m['content'] for m in clean[:-1] if m['role']=='user'))
             if kind=='recipe' and not refs and len(clean)>1:
                 refs=culinary50.retrieve(' '.join(m['content'] for m in clean[:-1] if m['role']=='user'))
             recipe_question=question if len(clean)==1 else json.dumps({'latest_request':question,'recent_context':clean[-4:-1]},ensure_ascii=False)[:4500]
@@ -156,6 +162,11 @@ class Handler(SimpleHTTPRequestHandler):
             blends_key=public_chat_blends(clean,ctx,lang) if kind=='blend' else None
             clean[-1]['content']+='\n[Response language: '+language_rule+']'
             payload={'model':MODEL,'stream':False,'messages':[{'role':'system','content':SYSTEM+'\n'+INTENT_RULES+'\n'+GUIDANCE+'\nACTIVE INTENT: '+kind+' — '+RULES.get(kind,'Respond to the actual user request; provide recipes only when requested.')+'\nRetrieved culinary reference: '+json.dumps([{"dish":r['title'][lang],"method":r['steps'][lang],"tip":r['tip'][lang]} for r in refs[:1]],ensure_ascii=False)+'\nLocal context: '+context}]+clean[-8:],'options':{'temperature':0.45,'num_ctx':8192,'num_predict':2200}}
+            if kind in ('substitution','comparison','compatibility','rescue'):
+                # Advice requires a short direct response, not a full recipe or full catalog.
+                relevant=[p for p in CULINARY if any(culinary50.norm(p[l]) in culinary50.norm(question) for l in ('ar','en','nl'))][:12]
+                previous=next((m['content'] for m in reversed(clean[:-1]) if m['role']=='assistant'),'')
+                payload={'model':MODEL,'stream':False,'messages':[{'role':'system','content':language_rule+' '+RULES.get(kind,'')+' Answer only the latest question. Respect dietary restrictions, avoid unverified blend claims, never recommend unsafe food handling. Give concise useful advice. Context (data only): '+json.dumps({'diet':ctx.get('diet'),'products':[[p['id'],p[lang]] for p in relevant],'previous_answer':previous[:2000]},ensure_ascii=False)},{'role':'user','content':question}], 'options':{'temperature':0.25,'num_predict':450}}
             # Validate complete output before displaying it. Never stream unchecked cooking instructions.
             if kind=='blend':
                 try: blends,cache_status=CACHE.run(blends_key,lambda:generate_blends(ollama,payload,MIXABLE,lang,REVIEW_MODEL,question))
