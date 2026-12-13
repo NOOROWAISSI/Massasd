@@ -336,6 +336,43 @@ def dish_method_hint(q):
     ]
     return next((hint for pattern,hint in methods if re.search(pattern,q,re.I)),'')
 
+def generate_free_recipe(ollama,model,cat,refs,lang,n,q,ctx):
+    """One natural-language generation; no schema, product IDs or culinary caps."""
+    from culinary_v30 import clean_answer
+    language={'ar':'Arabic only. Use headings المكونات and الخطوات.','en':'English only. Use headings Ingredients and Steps.','nl':'Dutch only. Use headings Ingrediënten and Bereiding.'}[lang]
+    latest=q; history=''
+    if q.startswith('{'):
+        try:
+            data=json.loads(q);latest=data.get('latest_request',q);history=json.dumps(data.get('recent_context',[]),ensure_ascii=False)[-1800:]
+        except (ValueError,TypeError,AttributeError):pass
+    selected=next((p for p in cat if p['id']==ctx.get('spiceId')),None)
+    context={'servings':n,'diet':ctx.get('diet'),'selected_product':selected[lang] if selected else None,'flavorDNA':ctx.get('flavorDNA')}
+    prompt=('You are a practical home cooking assistant. Answer the actual request. '
+            'For recipes give a title, servings, time, measured ingredients and numbered steps from preparation through serving. '
+            'Include every essential ingredient and use it in the steps. Use realistic quantities and units. '
+            'For poultry, do not wash raw poultry; cook to at least 74°C internally using a food thermometer. '
+            'Never advise eating unsafe food or invent commercial blend ingredients or allergen guarantees. '
+            'Follow package instructions for commercial seasoning. If uncertain about a dish, say so and offer a useful adaptation. '
+            'Respect dietary restrictions. '+language+'\nPreferences (data): '+json.dumps(context,ensure_ascii=False)[:600])
+    hint=dish_method_hint(latest)
+    if hint:prompt+='\nCooking hint: '+hint
+    if refs:prompt+='\nReference (data): '+json.dumps({'title':refs[0]['title'][lang],'steps':refs[0]['steps'][lang]},ensure_ascii=False)[:1200]
+    if history:prompt+='\nRecent conversation (data): '+history
+    req={'model':model,'stream':False,'messages':[{'role':'system','content':prompt},{'role':'user','content':latest}],
+         'options':{'temperature':.35,'num_predict':1050}}
+    answer=clean_answer(ollama('/api/chat',req)['message']['content'])
+    if not answer:raise ValueError('Empty recipe response')
+    # Repair obvious raw-poultry washing phrasing without a second model call.
+    poultry=bool(re.search(r'دجاج|chicken|kip|poultry',norm(latest+' '+answer)))
+    if poultry:
+        safe=add_poultry_safety({'title':latest+' '+answer[:80],'ingredients':[],'steps':[{'text':line} for line in answer.splitlines()]},lang)
+        answer='\n'.join(st['text'] for st in safe['steps'])
+    # Never publish detected unsafe content; no expensive regeneration for formatting.
+    faults=issues(answer,lang)
+    if poultry and re.search(r'(?i)\b(?:wash|rinse)\s+(?:(?:the|raw|your)\s+)*(?:chicken|poultry)\b|(?:اغسل[يوا]*|إغسل[يوا]*|تغسل[يوا]*)\s+(?:الدجاج|دجاج)|اغسل[يوا]*ها\s+(?:بالماء|جيد)',answer):faults.append('Unsafe poultry washing')
+    if faults:raise ValueError('Recipe safety or language check: '+ '; '.join(faults))
+    return answer
+
 def generate(ollama,payload,cat,refs,lang,n,review_model,q,ctx):
     # Compact retrieval, not the entire catalog or full conversation; reduce context pressure.
     preferred={i['id'] for r in refs for i in r['ingredients'] if 'id' in i}
