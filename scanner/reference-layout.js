@@ -13,6 +13,21 @@ function palette(p,el){
  el.style.setProperty('--spice-color',a);el.style.setProperty('--spice-light',b);el.style.setProperty('--spice-ink',lum>.179?'#17170e':'#fff9e9');
 }
 function specimen(p){const img=document.createElement('img');img.className='flip-specimen';img.src='/assets/atlas-specimen-'+encodeURIComponent(p.catalogId)+'.webp';img.alt='';img.loading='lazy';img.onerror=()=>{img.hidden=true;img.parentElement?.classList.add('specimen-fallback')};return img}
+function filledJar(p){
+ const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');
+ svg.setAttribute('viewBox','0 0 124 156');svg.setAttribute('class','filled-jar');svg.setAttribute('aria-hidden','true');
+ const add=(tag,attrs,parent=svg)=>{const n=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);parent.append(n);return n};
+ const id='fill-'+p.id+'-'+(++jarSerial),a=p.colors?.[0]||'#8b6942',b=p.colors?.[1]||a;
+ const defs=add('defs',{}),pattern=add('pattern',{id,width:7,height:7,patternUnits:'userSpaceOnUse'},defs);
+ add('rect',{width:7,height:7,fill:a},pattern);
+ for(const [cx,cy,r] of [[1,2,.7],[5,1,.9],[3,5,.8],[6,6,.5]])add('circle',{cx,cy,r,fill:b,opacity:.8},pattern);
+ add('image',{href:'/scanner/assets/reference-jar.png',width:124,height:156});
+ // Tint only the exposed glass, preserving the original cap and printed label.
+ add('path',{d:'M7 43 Q62 48 117 43 L119 51 Q62 47 5 51 Z M4 55 L8 55 L8 140 L4 139 Z M116 55 L120 55 L120 139 L116 140 Z M8 146 Q62 151 116 146 L114 151 Q62 157 10 151 Z',fill:'url(#'+id+')',opacity:.92});
+ add('path',{d:'M8 44 Q62 49 116 44 M7 57 L7 138 M117 57 L117 138',fill:'none',stroke:'#fff', 'stroke-width':1,opacity:.4});
+ return svg;
+}
+let jarSerial=0;
 function refresh(){
  for(const c of grid.querySelectorAll('.product-card')){
   const p=products.find(x=>x.id===c.querySelector('.code')?.textContent);if(!p)continue;
@@ -23,11 +38,11 @@ function refresh(){
   const inner=document.createElement('span');inner.className='flip-inner';
   const front=document.createElement('span');front.className='flip-face flip-front';
   const back=document.createElement('span');back.className='flip-face flip-back';
-  const jar=old.cloneNode(true);front.append(jar);
+  front.append(filledJar(p));
   back.append(specimen(p));inner.append(front,back);wrap.append(inner);old.replaceWith(wrap);
   c.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'){flippedId=flippedId===p.id?null:p.id;c.classList.toggle('touch-flipped',flippedId===p.id)}});
  }
- const p=products.find(x=>x.id===pid.textContent);if(p){palette(p,stage);stage.classList.remove('reference-first');stage.querySelector('.reference-detail')?.remove();}
+ const p=products.find(x=>x.id===pid.textContent);if(p){palette(p,stage);stage.classList.remove('reference-first');stage.querySelector('.reference-detail')?.remove();const texture=stage.querySelector('#texture');if(texture&&!texture.querySelector('.filled-jar')){texture.querySelector('.detail-jar')?.remove();texture.prepend(filledJar(p));}}
 }
 let pending=false;function schedule(){if(pending)return;pending=true;requestAnimationFrame(()=>{pending=false;refresh()})}
 new MutationObserver(schedule).observe(grid,{childList:true,subtree:true});new MutationObserver(schedule).observe(pid,{childList:true,subtree:true});refresh();
