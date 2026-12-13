@@ -131,3 +131,29 @@ body{background:#e9d6b1!important;overflow-x:hidden!important}
 #qrModal .qr-footer{display:flex;align-items:center;justify-content:space-between;padding:10px 24px;background:#292d19;color:#dfc68f;font:9px 'DM Sans',sans-serif;letter-spacing:1.3px}
 @media(max-width:480px){#qrModal{padding:10px}#qrModal .qr-body{padding:14px}#qrModal .qr-brand{gap:8px;padding:14px 35px}#qrModal .qr-brand b{font-size:17px}#qrModal .qr-brand small{font-size:7px}#qrModal .qr-ticket span{font-size:7px;letter-spacing:.5px}}
 @media(prefers-reduced-motion:reduce){#qrModal.open .qr-premium{animation:none}}
+
+/* AI Chef teaser: restore the studio's olive, gold and spice photography. */
+main .chef-section{position:relative!important;isolation:isolate;overflow:hidden!important;display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(24px,5vw,90px)!important;padding:clamp(44px,6vw,100px) clamp(24px,9vw,150px)!important;background:radial-gradient(ellipse at 45% 45%,#fff4dce8 0%,#f1dfbdc9 55%,#d4b27b80 100%),url('/assets/parchment-v36.webp') center/430px repeat!important}
+main .chef-section:before,main .chef-section:after{content:"";position:absolute;inset-block:0;width:clamp(80px,19vw,310px);z-index:-1;pointer-events:none;background-size:cover;background-repeat:no-repeat}
+main .chef-section:before{left:0;background-image:url('/assets/dna-left.webp');background-position:left center;mask-image:linear-gradient(to right,#000,transparent)}
+main .chef-section:after{right:0;background-image:url('/assets/dna-right.webp');background-position:right center;mask-image:linear-gradient(to left,#000,transparent)}
+main .chef-section .chef-copy h2{color:#292d19!important;font-size:clamp(36px,4vw,66px)!important;line-height:1.15}
+main .chef-section .chef-copy h2 em{color:#925b32!important}
+main .chef-section .chef-copy>p{color:#55462e!important;font-size:clamp(13px,1.15vw,17px)!important;line-height:1.9}
+main .chef-section .chef-copy .eyebrow{color:#89632e!important}
+main .chef-section .chef-card{box-sizing:border-box;position:relative;width:100%!important;max-width:590px!important;padding:clamp(20px,2.4vw,38px)!important;background:radial-gradient(ellipse at 90% 0,#65633a 0%,#3d4329 38%,#252a18 90%)!important;color:#f7ebd0!important;border:1px solid #bca05f!important;border-radius:12px!important;box-shadow:0 22px 55px #352c2040!important}
+main .chef-section .chef-card-head{border-bottom:1px solid #d6b77455!important;padding-bottom:20px!important}
+main .chef-section .chef-card-head b{color:#e7c680!important;font-size:17px!important}
+main .chef-section .chef-card-head small{color:#e2d4b2!important;font-size:10px!important}
+main .chef-section .chef-icon{color:#e7c680!important;border-color:#d2b16d!important;background:#c4a05a15}
+main .chef-section .online-dot{background:#a5c17b!important;box-shadow:0 0 0 5px #a5c17b22}
+main .chef-section .chat-sample{padding:26px 0!important;align-items:center}
+main .chef-section .bot-avatar{flex-shrink:0;background:#d8b56e!important;color:#282d19!important}
+main .chef-section .bubble{background:#f3e3bf!important;color:#292d19!important;border:1px solid #d3b67a!important;border-radius:10px!important;font-size:14px!important;padding:14px 18px!important;line-height:1.7}
+main .chef-section .suggestions{gap:8px!important}
+main .chef-section .suggestions span{background:#e5c58413!important;color:#f5e3ba!important;border:1px solid #bca05f99!important;border-radius:6px!important;font-size:12px!important;padding:10px 12px!important;cursor:pointer;transition:background .2s,color .2s}
+main .chef-section .suggestions span:hover{background:#d6b36d!important;color:#282d19!important}
+main .chef-section .chat-input{background:#171d1280!important;border:1px solid #bca05f88!important;border-radius:8px!important;color:#e5d6b4!important;padding:15px!important;font-size:13px!important;align-items:center;cursor:pointer}
+main .chef-section .chat-input span:last-child{background:#d8b56e!important;color:#292d19!important;display:grid;place-items:center;width:32px;height:32px;border-radius:5px}
+main .chef-section .demo-caption{color:#d7c7a4!important;font-size:11px!important}
+@media(max-width:850px){main .chef-section{grid-template-columns:1fr!important;padding:42px 7%!important}main .chef-section .chef-card{justify-self:center!important}}
