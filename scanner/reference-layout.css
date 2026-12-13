@@ -77,3 +77,29 @@ body{background:#e9d6b1!important;overflow-x:hidden!important}
 .detail-actions{display:grid!important;grid-template-columns:1fr!important;gap:8px!important;margin:12px 0!important;padding:0!important}
 #qrButton{display:flex!important;visibility:visible!important;opacity:1!important;min-height:44px!important;background:#f5e7ca!important;color:#493920!important;border:1px solid #bda16c!important;font-size:14px!important}
 #askChef{min-height:44px!important}
+
+/* v5: a continuous parchment scene, full rows, neutral tonal cards and QR reverse. */
+.collection.section{position:relative!important;isolation:isolate;box-sizing:border-box!important;width:100%!important;max-width:none!important;height:auto!important;min-height:0!important;padding:clamp(20px,3vw,52px) clamp(16px,3vw,56px)!important;overflow:visible!important;background:radial-gradient(ellipse at 48% 36%,#fff5dfb8 0%,#f3e3c38c 50%,#d6b68177 100%),url('/assets/parchment-v36.webp') center/430px 430px repeat!important}
+.collection.section:before,.collection.section:after{content:'';position:absolute;top:0;bottom:0;width:clamp(48px,10vw,180px);z-index:-1;pointer-events:none;background-repeat:no-repeat;background-size:cover}
+.collection.section:before{left:0;background-image:url('/assets/dna-left.webp');background-position:left center;mask-image:linear-gradient(to right,#000,transparent)}
+.collection.section:after{right:0;background-image:url('/assets/dna-right.webp');background-position:right center;mask-image:linear-gradient(to left,#000,transparent)}
+.browser{width:100%!important;max-width:100%!important;box-sizing:border-box!important;grid-template-columns:minmax(0,18fr) minmax(0,60fr) minmax(0,22fr)!important;align-items:start!important;overflow:visible!important}
+.browser>*{min-width:0!important;max-width:100%!important;box-sizing:border-box!important}
+.product-grid{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;grid-auto-rows:auto!important;height:auto!important;max-height:none!important;overflow:visible!important;gap:clamp(8px,1vw,16px)!important}
+.product-card{box-sizing:border-box!important;min-width:0!important;min-height:190px!important;height:auto!important;aspect-ratio:1/1.12;background:radial-gradient(ellipse at 48% 18%,#fff7e4db,transparent 68%),linear-gradient(145deg,#f6e6c9b0,#d9b98665),url('/assets/parchment-v36.webp') center/250px!important;padding:14px 8px 10px!important}
+.product-card[hidden],.catalog-pager[hidden],.flip-qr[hidden]{display:none!important}
+.product-card b,.product-card small{overflow:visible!important;text-overflow:clip!important;white-space:normal!important;flex-shrink:0}
+.spice-flip{min-height:100px;flex:1 1 0!important}
+.flip-front .filled-jar{height:88%;max-width:65%;margin-inline:auto}
+.flip-front .flip-specimen{position:absolute;bottom:3%;left:5%;width:40%;height:38%;object-fit:contain;filter:drop-shadow(0 2px 2px #51381844)}
+.flip-back{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px}
+.flip-qr{display:block;width:auto;height:auto;max-width:80%;max-height:80%;aspect-ratio:1;object-fit:contain;background:#fff;padding:4px;box-sizing:border-box;image-rendering:pixelated}
+.flip-qr-label{font-size:10px!important;color:#594b34!important;text-align:center}
+.catalog-pager{display:flex;justify-content:center;align-items:center;gap:12px;padding:14px 0;color:#51442e}
+.catalog-pager button{border:1px solid #b89a60;background:#f5e8cc;color:#493920;padding:8px 18px;border-radius:5px;cursor:pointer}
+.catalog-pager button:disabled{opacity:.4;cursor:default}
+.filters{background:radial-gradient(ellipse at 0 0,#65633c 0%,transparent 62%),linear-gradient(145deg,#41462a,#242817)!important}
+.detail-panel{background:radial-gradient(ellipse at 25% 0,#fff3d8a8,transparent 75%),linear-gradient(135deg,#f5e6c9b8,#d8b98470),url('/assets/parchment-v36.webp') center/350px!important}
+@media(max-width:1100px) and (min-width:1000px){.product-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media(max-width:999px){.browser{grid-template-columns:minmax(0,1fr)!important}.product-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}.product-card{aspect-ratio:auto;min-height:185px!important}}
+@media(max-width:600px){.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
