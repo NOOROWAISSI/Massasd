@@ -124,7 +124,7 @@ class Handler(SimpleHTTPRequestHandler):
                 clean.append({'role':m['role'],'content':m['content'][:5000]})
             ctx=d.get('context',{})
             if not isinstance(ctx,dict):raise ValueError()
-            lang='ar' if ctx.get('language')=='ar' else language(clean[-1]['content'],ctx.get('language','en'))
+            lang='ar' if len(re.findall(r'[\u0621-\u064a]',clean[-1]['content']))>=3 else language(clean[-1]['content'],ctx.get('language','en'))
             if lang not in ('en','nl','ar'):raise ValueError()
             selected=next((p for p in CULINARY if p['id']==ctx.get('spiceId')),None)
             context=json.dumps({'language':lang,'selectedProduct':selected,'servings':ctx.get('servings'),'diet':ctx.get('diet'),'flavorDNA':ctx.get('flavorDNA'),'cabinet':ctx.get('cabinet'),'savedBlends':ctx.get('savedBlends')},ensure_ascii=False)[:3000]
@@ -146,6 +146,10 @@ class Handler(SimpleHTTPRequestHandler):
             if kind=='recipe' and not refs and len(clean)>1:
                 refs=culinary50.retrieve(' '.join(m['content'] for m in clean[:-1] if m['role']=='user'))
             recipe_question=question if len(clean)==1 else json.dumps({'latest_request':question,'recent_context':clean[-4:-1]},ensure_ascii=False)[:4500]
+            if re.search(r'(?i)adjust.*(?:servings|people)|scale.*(?:servings|people)|عدل.*(?:حصص|مقادير|اشخاص|شخصين)|pas.*porties',culinary50.norm(question)):
+                prior=next((m['content'] for m in reversed(clean[:-1]) if m['role']=='assistant' and re.search(r'(?im)^\s*(?:#{1,6}\s*|\*\*)?(?:ingredients|ingrediënten|المكونات)\b',m['content']) and re.search(r'(?im)^\s*(?:#{1,6}\s*|\*\*)?(?:steps|bereiding|الخطوات)\b',m['content'])),None)
+                if prior:
+                    kind='recipe';refs=[];recipe_question=json.dumps({'latest_request':question,'recent_context':[{'role':'assistant','content':prior[:3600]}],'scale_only':True},ensure_ascii=False)
             if kind=='recipe':
                 def produce_recipe():
                     answer=culinary50.reference_answer(refs[0],question,ctx,lang,CULINARY) if len(refs)==1 and culinary50.retrieve(question) else None
@@ -180,10 +184,14 @@ class Handler(SimpleHTTPRequestHandler):
             source='editorial-reference' if answer else 'local-ai'
             if not answer and kind=='spice_advice':
                 try:answer,cache_status=CACHE.run(advice_key,lambda:generate_advice(ollama,payload,CULINARY,lang,REVIEW_MODEL))
-                except (ValueError,TypeError,KeyError,AttributeError):return self.reply(502,{'error':{'ar':'لم تجتز نصيحة البهارات التحقق. جرّب تحديد الطبخة.','nl':'Het kruidenadvies kon niet worden gecontroleerd.','en':'Spice advice did not pass validation. Please try again with a more specific dish.'}[lang]})
+                except (ValueError,TypeError,KeyError,AttributeError):
+                    previous=next((m['content'] for m in reversed(clean[:-1]) if m['role']=='assistant'),'')
+                    compact={'model':MODEL,'stream':False,'messages':[{'role':'system','content':language_rule+' Give practical seasoning advice for the current dish. Suggest either single spices with modest starting quantities or one suitable catalog blend following its label. Never claim unknown blend composition, allergens or health benefits. Catalog names: '+json.dumps([p[lang] for p in CULINARY],ensure_ascii=False)+'\nPrevious answer: '+previous[:1800]},{'role':'user','content':question}],'options':{'temperature':.2,'num_predict':650}}
+                    answer=clean_answer(ollama('/api/chat',compact)['message']['content']);cache_status='bypass'
+                    if not answer or issues(answer,lang):return self.reply(502,{'error':{'ar':'تعذر تقديم نصيحة موثوقة. جرّب سؤالاً مختصراً عن الطبخة.','en':'Unable to give reliable spice advice. Try a shorter dish-specific question.','nl':'Geen betrouwbaar kruidenadvies. Probeer een kortere vraag.'}[lang]})
                 return self.reply(200,{'answer':clean_answer(answer),'model':MODEL,'language':lang,'source':'reviewed-local-ai-v50','intent':kind,'cache':cache_status})
             if not answer and kind=='discovery':
-                option_payload={**payload,'format':'json','messages':[{'role':'system','content':SYSTEM+'\n'+GUIDANCE+'\nReturn ONLY JSON object with options array of 3 or 4 genuinely distinct meals. Each object: title, category (traditional only when justified), minutes (integer), description (include missing ingredients). No URLs. Language: '+lang+'\n'+context}]+clean[-4:]}
+                option_payload={**payload,'format':'json','messages':[{'role':'system','content':SYSTEM+'\n'+GUIDANCE+'\nReturn ONLY JSON object with options array of 3 or 4 genuinely distinct meals. Each object: title, category (traditional only when justified), minutes (integer), description (include missing ingredients). No URLs. Every title, category and description must be in the requested language, never mix Dutch and English. '+language_rule+'\n'+context}]+clean[-4:]}
                 try:
                     candidate=options_answer(json.loads(ollama('/api/chat',option_payload)['message']['content']),lang)
                     if not issues(candidate,lang):answer=candidate
