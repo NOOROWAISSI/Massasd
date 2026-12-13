@@ -13,12 +13,39 @@ def norm(s):
 def retrieve(q):
     q=norm(q); return [r for r in KB if any(re.search(r'(?<!\w)'+re.escape(norm(a))+r'(?!\w)',q) for a in r['aliases'])]
 def classify(q,lang):
-    if re.search(r'كيف\s*(?:اعمل|بعمل|بنعمل|اسوي|اطبخ|احضر|أعمل|أطبخ)|طريقة|وصفة|خطوات|من الصفر|مقادير|how (?:do i|to) (?:make|cook|prepare)|hoe (?:maak|kook|bereid)|\b(?:recipe|recept)\b',q,re.I): return 'recipe'
-    if lang=='ar':
-        if re.search('بديل|استبدل',q):return 'substitution'
-        if re.search('توافق|يناسب بعض|مع بعض',q):return 'compatibility'
-        if re.search('شو بهار|اي بهار|أي بهار|بهارات مناسبة',q):return 'spice_advice'
+    t=norm(q)
+    # A request for a complete rewritten recipe is different from targeted advice.
+    full=bool(re.search(r'وصفه كامله|اعد كتابه الوصفه|اكتب الوصفه من جديد|full recipe|rewrite (?:the )?recipe|complete recipe|volledig recept|schrijf.*recept opnieuw',t,re.I))
+    if not full:
+        if re.search(r'بديل|بدائل|بدلهم|بدلها|بدله|استبدل|ما عندي|مش عندي|substitut|replace|alternative|instead of|don.t have|vervang|alternatief|heb geen',t,re.I):return 'substitution'
+        if re.search(r'مالح كثير|حار كثير|احترق|محروق|too salty|too spicy|burnt|te zout|te pittig|aangebrand',t,re.I):return 'rescue'
+        if re.search(r'توافق|يناسب بعض|مع بعض|compatible|pairing|passen.*samen',t,re.I):return 'compatibility'
+        if re.search(r'الفرق بين|مقارنه|difference|compare|verschil|vergelijk',t,re.I):return 'comparison'
+        if re.search(r'شو بهار|اي بهار|بهارات مناسبه',t):return 'spice_advice'
+    if full or re.search(r'كيف\s*(?:اعمل|بعمل|بنعمل|اسوي|اطبخ|احضر)|طريقه|وصفه|خطوات|من الصفر|مقادير|how (?:do i|to) (?:make|cook|prepare)|hoe (?:maak|kook|bereid)|\b(?:recipe|recept)\b',t,re.I):return 'recipe'
     return intent(q)
+
+def local_substitution(q,lang):
+    """Conservative targeted alternatives for a bounded set of common spices.
+    Other questions still use the local AI; never pretend to cover unknown restrictions.
+    """
+    t=norm(q)
+    # Do not override requests with other dietary, quantity or full-recipe constraints.
+    if re.search(r'حساسي|allerg|intoler|نباتي|vegan|gluten|جلوتين|وصفه كامله|full recipe|volledig recept|لحم|سمك|beef|fish|vis\b|\d',t,re.I):return None
+    rules=[
+      (r'هيل|هال|cardamom|kardemom',{'ar':'**الهيل:** يمكنك حذفه، أو إضافة رشة صغيرة من القرفة أو البهار السادة إذا لم تكن الكمية الموجودة كافية. النكهة لن تكون مطابقة.','en':'**Cardamom:** omit it or use a small pinch of cinnamon or allspice if the recipe needs more warmth; the aroma will differ.','nl':'**Kardemom:** laat weg of voeg een klein snufje kaneel of piment toe als extra warmte nodig is; het aroma verschilt.'}),
+      (r'كركم|turmeric|kurkuma',{'ar':'**الكركم:** يمكنك حذفه، أو إضافة رشة زعفران منقوع إذا كان المطلوب اللون. لا يوجد بديل مطابق لنكهته.','en':'**Turmeric:** omit it, or use a pinch of soaked saffron if color is the goal. The flavor will not be identical.','nl':'**Kurkuma:** laat weg of gebruik een snufje geweekte saffraan voor kleur. De smaak is niet identiek.'}),
+    ]
+    found=[(pattern,answers[lang]) for pattern,answers in rules if re.search(pattern,t,re.I)]
+    if not found:return None
+    # Only handle requests explicitly limited to these named spices.
+    remainder=t
+    for pattern,_ in found:remainder=re.sub(pattern,' ',remainder,flags=re.I)
+    remainder=re.sub(r'(?<!\w)(?:و)?(?:ما|مش|عندي|شو|ممكن|استخدم|بدلهم|بدلها|بدله|بديل|بدائل|وكيف|كيف|اعدل|الوصفه|وصفه|الكبسه|كبسه|الدجاج|دجاج|ماذا|يمكن|ان|استبدل|بماذا|من|دون|بدون|بدي|اريد|i|do|not|don.t|have|what|can|use|instead|of|and|how|adjust|the|recipe|substitute|for|kabsa|chicken|ik|heb|geen|wat|kan|in|plaats|van|gebruiken|en|hoe|pas|het|recept|aan|vervangen|alternatief|alternatieven)(?!\w)',' ',remainder,flags=re.I)
+    if re.search(r'\w',remainder):return None
+    tail={'ar':'باقي المقادير وخطوات الطبخ تبقى كما هي؛ لا تضاعف كمية البهارات الموجودة لتعويض الناقص.','en':'Keep the other ingredients and cooking steps unchanged; do not double existing spices to compensate.','nl':'Laat de overige ingrediënten en bereidingsstappen ongewijzigd; verdubbel de aanwezige specerijen niet.'}[lang]
+    return '\n\n'.join([x[1] for x in found]+[tail])
+
 def servings(q,ctx):
     q=q.translate(str.maketrans('٠١٢٣٤٥٦٧٨٩','0123456789'));m=re.search(r'(\d+)\s*(?:اشخاص|أشخاص|شخص|حصص|people|servings|personen|porties)',q,re.I)
     try:return max(1,min(20,int(m.group(1) if m else ctx.get('servings') or 4)))
@@ -315,10 +342,14 @@ def generate(ollama,payload,cat,refs,lang,n,review_model,q,ctx):
     ranked=sorted(cat,key=lambda p: (p['id'] not in preferred, not any(norm(p[l]) in norm(q) for l in ('ar','en','nl')),p['category']=='blend'))
     # Generic recipes use individual spices; allow a commercial blend only when
     # explicitly requested by product selection or a matching blend name.
+    latest=q
+    if q.startswith('{'):
+        try:latest=json.loads(q).get('latest_request',q)
+        except (ValueError,TypeError,AttributeError):pass
     selected=ctx.get('spiceId')
     explicit_blends={p['id'] for p in ranked if p['category']=='blend' and
-        (p['id']==selected or (re.search(r'جاهز|عبوة|مساد|مسّاد|premix|ready.made|package|massad|kant.en.klaar|verpakking',q,re.I) and
-         any(norm(p[l]) in norm(q) for l in ('ar','en','nl'))))}
+        (p['id']==selected or (re.search(r'جاهز|عبوة|مساد|مسّاد|premix|ready.made|package|massad|kant.en.klaar|verpakking',latest,re.I) and
+         any(norm(p[l]) in norm(latest) for l in ('ar','en','nl'))))}
     facts=[{'id':p['id'],'name':p[lang],'category':p['category'],'form':p['form'],'profile':PROFILES.get(p['id'],'')} for p in ranked if p['category'] in ('spice','herb') or p['id'] in explicit_blends][:25]
     if explicit_blends:
         facts=[{'id':p['id'],'name':p[lang],'category':p['category'],'form':p['form'],'profile':PROFILES.get(p['id'],'')} for p in ranked if p['id'] in explicit_blends]+[p for p in facts if p['id'] not in explicit_blends]
