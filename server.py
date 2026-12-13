@@ -1,3 +1,4 @@
+import re
 import json, os, urllib.request, urllib.error, hashlib, threading, time
 from urllib.parse import urlsplit, parse_qs
 from smart_cache_v52 import PersistentCache, public_recipe, public_blend, public_advice, public_chat_blends
@@ -175,7 +176,6 @@ class Handler(SimpleHTTPRequestHandler):
             if kind=='blend':
                 try: blends,cache_status=CACHE.run(blends_key,lambda:generate_blends(ollama,payload,MIXABLE,lang,REVIEW_MODEL,question))
                 except (ValueError,TypeError,KeyError,AttributeError):return self.reply(502,{'error':'Geen geldige kruidenmix ontvangen. Probeer opnieuw.' if lang=='nl' else 'Blend suggestions failed validation. Please retry.'})
-                import re
                 weight_match=re.search(r'(\d+(?:[.,]\d+)?)\s*kg\b',question,re.I)
                 weight=float(weight_match.group(1).replace(',','.'))*1000 if weight_match else 1000
                 base=next((b for b,pat in [('chicken',r'kip|chicken'),('fish',r'vis|fish'),('rice',r'rijst|rice|maqluba'),('meat',r'vlees|beef|lamb|meat'),('veg',r'groente|vegetables?')] if re.search(r'\b(?:'+pat+r')\b',question,re.I)),'custom')
