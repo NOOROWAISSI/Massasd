@@ -23,7 +23,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: فلفل أسود مجروش خشن",
+        "en": "Typical ingredient for this type: Coarse crushed black pepper",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Grof gebroken zwarte peper"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-002",
@@ -49,7 +81,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: فلفل أسود مجروش ناعم",
+        "en": "Typical ingredient for this type: Fine crushed black pepper",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Fijn gebroken zwarte peper"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-003",
@@ -75,7 +139,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: فلفل أسود حب",
+        "en": "Typical ingredient for this type: Whole black pepper",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Zwarte peperkorrels"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-004",
@@ -101,7 +197,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: فلفل أسود بودرة",
+        "en": "Typical ingredient for this type: Black pepper powder",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Gemalen zwarte peper"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-005",
@@ -127,7 +255,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: فلفل أبيض ناعم",
+        "en": "Typical ingredient for this type: Ground white pepper",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Gemalen witte peper"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-006",
@@ -153,7 +313,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: جوزة الطيب ناعمة",
+        "en": "Typical ingredient for this type: Ground nutmeg",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Gemalen nootmuskaat"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-007",
@@ -179,7 +371,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: كمون ناعم",
+        "en": "Typical ingredient for this type: Ground cumin",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Gemalen komijn"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-008",
@@ -205,7 +429,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "أمثلة شائعة لهذه الخلطة: بابريكا، ثوم، بصل، فلفل",
+        "en": "Typical examples for this blend: Paprika, garlic, onion, pepper",
+        "nl": "Gebruikelijke voorbeelden voor deze mix: Paprika, knoflook, ui, peper"
+      },
+      "allergens": {
+        "ar": "قد تختلف مسببات الحساسية في الخلطات؛ افحص الملصق بحثاً عن السمسم والخردل والكرفس وغيرها.",
+        "en": "Blend allergens vary; check the label for sesame, mustard, celery and others.",
+        "nl": "Allergenen verschillen per mix; controleer het etiket op sesam, mosterd, selderij en andere allergenen."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-009",
@@ -231,7 +487,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: بهار سادة ناعم",
+        "en": "Typical ingredient for this type: Ground allspice",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Gemalen piment"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-010",
@@ -257,7 +545,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "أمثلة شائعة لهذه الخلطة: كمون، كركم، هيل، قرفة",
+        "en": "Typical examples for this blend: Cumin, turmeric, cardamom, cinnamon",
+        "nl": "Gebruikelijke voorbeelden voor deze mix: Komijn, kurkuma, kardemom, kaneel"
+      },
+      "allergens": {
+        "ar": "قد تختلف مسببات الحساسية في الخلطات؛ افحص الملصق بحثاً عن السمسم والخردل والكرفس وغيرها.",
+        "en": "Blend allergens vary; check the label for sesame, mustard, celery and others.",
+        "nl": "Allergenen verschillen per mix; controleer het etiket op sesam, mosterd, selderij en andere allergenen."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-011",
@@ -283,7 +603,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "أمثلة شائعة لهذه الخلطة: كمون، كزبرة، هيل، فلفل",
+        "en": "Typical examples for this blend: Cumin, coriander, cardamom, pepper",
+        "nl": "Gebruikelijke voorbeelden voor deze mix: Komijn, koriander, kardemom, peper"
+      },
+      "allergens": {
+        "ar": "قد تختلف مسببات الحساسية في الخلطات؛ افحص الملصق بحثاً عن السمسم والخردل والكرفس وغيرها.",
+        "en": "Blend allergens vary; check the label for sesame, mustard, celery and others.",
+        "nl": "Allergenen verschillen per mix; controleer het etiket op sesam, mosterd, selderij en andere allergenen."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-012",
@@ -309,7 +661,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "أمثلة شائعة لهذه الخلطة: كمون، كركم، هيل، قرفة",
+        "en": "Typical examples for this blend: Cumin, turmeric, cardamom, cinnamon",
+        "nl": "Gebruikelijke voorbeelden voor deze mix: Komijn, kurkuma, kardemom, kaneel"
+      },
+      "allergens": {
+        "ar": "قد تختلف مسببات الحساسية في الخلطات؛ افحص الملصق بحثاً عن السمسم والخردل والكرفس وغيرها.",
+        "en": "Blend allergens vary; check the label for sesame, mustard, celery and others.",
+        "nl": "Allergenen verschillen per mix; controleer het etiket op sesam, mosterd, selderij en andere allergenen."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-013",
@@ -335,7 +719,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "أمثلة شائعة لهذه الخلطة: كمون، كزبرة، هيل، قرفة، قرنفل",
+        "en": "Typical examples for this blend: Cumin, coriander, cardamom, cinnamon, cloves",
+        "nl": "Gebruikelijke voorbeelden voor deze mix: Komijn, koriander, kardemom, kaneel, kruidnagel"
+      },
+      "allergens": {
+        "ar": "قد تختلف مسببات الحساسية في الخلطات؛ افحص الملصق بحثاً عن السمسم والخردل والكرفس وغيرها.",
+        "en": "Blend allergens vary; check the label for sesame, mustard, celery and others.",
+        "nl": "Allergenen verschillen per mix; controleer het etiket op sesam, mosterd, selderij en andere allergenen."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-014",
@@ -361,7 +777,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "أمثلة شائعة لهذه الخلطة: كمون، كزبرة، ثوم، بابريكا",
+        "en": "Typical examples for this blend: Cumin, coriander, garlic, paprika",
+        "nl": "Gebruikelijke voorbeelden voor deze mix: Komijn, koriander, knoflook, paprika"
+      },
+      "allergens": {
+        "ar": "قد تختلف مسببات الحساسية في الخلطات؛ افحص الملصق بحثاً عن السمسم والخردل والكرفس وغيرها.",
+        "en": "Blend allergens vary; check the label for sesame, mustard, celery and others.",
+        "nl": "Allergenen verschillen per mix; controleer het etiket op sesam, mosterd, selderij en andere allergenen."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-015",
@@ -413,7 +861,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: زنجبيل ناعم",
+        "en": "Typical ingredient for this type: Ground ginger",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Gemalen gember"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-017",
@@ -439,7 +919,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: زنجبيل عود",
+        "en": "Typical ingredient for this type: Whole dried ginger",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Hele gedroogde gember"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-018",
@@ -465,7 +977,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "أمثلة شائعة لهذه الخلطة: كمون، كزبرة، بابريكا، قرفة",
+        "en": "Typical examples for this blend: Cumin, coriander, paprika, cinnamon",
+        "nl": "Gebruikelijke voorbeelden voor deze mix: Komijn, koriander, paprika, kaneel"
+      },
+      "allergens": {
+        "ar": "قد تختلف مسببات الحساسية في الخلطات؛ افحص الملصق بحثاً عن السمسم والخردل والكرفس وغيرها.",
+        "en": "Blend allergens vary; check the label for sesame, mustard, celery and others.",
+        "nl": "Allergenen verschillen per mix; controleer het etiket op sesam, mosterd, selderij en andere allergenen."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-019",
@@ -517,7 +1061,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "أمثلة شائعة لهذه الخلطة: بهار حلو، قرفة، هيل، فلفل",
+        "en": "Typical examples for this blend: Allspice, cinnamon, cardamom, pepper",
+        "nl": "Gebruikelijke voorbeelden voor deze mix: Piment, kaneel, kardemom, peper"
+      },
+      "allergens": {
+        "ar": "قد تختلف مسببات الحساسية في الخلطات؛ افحص الملصق بحثاً عن السمسم والخردل والكرفس وغيرها.",
+        "en": "Blend allergens vary; check the label for sesame, mustard, celery and others.",
+        "nl": "Allergenen verschillen per mix; controleer het etiket op sesam, mosterd, selderij en andere allergenen."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-021",
@@ -543,7 +1119,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "أمثلة شائعة لهذه الخلطة: بابريكا، ثوم، فلفل، كمون",
+        "en": "Typical examples for this blend: Paprika, garlic, pepper, cumin",
+        "nl": "Gebruikelijke voorbeelden voor deze mix: Paprika, knoflook, peper, komijn"
+      },
+      "allergens": {
+        "ar": "قد تختلف مسببات الحساسية في الخلطات؛ افحص الملصق بحثاً عن السمسم والخردل والكرفس وغيرها.",
+        "en": "Blend allergens vary; check the label for sesame, mustard, celery and others.",
+        "nl": "Allergenen verschillen per mix; controleer het etiket op sesam, mosterd, selderij en andere allergenen."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-022",
@@ -569,7 +1177,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "أمثلة شائعة لهذه الخلطة: فلفل، بهار حلو، قرفة، كمون",
+        "en": "Typical examples for this blend: Pepper, allspice, cinnamon, cumin",
+        "nl": "Gebruikelijke voorbeelden voor deze mix: Peper, piment, kaneel, komijn"
+      },
+      "allergens": {
+        "ar": "قد تختلف مسببات الحساسية في الخلطات؛ افحص الملصق بحثاً عن السمسم والخردل والكرفس وغيرها.",
+        "en": "Blend allergens vary; check the label for sesame, mustard, celery and others.",
+        "nl": "Allergenen verschillen per mix; controleer het etiket op sesam, mosterd, selderij en andere allergenen."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-023",
@@ -595,7 +1235,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "أمثلة شائعة لهذه الخلطة: بابريكا، ثوم، كركم، فلفل",
+        "en": "Typical examples for this blend: Paprika, garlic, turmeric, pepper",
+        "nl": "Gebruikelijke voorbeelden voor deze mix: Paprika, knoflook, kurkuma, peper"
+      },
+      "allergens": {
+        "ar": "قد تختلف مسببات الحساسية في الخلطات؛ افحص الملصق بحثاً عن السمسم والخردل والكرفس وغيرها.",
+        "en": "Blend allergens vary; check the label for sesame, mustard, celery and others.",
+        "nl": "Allergenen verschillen per mix; controleer het etiket op sesam, mosterd, selderij en andere allergenen."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-024",
@@ -621,7 +1293,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "أمثلة شائعة لهذه الخلطة: كمون، كزبرة، هيل، قرفة، قرنفل",
+        "en": "Typical examples for this blend: Cumin, coriander, cardamom, cinnamon, cloves",
+        "nl": "Gebruikelijke voorbeelden voor deze mix: Komijn, koriander, kardemom, kaneel, kruidnagel"
+      },
+      "allergens": {
+        "ar": "قد تختلف مسببات الحساسية في الخلطات؛ افحص الملصق بحثاً عن السمسم والخردل والكرفس وغيرها.",
+        "en": "Blend allergens vary; check the label for sesame, mustard, celery and others.",
+        "nl": "Allergenen verschillen per mix; controleer het etiket op sesam, mosterd, selderij en andere allergenen."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-025",
@@ -647,7 +1351,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: قرفة ناعمة",
+        "en": "Typical ingredient for this type: Ground cinnamon",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Gemalen kaneel"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-026",
@@ -673,7 +1409,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "أمثلة شائعة لهذه الخلطة: كمون، كزبرة، ثوم، فلفل",
+        "en": "Typical examples for this blend: Cumin, coriander, garlic, pepper",
+        "nl": "Gebruikelijke voorbeelden voor deze mix: Komijn, koriander, knoflook, peper"
+      },
+      "allergens": {
+        "ar": "قد تختلف مسببات الحساسية في الخلطات؛ افحص الملصق بحثاً عن السمسم والخردل والكرفس وغيرها.",
+        "en": "Blend allergens vary; check the label for sesame, mustard, celery and others.",
+        "nl": "Allergenen verschillen per mix; controleer het etiket op sesam, mosterd, selderij en andere allergenen."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-027",
@@ -699,7 +1467,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "أمثلة شائعة لهذه الخلطة: بهار حلو، قرفة، فلفل، قرنفل",
+        "en": "Typical examples for this blend: Allspice, cinnamon, pepper, cloves",
+        "nl": "Gebruikelijke voorbeelden voor deze mix: Piment, kaneel, peper, kruidnagel"
+      },
+      "allergens": {
+        "ar": "قد تختلف مسببات الحساسية في الخلطات؛ افحص الملصق بحثاً عن السمسم والخردل والكرفس وغيرها.",
+        "en": "Blend allergens vary; check the label for sesame, mustard, celery and others.",
+        "nl": "Allergenen verschillen per mix; controleer het etiket op sesam, mosterd, selderij en andere allergenen."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-028",
@@ -725,7 +1525,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "أمثلة شائعة لهذه الخلطة: بهار حلو، قرفة، فلفل، قرنفل",
+        "en": "Typical examples for this blend: Allspice, cinnamon, pepper, cloves",
+        "nl": "Gebruikelijke voorbeelden voor deze mix: Piment, kaneel, peper, kruidnagel"
+      },
+      "allergens": {
+        "ar": "قد تختلف مسببات الحساسية في الخلطات؛ افحص الملصق بحثاً عن السمسم والخردل والكرفس وغيرها.",
+        "en": "Blend allergens vary; check the label for sesame, mustard, celery and others.",
+        "nl": "Allergenen verschillen per mix; controleer het etiket op sesam, mosterd, selderij en andere allergenen."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-029",
@@ -751,7 +1583,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "أمثلة شائعة لهذه الخلطة: فلفل، كركم، بصل، ثوم",
+        "en": "Typical examples for this blend: Pepper, turmeric, onion, garlic",
+        "nl": "Gebruikelijke voorbeelden voor deze mix: Peper, kurkuma, ui, knoflook"
+      },
+      "allergens": {
+        "ar": "قد تختلف مسببات الحساسية في الخلطات؛ افحص الملصق بحثاً عن السمسم والخردل والكرفس وغيرها.",
+        "en": "Blend allergens vary; check the label for sesame, mustard, celery and others.",
+        "nl": "Allergenen verschillen per mix; controleer het etiket op sesam, mosterd, selderij en andere allergenen."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-030",
@@ -777,7 +1641,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "أمثلة شائعة لهذه الخلطة: يانسون، شومر، محلب",
+        "en": "Typical examples for this blend: Anise, fennel, mahleb",
+        "nl": "Gebruikelijke voorbeelden voor deze mix: Anijs, venkel, mahleb"
+      },
+      "allergens": {
+        "ar": "قد تختلف مسببات الحساسية في الخلطات؛ افحص الملصق بحثاً عن السمسم والخردل والكرفس وغيرها.",
+        "en": "Blend allergens vary; check the label for sesame, mustard, celery and others.",
+        "nl": "Allergenen verschillen per mix; controleer het etiket op sesam, mosterd, selderij en andere allergenen."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-031",
@@ -803,7 +1699,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "أمثلة شائعة لهذه الخلطة: بابريكا، ثوم، بصل، فلفل حار",
+        "en": "Typical examples for this blend: Paprika, garlic, onion, chili",
+        "nl": "Gebruikelijke voorbeelden voor deze mix: Paprika, knoflook, ui, chili"
+      },
+      "allergens": {
+        "ar": "قد تختلف مسببات الحساسية في الخلطات؛ افحص الملصق بحثاً عن السمسم والخردل والكرفس وغيرها.",
+        "en": "Blend allergens vary; check the label for sesame, mustard, celery and others.",
+        "nl": "Allergenen verschillen per mix; controleer het etiket op sesam, mosterd, selderij en andere allergenen."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-032",
@@ -829,7 +1757,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: قرنفل ناعم",
+        "en": "Typical ingredient for this type: Ground cloves",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Gemalen kruidnagel"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-033",
@@ -855,7 +1815,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "أمثلة شائعة لهذه الخلطة: بهار حلو، قرفة، هيل، فلفل",
+        "en": "Typical examples for this blend: Allspice, cinnamon, cardamom, pepper",
+        "nl": "Gebruikelijke voorbeelden voor deze mix: Piment, kaneel, kardemom, peper"
+      },
+      "allergens": {
+        "ar": "قد تختلف مسببات الحساسية في الخلطات؛ افحص الملصق بحثاً عن السمسم والخردل والكرفس وغيرها.",
+        "en": "Blend allergens vary; check the label for sesame, mustard, celery and others.",
+        "nl": "Allergenen verschillen per mix; controleer het etiket op sesam, mosterd, selderij en andere allergenen."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-034",
@@ -881,7 +1873,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "أمثلة شائعة لهذه الخلطة: كمون، كركم، هيل، فلفل",
+        "en": "Typical examples for this blend: Cumin, turmeric, cardamom, pepper",
+        "nl": "Gebruikelijke voorbeelden voor deze mix: Komijn, kurkuma, kardemom, peper"
+      },
+      "allergens": {
+        "ar": "قد تختلف مسببات الحساسية في الخلطات؛ افحص الملصق بحثاً عن السمسم والخردل والكرفس وغيرها.",
+        "en": "Blend allergens vary; check the label for sesame, mustard, celery and others.",
+        "nl": "Allergenen verschillen per mix; controleer het etiket op sesam, mosterd, selderij en andere allergenen."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-035",
@@ -907,7 +1931,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "أمثلة شائعة لهذه الخلطة: كمون، كزبرة، هيل، فلفل",
+        "en": "Typical examples for this blend: Cumin, coriander, cardamom, pepper",
+        "nl": "Gebruikelijke voorbeelden voor deze mix: Komijn, koriander, kardemom, peper"
+      },
+      "allergens": {
+        "ar": "قد تختلف مسببات الحساسية في الخلطات؛ افحص الملصق بحثاً عن السمسم والخردل والكرفس وغيرها.",
+        "en": "Blend allergens vary; check the label for sesame, mustard, celery and others.",
+        "nl": "Allergenen verschillen per mix; controleer het etiket op sesam, mosterd, selderij en andere allergenen."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-036",
@@ -933,7 +1989,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: كراويا شقرا",
+        "en": "Typical ingredient for this type: Light caraway",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Licht karwijzaad"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-037",
@@ -959,7 +2047,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: كراويا وسط",
+        "en": "Typical ingredient for this type: Medium caraway",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Karwij (medium variant)"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-038",
@@ -985,7 +2105,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: هيل ناعم",
+        "en": "Typical ingredient for this type: Ground cardamom",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Gemalen kardemom"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-039",
@@ -1011,7 +2163,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "أمثلة شائعة لهذه الخلطة: زعتر، سماق، سمسم",
+        "en": "Typical examples for this blend: Thyme, sumac, sesame",
+        "nl": "Gebruikelijke voorbeelden voor deze mix: Tijm, sumak, sesam"
+      },
+      "allergens": {
+        "ar": "السمسم شائع في خلطات الزعتر وقد يسبب الحساسية.",
+        "en": "Sesame is common in zaatar blends and is an allergen.",
+        "nl": "Sesam komt vaak voor in zaatarmixen en is een allergeen."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-040",
@@ -1037,7 +2221,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: سماق خشن",
+        "en": "Typical ingredient for this type: Coarse sumac",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Grove sumak"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-041",
@@ -1063,7 +2279,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: سماق بلدي وسط",
+        "en": "Typical ingredient for this type: Local medium sumac",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Lokale sumak (medium)"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-042",
@@ -1089,7 +2337,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: سماق تركي",
+        "en": "Typical ingredient for this type: Turkish sumac",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Turkse sumak"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-043",
@@ -1115,7 +2395,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "أمثلة شائعة لهذه الخلطة: مانجو، كركم، حلبة، خردل",
+        "en": "Typical examples for this blend: Mango, turmeric, fenugreek, mustard",
+        "nl": "Gebruikelijke voorbeelden voor deze mix: Mango, kurkuma, fenegriek, mosterd"
+      },
+      "allergens": {
+        "ar": "قد تحتوي وصفات العمبا على الخردل، وهو من مسببات الحساسية.",
+        "en": "Amba recipes may include mustard, an allergen.",
+        "nl": "Ambarecepten kunnen mosterd bevatten, een allergeen."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-044",
@@ -1141,7 +2453,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: يانسون ناعم",
+        "en": "Typical ingredient for this type: Ground anise",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Gemalen anijs"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-045",
@@ -1167,7 +2511,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: يانسون حب",
+        "en": "Typical ingredient for this type: Whole anise",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Anijszaad"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-046",
@@ -1193,7 +2569,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: شومر ناعم",
+        "en": "Typical ingredient for this type: Ground fennel",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Gemalen venkel"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-047",
@@ -1219,7 +2627,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: شومر حب",
+        "en": "Typical ingredient for this type: Whole fennel",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Venkelzaad"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-048",
@@ -1245,7 +2685,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "أمثلة شائعة لهذه الخلطة: كركم، فلفل، بصل، ثوم",
+        "en": "Typical examples for this blend: Turmeric, pepper, onion, garlic",
+        "nl": "Gebruikelijke voorbeelden voor deze mix: Kurkuma, peper, ui, knoflook"
+      },
+      "allergens": {
+        "ar": "قد تختلف مسببات الحساسية في الخلطات؛ افحص الملصق بحثاً عن السمسم والخردل والكرفس وغيرها.",
+        "en": "Blend allergens vary; check the label for sesame, mustard, celery and others.",
+        "nl": "Allergenen verschillen per mix; controleer het etiket op sesam, mosterd, selderij en andere allergenen."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-049",
@@ -1271,7 +2743,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "أمثلة شائعة لهذه الخلطة: هيل، قرفة، قرنفل، لومي",
+        "en": "Typical examples for this blend: Cardamom, cinnamon, cloves, dried lime",
+        "nl": "Gebruikelijke voorbeelden voor deze mix: Kardemom, kaneel, kruidnagel, gedroogde limoen"
+      },
+      "allergens": {
+        "ar": "قد تختلف مسببات الحساسية في الخلطات؛ افحص الملصق بحثاً عن السمسم والخردل والكرفس وغيرها.",
+        "en": "Blend allergens vary; check the label for sesame, mustard, celery and others.",
+        "nl": "Allergenen verschillen per mix; controleer het etiket op sesam, mosterd, selderij en andere allergenen."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-050",
@@ -1323,7 +2827,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: ثومة ناعمة",
+        "en": "Typical ingredient for this type: Garlic powder",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Knoflookpoeder"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-052",
@@ -1349,7 +2885,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: ثومة سميدية",
+        "en": "Typical ingredient for this type: Granulated garlic",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Knoflookgranulaat"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-053",
@@ -1375,7 +2943,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: ثومة مربعة",
+        "en": "Typical ingredient for this type: Diced garlic",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Knoflookblokjes"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-054",
@@ -1427,7 +3027,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: بصل ناعم",
+        "en": "Typical ingredient for this type: Onion powder",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Uienpoeder"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-056",
@@ -1453,7 +3085,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: بصل شرائح أبيض",
+        "en": "Typical ingredient for this type: White onion flakes",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Witte uienvlokken"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-057",
@@ -1479,7 +3143,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "تختلف المكونات حسب طريقة التحضير.",
+        "en": "Ingredients vary by preparation.",
+        "nl": "Ingrediënten verschillen per bereiding."
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-058",
@@ -1505,7 +3201,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: ببركا حلوة",
+        "en": "Typical ingredient for this type: Sweet paprika",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Zoet paprikapoeder"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-059",
@@ -1531,7 +3259,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: ببركا حارة",
+        "en": "Typical ingredient for this type: Hot paprika",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Heet paprikapoeder"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-060",
@@ -1557,7 +3317,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: كزبرة ناعمة",
+        "en": "Typical ingredient for this type: Ground coriander",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Gemalen koriander"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-061",
@@ -1583,7 +3375,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: كزبرة حب",
+        "en": "Typical ingredient for this type: Whole coriander",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Korianderzaad"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-062",
@@ -1609,7 +3433,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: فلفل قرون حب",
+        "en": "Typical ingredient for this type: Whole chili peppers",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Hele chilipepers"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-063",
@@ -1635,7 +3491,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "أمثلة شائعة لهذه الخلطة: كركم، كزبرة، كمون، حلبة",
+        "en": "Typical examples for this blend: Turmeric, coriander, cumin, fenugreek",
+        "nl": "Gebruikelijke voorbeelden voor deze mix: Kurkuma, koriander, komijn, fenegriek"
+      },
+      "allergens": {
+        "ar": "قد تختلف مسببات الحساسية في الخلطات؛ افحص الملصق بحثاً عن السمسم والخردل والكرفس وغيرها.",
+        "en": "Blend allergens vary; check the label for sesame, mustard, celery and others.",
+        "nl": "Allergenen verschillen per mix; controleer het etiket op sesam, mosterd, selderij en andere allergenen."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-064",
@@ -1661,7 +3549,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: كركم",
+        "en": "Typical ingredient for this type: Turmeric",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Kurkuma"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-065",
@@ -1817,7 +3737,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: أورجانو",
+        "en": "Typical ingredient for this type: Oregano",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Oregano"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-071",
@@ -1843,7 +3795,39 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: بردقوش",
+        "en": "Typical ingredient for this type: Marjoram",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Marjolein"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   },
   {
     "id": "MSD-072",
@@ -1869,6 +3853,38 @@
     "ingredients": null,
     "allergens": null,
     "storage": null,
-    "ingredientsVerified": false
+    "ingredientsVerified": false,
+    "generalGuidance": {
+      "ingredients": {
+        "ar": "المكوّن المعتاد لهذا النوع: سكر ناعم",
+        "en": "Typical ingredient for this type: Fine sugar",
+        "nl": "Gebruikelijk ingrediënt voor dit type: Fijne suiker"
+      },
+      "allergens": {
+        "ar": "قد تحدث حساسية فردية من هذا النوع؛ لا يمكن تأكيد خلو المنتج من مسببات الحساسية.",
+        "en": "Individual reactions are possible; absence of allergens in this product cannot be confirmed.",
+        "nl": "Individuele reacties zijn mogelijk; afwezigheid van allergenen is niet bevestigd."
+      },
+      "gluten": {
+        "ar": "لا يمكن تأكيد خلو هذه العبوة من الغلوتين؛ تحقق من الملصق.",
+        "en": "Gluten-free status of this package is unknown; check the label.",
+        "nl": "Glutenvrije status van deze verpakking is onbekend; controleer het etiket."
+      },
+      "crossContact": {
+        "ar": "احتمال التلامس مع مسببات الحساسية أثناء التصنيع غير معروف.",
+        "en": "Manufacturing cross-contact risk is unknown.",
+        "nl": "Risico op kruiscontact tijdens productie is onbekend."
+      },
+      "storage": {
+        "ar": "إرشاد عام: يحفظ في مكان بارد وجاف بعيداً عن الضوء والرطوبة، مع إغلاق العبوة جيداً.",
+        "en": "General advice: keep tightly closed in a cool, dry place away from light and moisture.",
+        "nl": "Algemeen advies: goed gesloten, koel en droog bewaren, uit de buurt van licht en vocht."
+      },
+      "nutrition": {
+        "ar": "تختلف القيم حسب التركيبة؛ لا تتوفر أرقام مؤكدة لهذه العبوة.",
+        "en": "Values depend on formulation; no confirmed figures for this package.",
+        "nl": "Waarden hangen af van de samenstelling; geen bevestigde cijfers voor deze verpakking."
+      }
+    }
   }
 ]
