@@ -44,6 +44,20 @@ class Handler(studio.Handler):
         return super().do_GET()
     def do_HEAD(self):return self.send_error(405)
     def do_POST(self):
+        if self.path=='/api/tts/ar':
+            try:
+                n=int(self.headers.get('Content-Length','0'))
+                if not 0<n<=40000:return self.reply(400,{'error':'Invalid speech request size'})
+                data=json.loads(self.rfile.read(n))
+                text=data.get('text') if isinstance(data,dict) else None
+                from local_tts import arabic_wav
+                b=arabic_wav(text)
+            except (ValueError,TypeError):
+                return self.reply(400,{'error':'Invalid speech text'})
+            except Exception as exc:
+                print('[TTS]',repr(exc),flush=True)
+                return self.reply(503,{'error':'Arabic local voice unavailable; check Piper installation and server log.'})
+            self.send_response(200);self.send_header('Content-Type','audio/wav');self.send_header('Content-Length',str(len(b)));self.send_header('Cache-Control','no-store');self.end_headers();self.wfile.write(b);return
         if self.path=='/api/scanner-chef-disabled':return self.reply(410,{'error':'Use MASSAD AI Studio.'})
         return super().do_POST()
 if __name__=='__main__':
