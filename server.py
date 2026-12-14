@@ -130,9 +130,17 @@ class Handler(SimpleHTTPRequestHandler):
             selected=next((p for p in CULINARY if p['id']==ctx.get('spiceId')),None)
             context=json.dumps({'language':lang,'selectedProduct':selected,'servings':ctx.get('servings'),'diet':ctx.get('diet'),'flavorDNA':ctx.get('flavorDNA'),'cabinet':ctx.get('cabinet'),'savedBlends':ctx.get('savedBlends')},ensure_ascii=False)[:3000]
             context+='\nCulinary products from supplied updated list (only names; forms and translations are working classifications): '+json.dumps([[p['id'],p[lang]] for p in CULINARY],ensure_ascii=False)
-            # All chat requests go to Ollama; no canned recipe bypass.
+            # Use editorial references for direct canonical recipes; other requests use local AI.
             language_rule='Arabic only. أجب بالعربية الفصحى الواضحة، واستخدم أسماء البهارات بالعربية.' if lang=='ar' else 'English only. Never answer in Dutch, even if previous turns are Dutch.' if lang=='en' else 'Nederlands uitsluitend. Antwoord niet in het Engels, ook als eerdere berichten Engels zijn.'
             question=clean[-1]['content']
+            # A direct named dish is a new recipe request, not a continuation of a
+            # previously scanned spice. Preserve dietary restrictions and serving count.
+            direct_ref=culinary50.simple_reference_request(question)
+            if direct_ref:
+                direct_ctx={**ctx,'spiceId':''}
+                direct_answer=culinary50.reference_answer(direct_ref,question,direct_ctx,lang,CULINARY)
+                if direct_answer:
+                    return self.reply(200,{'answer':direct_answer,'model':MODEL,'language':lang,'source':'editorial-reference-v50','intent':'recipe','cache':'bypass'})
             resized=culinary50.resize_previous_recipe(clean,lang)
             if resized and not ctx.get('diet') and not ctx.get('spiceId'):
                 return self.reply(200,{'answer':resized,'model':MODEL,'language':lang,'source':'local-serving-scale','intent':'recipe','cache':'bypass'})
