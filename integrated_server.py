@@ -44,6 +44,32 @@ class Handler(studio.Handler):
         return super().do_GET()
     def do_HEAD(self):return self.send_error(405)
     def do_POST(self):
+        if self.path=='/api/arabic-speech':
+            if os.environ.get('MASSAD_ONLINE_TTS')!='1':
+                return self.reply(503,{'error':'Online speech is disabled'})
+            try:
+                import asyncio, edge_tts
+                n=int(self.headers.get('Content-Length','0'))
+                if not 0<n<=100000:return self.reply(400,{'error':'Invalid speech request size'})
+                data=json.loads(self.rfile.read(n))
+                text=data.get('text','')
+                if not isinstance(text,str) or not 0<len(text)<=16000:return self.reply(400,{'error':'Invalid speech text'})
+                async def synthesize():
+                    audio=bytearray()
+                    async for chunk in edge_tts.Communicate(text,'ar-EG-SalmaNeural',rate='-12%').stream():
+                        if chunk['type']=='audio':audio.extend(chunk['data'])
+                    return bytes(audio)
+                audio=asyncio.run(asyncio.wait_for(synthesize(),timeout=90))
+                if not audio:raise ValueError('Empty audio')
+            except Exception as exc:
+                return self.reply(502,{'error':'Arabic speech unavailable: '+str(exc)[:180]})
+            self.send_response(200)
+            self.send_header('Content-Type','audio/mpeg')
+            self.send_header('Content-Length',str(len(audio)))
+            self.send_header('Cache-Control','no-store')
+            self.end_headers()
+            self.wfile.write(audio)
+            return
         if self.path=='/api/scanner-chef-disabled':return self.reply(410,{'error':'Use MASSAD AI Studio.'})
         return super().do_POST()
 if __name__=='__main__':
