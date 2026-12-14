@@ -10,6 +10,26 @@ main{max-width:1280px;padding:20px 32px 36px}.back{display:inline-block;padding:
 .hero .panel{border:0;border-radius:0;background:radial-gradient(ellipse at 95% 0,#626344,#30351f 62%,#252a18);color:#f6e8c9;padding:30px 36px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}.hero h1{color:#fff0ce;font-size:clamp(30px,3.5vw,49px);margin:10px 0 12px}.hero .kicker{color:#dfbf7e}.hero .note{color:#e1d0aa;margin-bottom:0}.meta span{border-color:#a18a54;color:#f2dfb6;background:#ffffff0b}.hero .action{background:linear-gradient(120deg,#e9cb88,#c7a35d);color:#292d19;box-shadow:0 4px 12px #15180d55}.hero .visual{border:0;border-radius:0;background:radial-gradient(ellipse at 50% 35%,#fff4d8,#d9bd87);overflow:hidden;min-height:300px;padding:15px}.pack{position:relative;isolation:isolate;height:245px;align-items:end}.pack:before{content:'';position:absolute;bottom:0;left:8%;right:8%;height:40px;border-radius:50%;background:#b59b6d44;z-index:-1}.pack .filled-jar{height:96%;width:auto;max-width:65%;filter:drop-shadow(0 9px 6px #44341c55)}.pack .filled-jar[data-shape=square]{height:80%}.specimen{width:120px;height:100px;margin-inline-start:-28px;margin-bottom:2px}.visual .note{margin:10px 0 0}.panel{border-radius:10px;background:radial-gradient(ellipse at 20% 0,#fff8e9,#efdfbf);box-shadow:0 8px 24px #6e542414;padding:22px}.section-title{font-family:Amiri,serif;font-size:28px;display:flex;align-items:center;gap:12px}.section-title:before{content:'✦';font:18px 'DM Sans';color:#a78a4d}.warning{font-size:13px;border-radius:4px;background:#f0dfb6}.info{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.field{border-radius:6px;background:#fffaf0aa;padding:13px}.field h3{color:#343923;display:flex;align-items:center;gap:8px}.field h3:before{content:'◇';color:#a78a4d}.field p{color:#6a5b3c}.recipe{border-radius:6px;background:linear-gradient(120deg,#fff8e8,#f0dfbd);font-weight:600}.recipe:before{font-size:22px}.recipe:hover{border-color:#a68a50}.ideas-note{margin-top:0}
 @media(max-width:650px){main{padding:12px}.hero{grid-template-columns:1fr}.hero .visual{min-height:230px}.pack{height:205px}.hero .panel{padding:20px}.hero h1{font-size:32px}.info{grid-template-columns:1fr 1fr}.panel{padding:14px}.recipes{grid-template-columns:1fr}.field{padding:10px}.field p{font-size:12px}body:before,body:after{opacity:.35}.hero .action{width:100%}}
 .field .general-hint{margin-top:8px;padding-top:8px;border-top:1px solid #d8c8a4;color:#383c27;line-height:1.65}.field p:first-of-type{font-size:14px;color:#383c27}.warning{font-size:12px;padding:8px 12px}.nutrition-field{grid-column:span 1;grid-row:span 2}.nutrition-table{width:100%;border-collapse:collapse;font-size:13px;color:#383c27}.nutrition-table caption{text-align:start;font-size:12px;color:#806b3e;padding:0 0 6px}.nutrition-table th,.nutrition-table td{border-bottom:1px solid #ddcfad;padding:5px 0}.nutrition-table th{text-align:start;font-weight:500}.nutrition-table td{text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums}@media(max-width:650px){.nutrition-field{grid-column:1/-1;grid-row:auto}}</style></head><body><header><a href="/"><img src="/scanner/assets/reference-logo.png" alt="MASSAD">MASSAD</a><button id="language" aria-label="Change language">AR / EN / NL</button></header><main><a class="back" id="back" href="/#collection"></a><div id="error" role="alert"></div><div id="product" hidden><section class="hero"><div class="visual"><div class="pack"><div id="jar" style="display:contents"></div><img class="specimen" id="specimen" alt=""></div><p class="note" id="illustration"></p></div><div class="panel"><div class="kicker">MASSAD · SINCE 1942</div><h1 id="name"></h1><div class="meta"><span id="code"></span><span id="weight"></span></div><p id="intro"></p><a id="chef" class="action"></a><p id="chefNote" class="note"></p></div></section><section class="panel"><h2 class="section-title" id="labelTitle"></h2><p class="warning" id="warning"></p><div class="info" id="fields"></div></section><section class="panel" id="ideas"><h2 class="section-title" id="ideasTitle"></h2><p class="note ideas-note" id="ideasNote"></p><div class="recipes" id="recipes"></div></section></div></main><footer>MASSAD · PALESTINE · SINCE 1942</footer><script>
+function printJarName(p,parent){
+ const ns='http://www.w3.org/2000/svg',name=String(p[lang]||p.en||p.ar||'').trim();
+ if(!name)return;
+ const add=(tag,attrs)=>{const n=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);parent.append(n);return n};
+ const family='Arial, sans-serif',ctx=document.createElement('canvas').getContext('2d');
+ const measure=(s,f)=>{if(!ctx)return s.length*f*.58;ctx.font='bold '+f+'px Arial';return ctx.measureText(s).width};
+ let lines=[name],font=9;
+ if(measure(name,font)>78){
+  const words=name.split(/\s+/);let best=Infinity;
+  for(let i=1;i<words.length;i++){const a=words.slice(0,i).join(' '),b=words.slice(i).join(' '),score=Math.max(measure(a,8.5),measure(b,8.5));if(score<best){best=score;lines=[a,b]}}
+  font=8.5;
+ }
+ // Use the existing green nameplate; extend it only enough for two lines.
+ add('rect',{x:20,y:76,width:84,height:lines.length===1?13:22,rx:4,fill:'#19471e',stroke:'#d4b35f','stroke-width':.7});
+ lines.forEach((line,i)=>{
+  const attrs={x:62,y:lines.length===1?85.5:85+i*9.5,'text-anchor':'middle',fill:'#fff8e3','font-family':family,'font-size':font,'font-weight':700,direction:lang==='ar'?'rtl':'ltr'};
+  if(measure(line,font)>77){attrs.textLength=77;attrs.lengthAdjust='spacingAndGlyphs'}
+  add('text',attrs).textContent=line;
+ });
+}
 function filledJar(p){
  const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');
  svg.setAttribute('viewBox','0 0 124 156');svg.setAttribute('class','filled-jar');svg.setAttribute('aria-hidden','true');
@@ -22,6 +42,7 @@ function filledJar(p){
  // Tint only the exposed glass, preserving the original cap and printed label.
  add('path',{d:'M7 43 Q62 48 117 43 L119 51 Q62 47 5 51 Z M4 55 L8 55 L8 140 L4 139 Z M116 55 L120 55 L120 139 L116 140 Z M8 146 Q62 151 116 146 L114 151 Q62 157 10 151 Z',fill:'url(#'+id+')',opacity:.92});
  add('path',{d:'M8 44 Q62 49 116 44 M7 57 L7 138 M117 57 L117 138',fill:'none',stroke:'#fff', 'stroke-width':1,opacity:.4});
+ printJarName(p,svg);
  return svg;
 }
 let jarSerial=0;
@@ -46,6 +67,7 @@ function sizedDetailJar(p,weight){
  add(g,'path',{d:'M15 62 Q75 68 135 62 L143 76 Q75 84 7 76 Z M12 85 L138 85 L138 292 L12 292 Z M9 296 Q75 304 141 296 L143 308 Q75 319 7 308 Z',fill:'url(#'+id+'-fill)',opacity:.95});
  const label=add(g,'svg',{x:10,y:79,width:130,height:213,viewBox:'4 43 116 101',preserveAspectRatio:'none'});
  add(label,'image',{href:'/scanner/assets/reference-jar.png',width:124,height:156});
+ printJarName(p,label);
  add(g,'rect',{x:54,y:272,width:44,height:13,rx:3,fill:'#174417'});
  const t=add(g,'text',{x:76,y:282,'text-anchor':'middle',fill:'#fff5d8','font-size':10,'font-family':'Arial,sans-serif','font-weight':700});t.textContent=weight+' g';
  return svg;
