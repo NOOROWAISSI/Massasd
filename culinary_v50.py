@@ -32,7 +32,7 @@ def classify(q,lang):
         if re.search(r'مالح كثير|حار كثير|احترق|محروق|too salty|too spicy|burnt|te zout|te pittig|aangebrand',t,re.I):return 'rescue'
         if re.search(r'توافق|يناسب بعض|مع بعض|compatible|pairing|passen.*samen',t,re.I):return 'compatibility'
         if re.search(r'الفرق بين|مقارنه|difference|compare|verschil|vergelijk',t,re.I):return 'comparison'
-        if re.search(r'شو بهار|اي بهار|بهارات مناسبه',t):return 'spice_advice'
+        if re.search(r'شو\s+(?:بلزمني|بيلزمني|بدي|بحط|احط|لازم)?\s*بهارات|شو بهار|اي بهار|بهارات مناسبه|(?:شو|اي|ما)\s+.*(?:بهارات|توابل)',t):return 'spice_advice'
     if full or re.search(r'كيف\s*(?:اعمل|بعمل|بنعمل|اسوي|اطبخ|احضر|اقدر اعمل|بتنعمل|نعمل)|طريقه|وصفه|خطوات|من الصفر|مقادير|how (?:do i|to) (?:make|cook|prepare)|hoe (?:maak|kook|bereid)|\b(?:recipe|recept)\b',t,re.I):return 'recipe'
     if re.search(r'^(?:كيف|شلون|ازاي)\s+.*(?:قدره|كبسه|مقلوبه|مسخن)|(?<!\w)(?:قدره فلسطينيه|قدره خليليه)(?!\w)',t) and not re.search(r'ما هي|شو هي|الفرق|مقارنه',t):return 'recipe'
     k=intent(q)
