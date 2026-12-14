@@ -21,7 +21,7 @@ function live51Open(ingredients=[],steps=[]){
  let active=true,paused=false,epoch=0,rec=null,request=null,restart=null,phase='idle',lastAnswer='',fails=0;
  function state(p,t){phase=p;dialog.dataset.phase=p;status.textContent=t;pause.textContent=paused?L('Resume','Hervatten','استئناف'):L('Pause microphone','Microfoon pauzeren','إيقاف مؤقت');send.disabled=p==='thinking';interrupt.disabled=paused||p==='listening';}
  function line(role,text){let row=el('div','live51turn '+role);row.append(el('small','',role==='user'?L('You','Jij','أنت'):'MASSAD Chef'),el('p','',text));log.append(row);log.scrollTop=log.scrollHeight;}
- function clear(){epoch++;clearTimeout(restart);restart=null;if(rec){const r=rec;rec=null;r.onend=r.onerror=r.onresult=null;try{r.abort()}catch{}}if(request){request.abort();request=null}window.speechSynthesis?.cancel();interim.textContent='';}
+ function clear(){epoch++;clearTimeout(restart);restart=null;if(rec){const r=rec;rec=null;r.onend=r.onerror=r.onresult=null;try{r.abort()}catch{}}if(request){request.abort();request=null}v27audioStop();window.speechSynthesis?.cancel();interim.textContent='';}
  function close(){if(!active)return;active=false;clear();if(dialog.open)dialog.close();dialog.remove();if(live51Session?.close===close)live51Session=null;window.removeEventListener('pagehide',close);}
  function again(delay=250){clearTimeout(restart);const k=epoch;restart=setTimeout(()=>{if(active&&!paused&&k===epoch)listen()},delay)}
  function listen(){if(!active||paused||rec||phase==='thinking')return;if(!R){state('manual',L('Speech recognition not supported. Type below.','Spraakherkenning niet ondersteund. Typ hieronder.','المتصفح لا يدعم التعرف الصوتي. استخدم الكتابة.'));return}
