@@ -1,8 +1,41 @@
 // Browser speech and external video search. Never generates guessed video IDs.
 const v27locale=()=>chefLang==='ar'?'ar-PS':chefLang==='nl'?'nl-NL':'en-GB';
 let v27recognition=null;
-function v27stop(){if(v27recognition){try{v27recognition.abort()}catch{}v27recognition=null}window.speechSynthesis?.cancel()}
-function v27speak(text,done){if(!window.speechSynthesis||!window.SpeechSynthesisUtterance){done?.();return}speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(text.replace(/[*#]/g,''));u.lang=v27locale();u.rate=.9;u.onend=()=>done?.();u.onerror=()=>{};speechSynthesis.speak(u)}
+let massadSpeechRun=0,massadSpeechTimer=null,massadSpeechUtterance=null;
+function massadSpeechStop(){massadSpeechRun++;clearTimeout(massadSpeechTimer);massadSpeechTimer=null;massadSpeechUtterance=null;window.speechSynthesis?.cancel()}
+function massadSpeechParts(text){
+ return String(text).replace(/\[([^\]]+)\]\([^)]+\)/g,'$1').replace(/https?:\/\/\S+/g,'').replace(/[*#`]/g,'').split(/\r?\n+/).flatMap(line=>{
+  line=line.replace(/^\s*(?:[-•]|\d+[.)])\s+/,'').trim();
+  return line.split(/(?<=[.!؟؛!?])\s+/).map(s=>s.trim()).filter(Boolean);
+ });
+}
+function massadSpeechVoice(voices,lang){
+ const matches=voices.filter(v=>String(v.lang).toLowerCase().startsWith(lang));
+ const female=/female|zira|sara|salma|layla|leila|hoda|zeina|amira|fatima|mariam|maryam|naayf|samantha|susan|hazel|sonia|femke|claire|google uk english female/i;
+ return matches.find(v=>female.test(v.name)&&!/naayf/i.test(v.name))||matches.find(v=>v.lang.toLowerCase()===(lang==='ar'?'ar-ps':lang==='nl'?'nl-nl':'en-gb'))||matches[0];
+}
+function massadSpeakNatural(text,preferred,done,failed){
+ massadSpeechStop();const run=massadSpeechRun;
+ if(!window.speechSynthesis||!window.SpeechSynthesisUtterance){failed?.();done?.();return}
+ const parts=massadSpeechParts(text);let i=0;
+ const lang=/[\u0621-\u064a]/.test(text)?'ar':preferred==='nl'?'nl':'en';
+ const synth=window.speechSynthesis;
+ function next(){
+  if(run!==massadSpeechRun)return;
+  if(i>=parts.length){massadSpeechUtterance=null;done?.();return}
+  const u=new SpeechSynthesisUtterance(parts[i++]);massadSpeechUtterance=u;
+  const voice=massadSpeechVoice(synth.getVoices(),lang);
+  if(voice)u.voice=voice;
+  u.lang=voice?.lang||(lang==='ar'?'ar-SA':lang==='nl'?'nl-NL':'en-GB');u.rate=lang==='ar'?.82:.9;u.pitch=1;
+  u.onend=()=>{if(run===massadSpeechRun)massadSpeechTimer=setTimeout(next,420)};
+  u.onerror=()=>{if(run===massadSpeechRun){massadSpeechUtterance=null;failed?.();done?.()}};
+  try{synth.speak(u)}catch{u.onerror()}
+ }
+ next();
+}
+
+function v27stop(){if(v27recognition){try{v27recognition.abort()}catch{}v27recognition=null}massadSpeechStop()}
+function v27speak(text,done){massadSpeakNatural(text,chefLang,done)}
 function v27listen(result,status,ended){let R=window.SpeechRecognition||window.webkitSpeechRecognition;if(!R){status(C('Speech recognition unavailable. Use typing.','Spraakherkenning niet beschikbaar. Typ je tekst.'));return}if(v27recognition){try{v27recognition.abort()}catch{}}let r=new R();v27recognition=r;r.lang=v27locale();r.interimResults=true;r.continuous=false;r.onresult=e=>{let text=Array.from(e.results).map(x=>x[0].transcript).join(' ');result(text,e.results[e.results.length-1].isFinal)};r.onerror=e=>status(C('Microphone: ','Microfoon: ')+e.error);r.onend=()=>{if(v27recognition===r)v27recognition=null;ended?.()};try{r.start();status(C('Listening…','Luisteren…'))}catch(e){status(e.message)}}
 function v27button(text,fn){let b=document.createElement('button');b.type='button';b.className='st-btn';b.textContent=text;b.onclick=fn;return b}
 function v27video(query,lang=chefLang){let a=document.createElement('a');const suffix=lang==='ar'?'طريقة الطبخ وصفة':lang==='nl'?'Nederlands recept':'cooking recipe';a.href='https://www.youtube.com/results?search_query='+encodeURIComponent(String(query).trim()+' '+suffix);a.target='_blank';a.rel='noopener noreferrer';a.className='st-btn v27video';a.textContent=lang==='ar'?'▶ فيديوهات الطبخ':lang==='nl'?'▶ Zoek kookvideo’s':'▶ Find cooking videos';return a}
