@@ -16,6 +16,26 @@ function palette(p,el){
  el.style.setProperty('--spice-color',a);el.style.setProperty('--spice-light',b);el.style.setProperty('--spice-ink',lum>.179?'#17170e':'#fff9e9');
 }
 function specimen(p){const img=document.createElement('img');img.className='flip-specimen';img.src='/assets/atlas-specimen-'+encodeURIComponent(p.catalogId)+'.webp';img.alt='';img.loading='lazy';img.onerror=()=>{img.hidden=true;img.parentElement?.classList.add('specimen-fallback')};return img}
+function printJarName(p,parent){
+ const ns='http://www.w3.org/2000/svg',name=String(p[lang]||p.en||p.ar||'').trim();
+ if(!name)return;
+ const add=(tag,attrs)=>{const n=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);parent.append(n);return n};
+ const family='Arial, sans-serif',ctx=document.createElement('canvas').getContext('2d');
+ const measure=(s,f)=>{if(!ctx)return s.length*f*.58;ctx.font='bold '+f+'px Arial';return ctx.measureText(s).width};
+ let lines=[name],font=9;
+ if(measure(name,font)>78){
+  const words=name.split(/\s+/);let best=Infinity;
+  for(let i=1;i<words.length;i++){const a=words.slice(0,i).join(' '),b=words.slice(i).join(' '),score=Math.max(measure(a,8.5),measure(b,8.5));if(score<best){best=score;lines=[a,b]}}
+  font=8.5;
+ }
+ // Use the existing green nameplate; extend it only enough for two lines.
+ add('rect',{x:20,y:76,width:84,height:lines.length===1?13:22,rx:4,fill:'#19471e',stroke:'#d4b35f','stroke-width':.7});
+ lines.forEach((line,i)=>{
+  const attrs={x:62,y:lines.length===1?85.5:85+i*9.5,'text-anchor':'middle',fill:'#fff8e3','font-family':family,'font-size':font,'font-weight':700,direction:lang==='ar'?'rtl':'ltr'};
+  if(measure(line,font)>77){attrs.textLength=77;attrs.lengthAdjust='spacingAndGlyphs'}
+  add('text',attrs).textContent=line;
+ });
+}
 function filledJar(p){
  const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');
  svg.setAttribute('viewBox','0 0 124 156');svg.setAttribute('class','filled-jar');svg.setAttribute('aria-hidden','true');
@@ -28,6 +48,7 @@ function filledJar(p){
  // Tint only the exposed glass, preserving the original cap and printed label.
  add('path',{d:'M7 43 Q62 48 117 43 L119 51 Q62 47 5 51 Z M4 55 L8 55 L8 140 L4 139 Z M116 55 L120 55 L120 139 L116 140 Z M8 146 Q62 151 116 146 L114 151 Q62 157 10 151 Z',fill:'url(#'+id+')',opacity:.92});
  add('path',{d:'M8 44 Q62 49 116 44 M7 57 L7 138 M117 57 L117 138',fill:'none',stroke:'#fff', 'stroke-width':1,opacity:.4});
+ printJarName(p,svg);
  return svg;
 }
 let jarSerial=0;
@@ -52,6 +73,7 @@ function sizedDetailJar(p,weight){
  add(g,'path',{d:'M15 62 Q75 68 135 62 L143 76 Q75 84 7 76 Z M12 85 L138 85 L138 292 L12 292 Z M9 296 Q75 304 141 296 L143 308 Q75 319 7 308 Z',fill:'url(#'+id+'-fill)',opacity:.95});
  const label=add(g,'svg',{x:10,y:79,width:130,height:213,viewBox:'4 43 116 101',preserveAspectRatio:'none'});
  add(label,'image',{href:'/scanner/assets/reference-jar.png',width:124,height:156});
+ printJarName(p,label);
  add(g,'rect',{x:54,y:272,width:44,height:13,rx:3,fill:'#174417'});
  const t=add(g,'text',{x:76,y:282,'text-anchor':'middle',fill:'#fff5d8','font-size':10,'font-family':'Arial,sans-serif','font-weight':700});t.textContent=weight+' g';
  return svg;
