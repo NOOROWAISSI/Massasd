@@ -1,8 +1,8 @@
 // Browser speech and external video search. Never generates guessed video IDs.
 const v27locale=()=>chefLang==='ar'?'ar-PS':chefLang==='nl'?'nl-NL':'en-GB';
 let v27recognition=null;
-let massadSpeechRun=0,massadSpeechTimer=null,massadSpeechUtterance=null;
-function massadSpeechStop(){massadSpeechRun++;clearTimeout(massadSpeechTimer);massadSpeechTimer=null;massadSpeechUtterance=null;window.speechSynthesis?.cancel()}
+let massadSpeechRun=0,massadSpeechTimer=null,massadSpeechUtterance=null,massadAudio=null,massadAudioUrl=null,massadSpeechRequest=null;
+function massadSpeechStop(){massadSpeechRun++;if(massadSpeechRequest){massadSpeechRequest.abort();massadSpeechRequest=null}if(massadAudio){massadAudio.pause();massadAudio.removeAttribute('src');massadAudio=null}if(massadAudioUrl){URL.revokeObjectURL(massadAudioUrl);massadAudioUrl=null}clearTimeout(massadSpeechTimer);massadSpeechTimer=null;massadSpeechUtterance=null;window.speechSynthesis?.cancel()}
 function massadSpeechParts(text){
  return String(text).replace(/\[([^\]]+)\]\([^)]+\)/g,'$1').replace(/https?:\/\/\S+/g,'').replace(/[*#`]/g,'').split(/\r?\n+/).flatMap(line=>{
   line=line.replace(/^\s*(?:[-•]|\d+[.)])\s+/,'').trim();
@@ -16,10 +16,24 @@ function massadSpeechVoice(voices,lang){
 }
 function massadSpeakNatural(text,preferred,done,failed){
  massadSpeechStop();const run=massadSpeechRun;
- if(!window.speechSynthesis||!window.SpeechSynthesisUtterance){failed?.();done?.();return}
  const parts=massadSpeechParts(text);let i=0;
  const lang=/[\u0621-\u064a]/.test(text)?'ar':preferred==='nl'?'nl':'en';
  const synth=window.speechSynthesis;
+ function fail(){if(run!==massadSpeechRun)return;const message=lang==='ar'?'تعذر تشغيل الصوت العربي. تأكد من تشغيل خدمة الصوت أو توفر صوت عربي في المتصفح.':'Speech playback unavailable.';if(failed)failed(message);else alert(message);done?.()}
+ function browser(){if(run!==massadSpeechRun)return;if(!synth||!window.SpeechSynthesisUtterance){fail();return}if(lang==='ar'&&!massadSpeechVoice(synth.getVoices(),lang)){fail();return}next()}
+ async function onlineArabic(){
+  try{
+   const ctl=new AbortController();massadSpeechRequest=ctl;
+   const spoken=parts.map(p=>/[.!؟؛!?]$/.test(p)?p:p+'،').join('\n');
+   const response=await fetch('/api/arabic-speech',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text:spoken}),signal:ctl.signal});
+   if(!response.ok)throw Error('Speech service unavailable');
+   const blob=await response.blob();if(run!==massadSpeechRun)return;
+   massadSpeechRequest=null;massadAudioUrl=URL.createObjectURL(blob);const a=new Audio(massadAudioUrl);massadAudio=a;
+   a.onended=()=>{if(run!==massadSpeechRun)return;URL.revokeObjectURL(massadAudioUrl);massadAudioUrl=null;massadAudio=null;done?.()};
+   a.onerror=()=>{if(run===massadSpeechRun)fail()};
+   await a.play();
+  }catch(e){if(run===massadSpeechRun){massadSpeechRequest=null;browser()}}
+ }
  function next(){
   if(run!==massadSpeechRun)return;
   if(i>=parts.length){massadSpeechUtterance=null;done?.();return}
@@ -28,10 +42,10 @@ function massadSpeakNatural(text,preferred,done,failed){
   if(voice)u.voice=voice;
   u.lang=voice?.lang||(lang==='ar'?'ar-SA':lang==='nl'?'nl-NL':'en-GB');u.rate=lang==='ar'?.82:.9;u.pitch=1;
   u.onend=()=>{if(run===massadSpeechRun)massadSpeechTimer=setTimeout(next,420)};
-  u.onerror=()=>{if(run===massadSpeechRun){massadSpeechUtterance=null;failed?.();done?.()}};
+  u.onerror=()=>{if(run===massadSpeechRun){massadSpeechUtterance=null;fail()}};
   try{synth.speak(u)}catch{u.onerror()}
  }
- next();
+ if(lang==='ar')onlineArabic();else browser();
 }
 
 function v27stop(){if(v27recognition){try{v27recognition.abort()}catch{}v27recognition=null}massadSpeechStop()}
