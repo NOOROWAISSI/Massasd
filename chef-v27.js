@@ -22,17 +22,49 @@ function massadSpeakNatural(text,preferred,done,failed){
  function fail(){if(run!==massadSpeechRun)return;const message=lang==='ar'?'تعذر تشغيل الصوت العربي. تأكد من تشغيل خدمة الصوت أو توفر صوت عربي في المتصفح.':'Speech playback unavailable.';if(failed)failed(message);else alert(message);done?.()}
  function browser(){if(run!==massadSpeechRun)return;if(!synth||!window.SpeechSynthesisUtterance){fail();return}if(lang==='ar'&&!massadSpeechVoice(synth.getVoices(),lang)){fail();return}next()}
  async function onlineArabic(){
+  const ctl=new AbortController();massadSpeechRequest=ctl;
+  const chunks=[];let pending='';
+  for(const p of parts){
+   const line=/[.!؟؛!?]$/.test(p)?p:p+'،';
+   if(!chunks.length){chunks.push(line);continue}
+   if(pending&&pending.length+line.length>420){chunks.push(pending);pending=''}
+   pending+=(pending?' \n':'')+line;
+  }
+  if(pending)chunks.push(pending);
+  if(!chunks.length){done?.();return}
+  async function load(j){
+   try{
+    const response=await fetch('/api/arabic-speech',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text:chunks[j]}),signal:ctl.signal});
+    if(!response.ok)throw Error('Speech service unavailable');
+    return {blob:await response.blob()};
+   }catch(error){return {error}}
+  }
+  function play(blob){
+   return new Promise((resolve,reject)=>{
+    if(run!==massadSpeechRun){resolve();return}
+    const url=URL.createObjectURL(blob),a=new Audio(url);
+    massadAudioUrl=url;massadAudio=a;
+    const finish=(error)=>{ctl.signal.removeEventListener('abort',abort);URL.revokeObjectURL(url);if(massadAudio===a){massadAudio=null;massadAudioUrl=null}error?reject(error):resolve()};
+    const abort=()=>{a.pause();finish()};
+    ctl.signal.addEventListener('abort',abort,{once:true});
+    a.onended=()=>finish();a.onerror=()=>finish(Error('Audio playback failed'));a.play().catch(finish);
+   })
+  }
+  let played=0;
   try{
-   const ctl=new AbortController();massadSpeechRequest=ctl;
-   const spoken=parts.map(p=>/[.!؟؛!?]$/.test(p)?p:p+'،').join('\n');
-   const response=await fetch('/api/arabic-speech',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text:spoken}),signal:ctl.signal});
-   if(!response.ok)throw Error('Speech service unavailable');
-   const blob=await response.blob();if(run!==massadSpeechRun)return;
-   massadSpeechRequest=null;massadAudioUrl=URL.createObjectURL(blob);const a=new Audio(massadAudioUrl);massadAudio=a;
-   a.onended=()=>{if(run!==massadSpeechRun)return;URL.revokeObjectURL(massadAudioUrl);massadAudioUrl=null;massadAudio=null;done?.()};
-   a.onerror=()=>{if(run===massadSpeechRun)fail()};
-   await a.play();
-  }catch(e){if(run===massadSpeechRun){massadSpeechRequest=null;browser()}}
+   let upcoming=load(0);
+   for(let j=0;j<chunks.length;j++){
+    const result=await upcoming;if(run!==massadSpeechRun)return;
+    if(result.error)throw result.error;
+    if(j+1<chunks.length)upcoming=load(j+1);
+    await play(result.blob);if(run!==massadSpeechRun)return;
+    played++;
+   }
+   massadSpeechRequest=null;done?.();
+  }catch(e){
+   ctl.abort();if(run!==massadSpeechRun)return;massadSpeechRequest=null;
+   if(!played)browser();else fail();
+  }
  }
  function next(){
   if(run!==massadSpeechRun)return;
