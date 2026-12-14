@@ -32,7 +32,7 @@ function live51Open(ingredients=[],steps=[]){
   r.onend=()=>{if(rec===r)rec=null;if(active&&k===epoch&&!final&&!blocked&&!paused)again(350)};
   try{r.start()}catch(e){rec=null;paused=true;state('manual',L('Could not start microphone. Resume or type.','Microfoon kon niet starten. Hervat of typ.','تعذر تشغيل الميكروفون. استأنف أو اكتب.'))}
  }
- function speak(text){if(!active)return;const k=epoch;lastAnswer=text;state('speaking',L('Chef is speaking…','Chef spreekt…','الشيف يتحدث…'));massadSpeakNatural(text,lang,()=>{if(active&&k===epoch){state('idle',L('Ready','Gereed','جاهز'));again()}})}
+ function speak(text){if(!active)return;const k=epoch;lastAnswer=text;state('speaking',L('Chef is speaking…','Chef spreekt…','الشيف يتحدث…'));massadSpeakNatural(text,lang,()=>{if(active&&k===epoch){state('idle',L('Ready','Gereed','جاهز'));again()}},message=>{if(active&&k===epoch)line('assistant',message)})}
  async function turn(text){text=text.trim();if(!active||!text||phase==='thinking')return;clear();const k=epoch;input.value='';line('user',text);
   if(/^(?:end (?:the )?(?:call|conversation)|stop (?:the )?voice|be[eë]indig (?:het )?gesprek|stop gesprek|(?:انهي|أنهي|انهاء|إنهاء|سكر|سكري|وقف|وقفي) (?:المكالمة|المحادثة|الصوت))\s*[.!؟?]*$/i.test(text)){close();return}
   if(/^(?:repeat(?: that)?|herhaal(?: dat)?|عيد|عيدي|اعد|أعد|كرر|كرري)(?: الخطوة)?\s*[.!؟?]*$/i.test(text)&&lastAnswer){line('assistant',lastAnswer);speak(lastAnswer);return}
