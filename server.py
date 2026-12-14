@@ -192,9 +192,15 @@ class Handler(SimpleHTTPRequestHandler):
             source='editorial-reference' if answer else 'local-ai'
             if not answer and kind=='spice_advice':
                 try:answer,cache_status=CACHE.run(advice_key,lambda:generate_advice(ollama,payload,CULINARY,lang,REVIEW_MODEL))
-                except (ValueError,TypeError,KeyError,AttributeError):
-                    previous=next((m['content'] for m in reversed(clean[:-1]) if m['role']=='assistant'),'')
-                    compact={'model':MODEL,'stream':False,'messages':[{'role':'system','content':language_rule+' Give practical seasoning advice for the current dish. Suggest either single spices with modest starting quantities or one suitable catalog blend following its label. Never claim unknown blend composition, allergens or health benefits. Catalog names: '+json.dumps([p[lang] for p in CULINARY],ensure_ascii=False)+'\nPrevious answer: '+previous[:1800]},{'role':'user','content':question}],'options':{'temperature':.2,'num_predict':650}}
+                except (ValueError,TypeError,KeyError,AttributeError,urllib.error.HTTPError) as exc:
+                    if isinstance(exc,urllib.error.HTTPError):
+                        if exc.code!=500:raise
+                        detail=exc.read(2048).decode('utf-8','replace')
+                        if 'token repeat limit' not in detail.lower():
+                            raise RuntimeError('Ollama HTTP 500: '+detail[:250]) from exc
+                        print('[AI] Spice advice repetition; retrying with compact prompt',flush=True)
+                    previous=next((m['content'] for m in reversed(clean[:-1]) if m['role']=='assistant'),'') if len(question.split())<6 else ''
+                    compact={'model':MODEL,'stream':False,'messages':[{'role':'system','content':language_rule+' Give practical seasoning advice for the latest requested dish only, in 4–6 short bullets, with modest teaspoon quantities per 1 kg of the main ingredient unless another weight is requested. Explain when to add them. No full recipe, no JSON, no repeated text. Suggest either single spices or one suitable catalog blend following its label. Never claim unknown blend composition, allergens or health benefits. Catalog names: '+json.dumps([p[lang] for p in CULINARY],ensure_ascii=False)+'\nPrevious answer: '+previous[:1800]},{'role':'user','content':question}],'options':{'temperature':.35,'num_predict':450,'repeat_penalty':1.18,'repeat_last_n':128}}
                     answer=clean_answer(ollama('/api/chat',compact)['message']['content']);cache_status='bypass'
                     if not answer or issues(answer,lang):return self.reply(502,{'error':{'ar':'تعذر تقديم نصيحة موثوقة. جرّب سؤالاً مختصراً عن الطبخة.','en':'Unable to give reliable spice advice. Try a shorter dish-specific question.','nl':'Geen betrouwbaar kruidenadvies. Probeer een kortere vraag.'}[lang]})
                 return self.reply(200,{'answer':clean_answer(answer),'model':MODEL,'language':lang,'source':'reviewed-local-ai-v50','intent':kind,'cache':cache_status})
