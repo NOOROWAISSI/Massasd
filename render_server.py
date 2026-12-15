@@ -3,17 +3,15 @@ import os
 import json
 import urllib.request
 import urllib.error
-import base64
-import hmac
+import threading
+import time
+from collections import deque
 from urllib.parse import urlsplit
 
 KEY = os.environ.get("GROQ_API_KEY", "").strip()
-PASSWORD = os.environ.get("MASSAD_DEMO_PASSWORD", "")
 MODEL = os.environ.get("GROQ_MODEL", "openai/gpt-oss-20b")
 if not KEY:
     raise SystemExit("Set GROQ_API_KEY in Render environment variables.")
-if len(PASSWORD) < 12:
-    raise SystemExit("Set MASSAD_DEMO_PASSWORD to a strong password of at least 12 characters.")
 os.environ["MASAD_MODEL"] = MODEL
 os.environ["MASAD_REVIEW_MODEL"] = MODEL
 os.environ["MASSAD_HOST"] = "0.0.0.0"
@@ -28,6 +26,29 @@ API = "https://api.groq.com/openai/v1"
 
 class CloudAIError(RuntimeError):
     pass
+
+# Shared demo budgets, per running instance. No login or client tracking.
+class SlidingBudget:
+    def __init__(self, *limits):
+        self.limits = limits
+        self.events = deque()
+        self.lock = threading.Lock()
+
+    def admit(self):
+        with self.lock:
+            now = time.monotonic()
+            horizon = max(window for window, _ in self.limits)
+            while self.events and self.events[0] <= now - horizon:
+                self.events.popleft()
+            for window, limit in self.limits:
+                if sum(t > now - window for t in self.events) >= limit:
+                    return False
+            self.events.append(now)
+            return True
+
+AI_BUDGET = SlidingBudget((60, 12), (86400, 200))
+POST_BUDGET = SlidingBudget((60, 30))
+STATUS_BUDGET = SlidingBudget((60, 10))
 
 def call_groq(path, body=None, timeout=60):
     req = urllib.request.Request(
@@ -72,6 +93,8 @@ def cloud_ollama(path, payload=None):
         else:
             messages.insert(0, {"role": "system", "content": "Return a valid JSON object only."})
         body["response_format"] = {"type": "json_object"}
+    if not AI_BUDGET.admit():
+        raise CloudAIError("Public demo AI limit reached. Please try again later.")
     response = call_groq("/chat/completions", body, timeout)
     choice = response["choices"][0]
     content = choice.get("message", {}).get("content")
@@ -82,27 +105,22 @@ def cloud_ollama(path, payload=None):
 
 studio.ollama = cloud_ollama
 
-EXPECTED = base64.b64encode(("massad:" + PASSWORD).encode("utf-8")).decode("ascii")
-
 class CloudHandler(app.Handler):
-    def authorized(self):
-        header = self.headers.get("Authorization", "")
-        if hmac.compare_digest(header.encode("utf-8"), ("Basic " + EXPECTED).encode("ascii")):
-            return True
-        self.send_response(401)
-        self.send_header("WWW-Authenticate", 'Basic realm="MASSAD Demo"')
-        self.send_header("Cache-Control", "no-store")
-        self.send_header("Content-Length", "0")
-        self.end_headers()
-        return False
+    def do_HEAD(self):
+        if urlsplit(self.path).path in ("/", "/api/health"):
+            self.send_response(200)
+            self.send_header("Content-Length", "0")
+            self.end_headers()
+            return
+        return super().do_HEAD()
 
     def do_GET(self):
         path = urlsplit(self.path).path
         if path == "/api/health":
             return self.reply(200, {"ok": True})
-        if not self.authorized():
-            return
         if path == "/api/status":
+            if not STATUS_BUDGET.admit():
+                return self.reply(429, {"error": "Status check limit reached. Try again shortly."})
             try:
                 models = [m["name"] for m in cloud_ollama("/api/tags")["models"]]
                 return self.reply(200, {"ready": MODEL in models, "model": MODEL, "review_model": MODEL, "provider": "Groq"})
@@ -111,13 +129,13 @@ class CloudHandler(app.Handler):
         return super().do_GET()
 
     def do_POST(self):
-        if not self.authorized():
-            return
-        # Protect shared demo credentials from cross-origin browser submissions.
+        # Reject cross-origin browser submissions to the public demo.
         origin = self.headers.get("Origin")
         allowed = os.environ.get("SITE_URL", "").rstrip("/")
         if origin and allowed and origin != allowed:
             return self.reply(403, {"error": "Cross-origin request denied."})
+        if not POST_BUDGET.admit():
+            return self.reply(429, {"error": "Public demo is busy. Please try again shortly."})
         return super().do_POST()
 
     def model_error(self, exc):
