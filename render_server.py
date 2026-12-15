@@ -2,6 +2,7 @@
 import os
 import json
 import re
+import math
 import urllib.request
 import urllib.error
 import threading
@@ -28,6 +29,15 @@ API = "https://api.groq.com/openai/v1"
 class CloudAIError(RuntimeError):
     pass
 
+class CloudRateLimit(CloudAIError):
+    def __init__(self, retry_after=None):
+        self.retry_after = retry_after
+        super().__init__(
+            "AI free usage limit reached. " +
+            ("Try again in about %d seconds." % math.ceil(retry_after)
+             if retry_after is not None else "Please try again later.")
+        )
+
 # Shared demo budgets, per running instance. No login or client tracking.
 class SlidingBudget:
     def __init__(self, *limits):
@@ -47,7 +57,7 @@ class SlidingBudget:
             self.events.append(now)
             return True
 
-AI_BUDGET = SlidingBudget((60, 12), (86400, 200))
+AI_BUDGET = SlidingBudget((60, 10), (86400, 100))
 POST_BUDGET = SlidingBudget((60, 30))
 STATUS_BUDGET = SlidingBudget((60, 10))
 
@@ -81,7 +91,14 @@ def call_groq(path, body=None, timeout=60):
                 reason = "edge_" + match.group(1)
         print("[Groq] HTTP", exc.code, "reason=" + reason, "endpoint=" + path, flush=True)
         if exc.code == 429:
-            raise CloudAIError("AI quota or rate limit reached. Please retry later.") from None
+            try:
+                retry_after = float(exc.headers.get("Retry-After", ""))
+                if not math.isfinite(retry_after) or retry_after < 0:
+                    retry_after = None
+            except (TypeError, ValueError):
+                retry_after = None
+            print("[Groq] rate limit retry_after=", retry_after, flush=True)
+            raise CloudRateLimit(retry_after) from None
         if exc.code in (401, 403):
             raise CloudAIError("Cloud AI credentials or model permissions need attention.") from None
         raise CloudAIError("Cloud AI request failed (HTTP %d)." % exc.code) from None
@@ -114,12 +131,26 @@ def cloud_ollama(path, payload=None):
         body["response_format"] = {"type": "json_object"}
     if not AI_BUDGET.admit():
         raise CloudAIError("Public demo AI limit reached. Please try again later.")
-    response = call_groq("/chat/completions", body, timeout)
+    try:
+        response = call_groq("/chat/completions", body, timeout)
+    except CloudRateLimit as exc:
+        # Retry only once for a short provider-advertised cooldown.
+        # Longer or daily limits must be respected, not repeatedly polled.
+        if exc.retry_after is None or exc.retry_after > 25:
+            raise
+        delay = max(1, exc.retry_after) + 0.25
+        if studio.GUARD.remaining() <= delay + 5:
+            raise
+        time.sleep(delay)
+        if not AI_BUDGET.admit():
+            raise
+        response = call_groq("/chat/completions", body, min(75, studio.GUARD.remaining()))
     choice = response["choices"][0]
     content = choice.get("message", {}).get("content")
     if not isinstance(content, str) or not content.strip():
         raise CloudAIError("Cloud AI returned no usable answer.")
     usage = response.get("usage", {})
+    print("[Groq] token usage:", usage.get("prompt_tokens"), usage.get("completion_tokens"), flush=True)
     return {"message": {"content": content}, "prompt_eval_count": usage.get("prompt_tokens"), "eval_count": usage.get("completion_tokens")}
 
 studio.ollama = cloud_ollama
@@ -158,6 +189,11 @@ class CloudHandler(app.Handler):
         return super().do_POST()
 
     def model_error(self, exc):
+        if isinstance(exc, CloudRateLimit):
+            data = {"error": str(exc), "code": "rate_limit"}
+            if exc.retry_after is not None:
+                data["retry_after"] = math.ceil(exc.retry_after)
+            return self.reply(429, data)
         if isinstance(exc, CloudAIError):
             return self.reply(503, {"error": str(exc), "code": "cloud_ai"})
         if isinstance(exc, studio.BusyError):
