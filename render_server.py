@@ -1,6 +1,7 @@
 """Cloud demo entry point. Original local server and Ollama remain unchanged."""
 import os
 import json
+import re
 import urllib.request
 import urllib.error
 import threading
@@ -54,13 +55,31 @@ def call_groq(path, body=None, timeout=60):
     req = urllib.request.Request(
         API + path,
         data=json.dumps(body, ensure_ascii=False).encode("utf-8") if body is not None else None,
-        headers={"Authorization": "Bearer " + KEY, "Content-Type": "application/json"},
+        headers={
+            "Authorization": "Bearer " + KEY,
+            "Content-Type": "application/json",
+            "Accept": "application/json",
+            "User-Agent": "MASSAD-AI-Studio/1.0",
+        },
     )
     try:
         with urllib.request.urlopen(req, timeout=timeout) as response:
             return json.load(response)
     except urllib.error.HTTPError as exc:
-        print("[Groq] HTTP", exc.code, flush=True)
+        # Log only a bounded, sanitized provider error code, never credentials or prompts.
+        detail = exc.read(4096).decode("utf-8", "replace")
+        reason = "unspecified"
+        try:
+            info = json.loads(detail).get("error", {})
+            if isinstance(info, dict):
+                code = str(info.get("code") or info.get("type") or "")
+                if re.fullmatch(r"[a-zA-Z0-9_-]{1,80}", code):
+                    reason = code
+        except (ValueError, AttributeError, TypeError):
+            match = re.search(r"error code:\s*(\d{4})", detail, re.I)
+            if match:
+                reason = "edge_" + match.group(1)
+        print("[Groq] HTTP", exc.code, "reason=" + reason, "endpoint=" + path, flush=True)
         if exc.code == 429:
             raise CloudAIError("AI quota or rate limit reached. Please retry later.") from None
         if exc.code in (401, 403):
