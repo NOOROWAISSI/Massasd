@@ -1,1 +1,51 @@
 #unifiedNav{background:#292d19!important;border-color:#c4a36c!important;color:#f4e2bc!important}#unifiedNav .unified-brand{display:flex;align-items:center;gap:9px}#unifiedNav .unified-brand img{width:64px;height:42px;object-fit:contain;border-radius:4px}#unifiedNav [data-catalog-home]{color:#f0d39a;text-decoration:none;padding:10px;font-weight:bold}body{background:#e4cda5!important}::-webkit-scrollbar{display:none}*{scrollbar-width:none}
+
+/* MASSAD mobile studio — responsive presentation only, no desktop changes. */
+@media (max-width: 850px) {
+  #unifiedNav { flex-wrap: wrap !important; gap: 8px !important; padding: 8px 12px !important; box-sizing: border-box; }
+  #unifiedNav .unified-brand { min-width: 0; max-width: 100%; font-size: 19px !important; }
+  #unifiedNav .unified-brand img { width: 52px; height: 38px; }
+  #unifiedNav nav { flex: 1 1 100%; order: 3; width: 100%; min-width: 0; justify-content: flex-start; flex-wrap: wrap; gap: 5px; }
+  #unifiedNav nav button, #unifiedNav nav a, #unifiedNav nav summary { font-size: 12px; min-height: 40px; padding: 8px 10px; box-sizing: border-box; }
+  #unifiedNav .v26language { flex-wrap: wrap; }
+  #atlas44.atlas45 .a45nav { flex-wrap: wrap; gap: 8px; padding: 10px 12px; }
+  #atlas44.atlas45 .a45nav > div:first-child { flex: 1 1 130px; min-width: 0; }
+  #atlas44 .a45navright { flex: 0 0 auto; gap: 4px; }
+  #atlas44 .a45routes { display: flex; flex: 1 1 100%; order: 3; min-width: 0; flex-wrap: wrap; gap: 6px; white-space: normal; }
+  #atlas44 .a45routes button, #atlas44 .a45routes span { font-size: 13px; padding: 8px 6px; }
+  #atlas44 .a45context { max-width: 100%; box-sizing: border-box; }
+  #atlas44 .a45context select { min-width: 0; }
+  #v48mix { width: 96vw; max-width: 96vw; height: 94dvh; max-height: 94dvh; box-sizing: border-box; }
+  #v48mix > header { padding: 8px 12px; }
+  #v48mix > header h2 { font-size: 20px; }
+  #v48mix .l19grid { display: flex; flex-direction: column; height: auto; min-height: 0; }
+  #v48mix .l19grid > *, #v48mix .l19right > * { min-width: 0; max-width: 100%; box-sizing: border-box; }
+  #v48mix .l19right { display: flex; flex-direction: column; }
+  #v48mix .l19controls, #v48mix .l19actions { flex-wrap: wrap; }
+  #v48mix .l19controls select { min-width: 0; max-width: 100%; }
+}
+@media (max-width: 600px) {
+  body.chef-active #studio-page .chef9-grid { display: flex; flex-direction: column; width: 100%; min-width: 0; }
+  body.chef-active #studio-page .chef9 .chef-composer textarea,
+  .live51form input, #atlas44 .a45filters input, #v48mix #l19search { font-size: 16px !important; }
+  body.chef-active #studio-page .chef9 .chef-composer .st-inline { flex-wrap: wrap !important; }
+  body.chef-active #studio-page .chef9 #stChat .st-reply { overflow-wrap: anywhere; }
+  #atlas44 .a45navright .a45lang { width: 36px; height: 36px; }
+  #atlas44 #atlas-close { margin-left: 2px; }
+  #atlas44 .a45hero { grid-template-columns: minmax(0, 1fr); }
+  #atlas44 .a45productshot { height: 185px; }
+  #atlas44 .a45bigjar .a46jar { height: 165px; }
+  #atlas44 .a45pairs { grid-template-columns: minmax(0, 1fr); max-height: none; }
+  #atlas44 .a45panel p { overflow-wrap: anywhere; }
+  #atlas44 .a45dish { min-width: 0; flex-basis: 88%; }
+  #v48mix .l19 { padding-inline: 10px; }
+  #v48mix .l19stage { min-height: 360px; }
+  #v48mix .l19head h1 { font-size: 25px; }
+  #dna-page.dna18 .dna16-top > * { min-width: 0; max-width: 100%; box-sizing: border-box; }
+  .live51 { padding: 12px; width: 94vw; max-width: 94vw; max-height: 94dvh; border-radius: 16px; }
+  .live51[open] { gap: 8px; }
+  .live51stage { min-height: 94px; }
+  .live51orb { width: 64px; height: 64px; }
+  .live51brand h2 { font-size: 22px; }
+  .live51actions button { min-height: 40px; }
+}
