@@ -121,7 +121,7 @@ def cloud_ollama(path, payload=None):
         "max_completion_tokens": min(6000, max(512, int(options.get("num_predict", 1200)) + 1200)),
     }
     if MODEL.startswith("openai/gpt-oss-"):
-        body["reasoning_effort"] = "low"
+        body["reasoning_effort"] = options.get("reasoning_effort", "low") if options.get("reasoning_effort") in ("low", "medium", "high") else "low"
     fmt = payload.get("format")
     if fmt:
         if isinstance(fmt, dict):
@@ -167,13 +167,13 @@ class CloudHandler(app.Handler):
     def do_GET(self):
         path = urlsplit(self.path).path
         if path == "/api/health":
-            return self.reply(200, {"ok": True})
+            return self.reply(200, {"ok": True, "chef_engine": studio.chef_conversation.VERSION})
         if path == "/api/status":
             if not STATUS_BUDGET.admit():
                 return self.reply(429, {"error": "Status check limit reached. Try again shortly."})
             try:
                 models = [m["name"] for m in cloud_ollama("/api/tags")["models"]]
-                return self.reply(200, {"ready": MODEL in models, "model": MODEL, "review_model": MODEL, "provider": "Groq"})
+                return self.reply(200, {"ready": MODEL in models, "model": MODEL, "review_model": MODEL, "provider": "Groq", "chef_engine": studio.chef_conversation.VERSION})
             except Exception:
                 return self.reply(200, {"ready": False, "model": MODEL, "error": "Cloud AI unavailable"})
         return super().do_GET()
