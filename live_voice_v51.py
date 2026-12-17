@@ -52,6 +52,12 @@ def _new_topic(t):
 def _is_rescue(t,p):
     return bool(p and re.search(r'طلعت?|صار[ت]?|كثير|كتير|زياده|زايد|شو اعمل|كيف اصلح|ملوحه|خرب|rescue|معجن|حامض|حموضه',t))
 
+def is_rescue_request(question):
+    t=_normalized_ar(question)
+    if re.search(r'\b(?:help me rescue|rescue my dish)\b',t):return True
+    if re.search(r'(?:كيف|بدي|اريد)\s+(?:اعمل|اسوي|اطبخ)|(?:اعطيني|بدي)\s+وصفه',t) and not re.search(r'طلعت?|خرب|زياده|زايد|احترق',t):return False
+    return bool(_is_rescue(t,_problem(t)) or re.search(r'خرب(?:ت)?\s+معي|احترق|انحرق|محروق|طعم(?:ها)?\s+مر\b|طلع(?:ت)?\s+(?:ناشف[ه]?|مر[ه]?|قاسي[ه]?)|ما\s+استو|مش\s+مستوي|تكتل|فصل\s+اللبن|فرط\s+اللبن',t))
+
 def _rescue_ar(clean,recipe=''):
     raw=[m['content'] for m in clean if m['role']=='user']
     if not raw:return None
@@ -147,7 +153,8 @@ def reply(ollama,model,review_model,catalog,system,data):
         rescue=_rescue_ar(clean,recipe)
         if rescue is not None:return rescue
     recent=' '.join(m['content'] for m in clean if m['role']=='user')
-    refs=retrieve(recent+' '+recipe)
+    rescue_mode=lang=='ar' and is_rescue_request(clean[-1]['content'])
+    refs=[] if rescue_mode else retrieve(recent+' '+recipe)
     # Supply only a small, relevant reference, leaving room for the conversation in 4096 context.
     reference=''
     if refs:
@@ -157,6 +164,8 @@ def reply(ollama,model,review_model,catalog,system,data):
     language={'ar':'Arabic only, natural clear Arabic.','en':'English only.','nl':'Natural Dutch only.'}[lang]
     grounding=json.dumps({'recipe_in_session':recipe[:3500], 'reference':reference[:2600], 'servings':ctx.get('servings'), 'diet':ctx.get('diet'), 'catalog_names':names},ensure_ascii=False)
     prompt=system+'\n'+RULES+'\n'+language+'\nGrounding data: '+grounding
+    if rescue_mode:
+        prompt+='\nActive task: rescue the current dish, not cook it from the beginning. Use the newest user facts; do not carry another dish or problem forward. If a necessary detail is missing, ask one short question. Maggi usually means a bouillon or seasoning product, not water. Do not recommend adding more acid to an excessively sour dish, random spices, or fixed quantities when the portion is unknown. Never rescue spoiled food.'
     payload={'model':model,'stream':False,'messages':[{'role':'system','content':prompt}]+clean[-10:],'options':{'temperature':.25,'num_predict':240}}
     def check(a):
         faults=issues(a,lang)
