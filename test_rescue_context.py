@@ -61,5 +61,19 @@ class RescueContextTests(unittest.TestCase):
     def test_salty_rice_unknown_stage(self):
         self.assertIn('هل الرز لسه على النار',reply('المقلوبة مالحة شو اعمل'))
 
+    def test_grape_leaves_reverse_water_wording(self):
+        answer=reply('عملت مقلوبة وهيها على النار وطلعت مالحة شو اعمل','بعنل دوالي وحطيت كثير مي شو اعمل')
+        self.assertIn('بالدوالي',answer)
+        self.assertIn('مغرفة',answer)
+        self.assertNotIn('مقلوبة',answer)
+    def test_explicit_dish_correction(self):
+        answer=reply('المقلوبة فيها مي كثير','بقلك دوالي')
+        self.assertIn('بالدوالي',answer)
+        self.assertNotIn('مقلوبة',answer)
+    def test_grape_leaves_repeat_correction(self):
+        answer=reply('عملت مقلوبة وهيها على النار وطلعت مالحة شو اعمل','بعنل دوالي وحطيت كثير مي شو اعمل','بقلك دوالي')
+        self.assertIn('بالدوالي',answer)
+        self.assertNotIn('مقلوبة',answer)
+
 if __name__=='__main__':
     unittest.main()
