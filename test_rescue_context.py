@@ -44,5 +44,22 @@ class RescueContextTests(unittest.TestCase):
     def test_transcript_not_state(self):
         self.assertIn('محادثة كاملة',reply('MASSAD Chef أنت رز MASSAD Chef أنت كبسة'))
 
+    def test_salty_maqluba_on_stove(self):
+        answer=reply('عملت مقلوبة وهيها على النار وطلعت مالحة شو اعمل')
+        self.assertIn('بما إن مقلوبة لسه على النار',answer)
+        self.assertIn('بنفس الكمية',answer)
+        self.assertNotIn('لبن',answer)
+        self.assertNotIn('رايب',answer)
+    def test_stage_correction_on_stove(self):
+        answer=reply('عملت مقلوبة وهيها على النار وطلعت مالحة شو اعمل','قلتلك على النار')
+        self.assertIn('لسه في مرق ظاهر',answer)
+        self.assertNotIn('لبن',answer)
+    def test_finished_salty_rice(self):
+        answer=reply('المقلوبة استوت وطلعت مالحة')
+        self.assertIn('رز مطبوخ بدون ملح',answer)
+        self.assertNotIn('بدله بنفس الكمية',answer)
+    def test_salty_rice_unknown_stage(self):
+        self.assertIn('هل الرز لسه على النار',reply('المقلوبة مالحة شو اعمل'))
+
 if __name__=='__main__':
     unittest.main()
