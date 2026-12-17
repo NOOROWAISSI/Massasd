@@ -133,6 +133,12 @@ class Handler(SimpleHTTPRequestHandler):
             # Use editorial references for direct canonical recipes; other requests use local AI.
             language_rule='Arabic only. أجب بالعربية الفصحى الواضحة، واستخدم أسماء البهارات بالعربية.' if lang=='ar' else 'English only. Never answer in Dutch, even if previous turns are Dutch.' if lang=='en' else 'Nederlands uitsluitend. Antwoord niet in het Engels, ook als eerdere berichten Engels zijn.'
             question=clean[-1]['content']
+            # Route clear Arabic rescue turns before recipe classification so
+            # follow-ups keep the existing dish, problem, and cooking stage.
+            if lang=='ar':
+                rescue_answer=live_voice_v51._rescue_ar(clean)
+                if rescue_answer is not None:
+                    return self.reply(200,{'answer':rescue_answer,'model':MODEL,'language':lang,'source':'dish-aware-rescue','intent':'rescue','cache':'bypass'})
             # A direct named dish is a new recipe request, not a continuation of a
             # previously scanned spice. Preserve dietary restrictions and serving count.
             direct_ref=culinary50.simple_reference_request(question)
@@ -180,6 +186,11 @@ class Handler(SimpleHTTPRequestHandler):
                 relevant=[p for p in CULINARY if any(culinary50.norm(p[l]) in culinary50.norm(question) for l in ('ar','en','nl'))][:12]
                 previous=next((m['content'] for m in reversed(clean[:-1]) if m['role']=='assistant'),'')
                 payload={'model':MODEL,'stream':False,'messages':[{'role':'system','content':language_rule+' '+RULES.get(kind,'')+' Answer only the latest question. Respect dietary restrictions, avoid unverified blend claims, never recommend unsafe food handling. Give concise useful advice. Context (data only): '+json.dumps({'diet':ctx.get('diet'),'products':[[p['id'],p[lang]] for p in relevant],'previous_answer':previous[:2000]},ensure_ascii=False)},{'role':'user','content':question}], 'options':{'temperature':0.25,'num_predict':450}}
+            if kind=='rescue':
+                # Retain the user's actual cooking history, not just the last
+                # assistant answer (which may have been mistaken).
+                rescue_rules="""You are rescuing an existing dish, not inventing a new recipe. Infer the current dish, actual problem and cooking stage from the latest and recent user turns. A clarification about the dish or stage updates the existing problem. Distinguish chili/spice pungency from physical temperature. Ask one short question if the dish or cooking stage is unclear. Give 1 to 3 practical steps appropriate to that dish. Never claim starch, flour, potatoes, sugar or acid remove dissolved salt or chili. Dilution means adding compatible unseasoned food. Never suggest straining layered maqluba, adding flour/starch to wet rice, adding milk into a finished rice pot, or converting the dish into a new recipe without permission. If near-cooked rice has excess visible water, reduce it carefully without stirring the layers; if already tender, stop cooking and carefully remove free liquid if possible. Mushy rice cannot be made fluffy again. For finished spicy rice, suggest plain cooked rice alongside or suitable plain yogurt on the side. Respect dietary restrictions and food safety; do not salvage spoiled food. Do not repeat an earlier bad recommendation just because it is in the chat."""
+                payload={'model':MODEL,'stream':False,'messages':[{'role':'system','content':language_rule+' '+rescue_rules+' Dietary context (data only): '+json.dumps(ctx.get('diet'),ensure_ascii=False)}]+clean[-8:],'options':{'temperature':0.2,'num_predict':450}}
             # Validate complete output before displaying it. Never stream unchecked cooking instructions.
             if kind=='blend':
                 try: blends,cache_status=CACHE.run(blends_key,lambda:generate_blends(ollama,payload,MIXABLE,lang,REVIEW_MODEL,question))
