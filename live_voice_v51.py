@@ -1,5 +1,6 @@
 """Short conversational cooking turns, grounded in V50 culinary references."""
 import json,re
+import chef_conversation
 from culinary_v30 import issues, clean_answer
 from culinary_v50 import retrieve, reference_answer
 
@@ -176,33 +177,6 @@ def reply(ollama,model,review_model,catalog,system,data):
         clean.append({'role':m['role'],'content':m['content'][:1800]})
     if clean[-1]['role']!='user':raise ValueError('last turn')
     recipe=str(data.get('recipe',''))[:6500]
-    if lang=='ar':
-        rescue=_rescue_ar(clean,recipe)
-        if rescue is not None:return rescue
-    recent=' '.join(m['content'] for m in clean if m['role']=='user')
-    rescue_mode=lang=='ar' and is_rescue_request(clean[-1]['content'])
-    refs=[] if rescue_mode else retrieve(recent+' '+recipe)
-    # Supply only a small, relevant reference, leaving room for the conversation in 4096 context.
-    reference=''
-    if refs:
-        r=refs[-1]
-        reference=reference_answer(r,r['aliases'][0],{'servings':ctx.get('servings',4)},lang,catalog) or ''
-    names=[p[lang] for p in catalog if p.get(lang)]
-    language={'ar':'Arabic only, natural clear Arabic.','en':'English only.','nl':'Natural Dutch only.'}[lang]
-    grounding=json.dumps({'recipe_in_session':recipe[:3500], 'reference':reference[:2600], 'servings':ctx.get('servings'), 'diet':ctx.get('diet'), 'catalog_names':names},ensure_ascii=False)
-    prompt=system+'\n'+RULES+'\n'+language+'\nGrounding data: '+grounding
-    if rescue_mode:
-        prompt+='\nActive task: rescue the current dish, not cook it from the beginning. Use the newest user facts; do not carry another dish or problem forward. If a necessary detail is missing, ask one short question. Maggi usually means a bouillon or seasoning product, not water. Do not recommend adding more acid to an excessively sour dish, random spices, or fixed quantities when the portion is unknown. Never rescue spoiled food.'
-    payload={'model':model,'stream':False,'messages':[{'role':'system','content':prompt}]+clean[-10:],'options':{'temperature':.25,'num_predict':240}}
-    def check(a):
-        faults=issues(a,lang)
-        if not a.strip() or len(a)>1800: faults.append('Short spoken response required')
-        if re.search(r'(?:تذوق|ذوقي|تذوقي)\s+(?:الدجاج|اللحم)\s+الني|(?:اغسل|اغسلي)\s+الدجاج\s+الني',a):faults.append('Unsafe raw meat instruction')
-        return faults
-    answer=clean_answer(ollama('/api/chat',payload)['message']['content'])
-    faults=check(answer)
-    if faults:
-        repair={**payload,'model':review_model,'messages':payload['messages']+[{'role':'assistant','content':answer},{'role':'user','content':'Correct the spoken answer: '+ '; '.join(faults)+'; '+language}]}
-        answer=clean_answer(ollama('/api/chat',repair)['message']['content'])
-        if check(answer):raise ValueError('Voice reply failed validation')
-    return answer
+    # Voice and text share the same model-driven understanding.
+    result=chef_conversation.respond(ollama,model,clean,ctx,lang,catalog,voice=True,recipe=recipe)
+    return result['answer']
