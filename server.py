@@ -6,6 +6,7 @@ from load_guard_v52 import ModelGuard, BoundedHTTPServer, BusyError, DeadlineErr
 from knowledge import starter, wrong_language
 import culinary_v50 as culinary50
 import live_voice_v51
+import chef_conversation
 from blend_ai import analyze
 from culinary_v30 import language, clean_answer, issues, maqluba_reference, GUIDANCE, is_discovery, options_answer
 from culinary_v31 import intent, RULES, generate_advice
@@ -24,7 +25,7 @@ MIXABLE=[p for p in CULINARY if p['form'] not in ('whole','leaf') and p['categor
 CACHE_PATH=Path(os.environ.get('MASAD_CACHE_PATH',str(Path.home()/'.massad-ai'/'culinary-cache.sqlite3'))).resolve()
 if CACHE_PATH.is_relative_to(Path(__file__).resolve().parent):
     raise RuntimeError('MASAD_CACHE_PATH must be outside the public web directory')
-CACHE_NAMESPACE=hashlib.sha256(b'v52-cache-policy-1'+MODEL.encode()+REVIEW_MODEL.encode()+os.environ.get('MASAD_CONTEXT','4096').encode()+b''.join(Path(x).read_bytes() for x in ('server.py','chef-catalog.json','culinary-v50.json','culinary_v50.py','culinary_v31.py','culinary_v30.py','culinary_v32.py','knowledge.py','blend_ai.py','spice_knowledge_v30.py','smart_cache_v52.py'))).hexdigest()
+CACHE_NAMESPACE=hashlib.sha256(b'v52-cache-policy-1'+MODEL.encode()+REVIEW_MODEL.encode()+os.environ.get('MASAD_CONTEXT','4096').encode()+b''.join(Path(x).read_bytes() for x in ('server.py','chef_conversation.py','chef-catalog.json','culinary-v50.json','culinary_v50.py','culinary_v31.py','culinary_v30.py','culinary_v32.py','knowledge.py','blend_ai.py','spice_knowledge_v30.py','smart_cache_v52.py'))).hexdigest()
 CACHE=PersistentCache(CACHE_PATH,CACHE_NAMESPACE)
 API_SLOTS=threading.BoundedSemaphore(24)
 MIXABLE_IDS={p['id'] for p in MIXABLE}
@@ -133,24 +134,26 @@ class Handler(SimpleHTTPRequestHandler):
             # Use editorial references for direct canonical recipes; other requests use local AI.
             language_rule='Arabic only. أجب بالعربية الفصحى الواضحة، واستخدم أسماء البهارات بالعربية.' if lang=='ar' else 'English only. Never answer in Dutch, even if previous turns are Dutch.' if lang=='en' else 'Nederlands uitsluitend. Antwoord niet in het Engels, ook als eerdere berichten Engels zijn.'
             question=clean[-1]['content']
-            # Route clear Arabic rescue turns before recipe classification so
-            # follow-ups keep the existing dish, problem, and cooking stage.
-            if lang=='ar':
-                rescue_answer=live_voice_v51._rescue_ar(clean)
-                if rescue_answer is not None:
-                    return self.reply(200,{'answer':rescue_answer,'model':MODEL,'language':lang,'source':'dish-aware-rescue','intent':'rescue','cache':'bypass'})
-            # A direct named dish is a new recipe request, not a continuation of a
-            # previously scanned spice. Preserve dietary restrictions and serving count.
-            direct_ref=culinary50.simple_reference_request(question)
+            # Only an unambiguous standalone editorial recipe bypasses the semantic
+            # conversation engine. All other turns are interpreted with history.
+            direct_ref=culinary50.simple_reference_request(question) if len(clean)==1 else None
             if direct_ref:
-                direct_ctx={**ctx,'spiceId':''}
-                direct_answer=culinary50.reference_answer(direct_ref,question,direct_ctx,lang,CULINARY)
+                direct_answer=culinary50.reference_answer(direct_ref,question,ctx,lang,CULINARY)
                 if direct_answer:
                     return self.reply(200,{'answer':direct_answer,'model':MODEL,'language':lang,'source':'editorial-reference-v50','intent':'recipe','cache':'bypass'})
-            resized=culinary50.resize_previous_recipe(clean,lang)
-            if resized and not ctx.get('diet') and not ctx.get('spiceId'):
-                return self.reply(200,{'answer':resized,'model':MODEL,'language':lang,'source':'local-serving-scale','intent':'recipe','cache':'bypass'})
-            kind=('rescue' if lang=='ar' and live_voice_v51.is_rescue_request(question) else 'blend' if lang!='ar' and blend_intent(question) else culinary50.classify(question,lang))
+            routed=chef_conversation.respond(ollama,MODEL,clean,ctx,lang,CULINARY)
+            if routed['intent']=='conversation':
+                return self.reply(200,{'answer':routed['answer'],'model':MODEL,'language':lang,'source':chef_conversation.VERSION,'intent':'general','cache':'bypass'})
+            kind=routed['intent']
+            if kind=='resize':
+                resized=culinary50.resize_previous_recipe(clean,lang)
+                if resized and not ctx.get('diet') and not ctx.get('spiceId'):
+                    return self.reply(200,{'answer':resized,'model':MODEL,'language':lang,'source':'local-serving-scale','intent':'recipe','cache':'bypass'})
+                kind='recipe'
+            # Structured tools use the resolved request, not stale unrelated history.
+            # Scaling retains the previous recipe for the existing scaling handler.
+            question=routed['request']
+            clean=[{'role':'user','content':question}] if routed['intent']!='resize' else clean[:-1]+[{'role':'user','content':question}]
             if kind=='substitution' and not ctx.get('diet'):
                 local_answer=culinary50.local_substitution(question,lang)
                 if local_answer:
