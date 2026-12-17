@@ -7,7 +7,7 @@ from culinary_v30 import clean_answer, issues
 
 VERSION = 'conversation-v2'
 STRUCTURED = {'recipe', 'discovery', 'blend', 'resize', 'spice_advice'}
-LANG = {'ar':'Reply in natural Arabic. Understand Palestinian/Levantine dialect and speech recognition mistakes. Match the user's register; do not force formal Arabic.',
+LANG = {'ar':'Reply in natural Arabic. Understand Palestinian/Levantine dialect and speech recognition mistakes. Match the user\'s register; do not force formal Arabic.',
         'en':'Reply in clear natural English.',
         'nl':'Antwoord in natuurlijk Nederlands.'}
 RULES = """You are MASSAD Chef, a knowledgeable, practical cooking partner for home cooks.
