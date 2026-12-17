@@ -34,7 +34,7 @@ def _dish(text):
 def _problem(text):
     excess=r'(?:كتير|كثير|زياده|زايد[ه]?|اكثر من اللازم|مفرط)'
     if re.search(r'(?:ماجي|مرق(?:ه)?\s+مكعبات|مكعبات\s+مرق)\s+(?:\S+\s+){0,3}'+excess,text):return 'stock'
-    if re.search(r'(?:المي|الماء|مي|ماء)\s+(?:\S+\s+){0,3}'+excess+r'|(?:رز|ارز|مقلوبه|كبسه)\s+(?:\S+\s+){0,3}(?:معجن|معجنه|تعجن|متعجن|عجن|مبلول|مغرق)',text):return 'water'
+    if re.search(r'(?:المي|الماء|مي|ماء)\s+(?:\S+\s+){0,3}'+excess+r'|'+excess+r'(?:ه)?\s+(?:من\s+)?(?:المي|الماء|مي|ماء)\b|(?:رز|ارز|مقلوبه|كبسه)\s+(?:\S+\s+){0,3}(?:معجن|معجنه|تعجن|متعجن|عجن|مبلول|مغرق)',text):return 'water'
     if re.search(r'(?:شطه|بهار(?:ها)?|نكهه|طعم|فلفل)\s+(?:\S+\s+){0,3}(?:حار(?:ه)?|حامي(?:ه)?)|(?:حار(?:ه)?|حامي(?:ه)?)\s+(?:\S+\s+){0,3}(?:بهار(?:ها)?|شطه|فلفل)',text):return 'spicy'
     if re.search(r'\bمالح(?:ه)?\b|ملوحه|ملح\s+(?:\S+\s+){0,2}'+excess,text):return 'salt'
     if re.search(r'\b(?:حامض[ه]?|حامضيه|حموضه)\b',text):return 'sour'
@@ -51,7 +51,10 @@ def _stage(text):
     return ''
 
 def _new_topic(t):
-    return bool(re.search(r'(?:^|\s)(?:قاعد|قاعده|انا)\s+بعمل|(?:^|طيب\s+|هسا\s+)(?:بعمل|بطبخ|بدي\s+اعمل|بدي\s+اطبخ)|(?:كيف|اريد)\s+(?:اعمل|اسوي|اطبخ)|(?:اعطيني|بدي)\s+وصفه',t))
+    return bool(re.search(r'(?:^|\s)(?:قاعد|قاعده|انا)\s+بعمل|(?:^|طيب\s+|هسا\s+)(?:بعمل|بعنل|بعمله|بطبخ|بدي\s+اعمل|بدي\s+اطبخ)|(?:كيف|اريد)\s+(?:اعمل|اسوي|اطبخ)|(?:اعطيني|بدي)\s+وصفه',t))
+
+def _dish_correction(t):
+    return bool(re.search(r'(?:^|\s)(?:بقلك|بقولك|بحكيلك|قلتلك|حكيتلك|قصدي|اقصد|مش|مو)\b',t) and _dish(t))
 
 def _is_rescue(t,p):
     return bool(p and re.search(r'طلعت?|صار[ت]?|كثير|كتير|زياده|زايد|شو اعمل|كيف اصلح|ملوحه|خرب|rescue|معجن|حامض|حموضه',t))
@@ -83,14 +86,20 @@ def _rescue_ar(clean,recipe=''):
     dish=problem=stage=''
     for t in turns[:-1][-10:]:
         td,tp,ts=_dish(t),_problem(t),_stage(t)
-        if _new_topic(t) or (td and dish and td!=dish and not (dish=='رز' and td in _RICE)):
+        if _dish_correction(t) and td:
+            if td!=dish:stage=''
+            dish=td
+        elif _new_topic(t) or (td and dish and td!=dish and not (dish=='رز' and td in _RICE)):
             dish,problem,stage=td,'',''
         elif td:
             dish=td
         if tp and _is_rescue(t,tp):
             problem=tp
         if ts:stage=ts
-    if _new_topic(last):
+    if _dish_correction(last) and d:
+        if d!=dish:stage=''
+        dish=d
+    elif _new_topic(last):
         dish,problem,stage=d,'',''
     elif d and dish and d!=dish and not (dish=='رز' and d in _RICE):
         # A newly named dish is a new case unless it clarifies generic rice.
@@ -102,12 +111,16 @@ def _rescue_ar(clean,recipe=''):
         problem=p
     else:
         followup=bool(re.search(r'\b(?:بس|هي|انا|لسه|لسا|هسا|صارت|استوت|جاهزه|قربت|خرب|خربت|شبه|معجن|مستوي|المي|الماء)\b',last) or re.fullmatch(r'(?:ال)?(?:مقلوبه|كبسه|رز|ارز|دوالي|ورق عنب|شوربه|يخنه|لبن)',last))
-        if not (problem and (st or (followup and (d or re.search(r'خرب|معجن|المي|الماء',last))))):
+        if not (problem and (st or _dish_correction(last) or (followup and (d or re.search(r'خرب|معجن|المي|الماء',last))))):
             if re.fullmatch(r'(?:(?:الطبخه|الاكل|المقلوبه)\s+)?(?:طلعت\s+)?(?:حار(?:ه)?|حامي(?:ه)?)(?:\s+(?:كثير|كتير|جدا))?',last):
                 return 'تقصد طعم الشطة والبهارات حار، ولا حرارة الأكل نفسه عالية؟'
             return None
     dish=dish or ('' if _new_topic(last) else _dish(_normalized_ar(recipe)))
     if problem=='water':
+        if dish=='دوالي':
+            if stage=='done':
+                return 'إذا الدوالي استوت وفي مرق زايد ظاهر، طفي النار وشيل الزائد بحذر بمغرفة بدون ما تحرك حبات الدوالي. لا تضيف رز أو طحين ولا تعيد طبخها.'
+            return 'بالدوالي، إذا في مي زايدة واضحة، شيل جزء من السائل بحذر بمغرفة بدون ما تحرك الحبات. خلي كمية كافية لاستواء الحشوة، وكمّل على نار هادية إذا لسه ما استوت. هل الحشوة استوت ولا لسه؟'
         if dish in _RICE:
             name=dish
             if stage=='done':
