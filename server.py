@@ -127,6 +127,8 @@ class Handler(SimpleHTTPRequestHandler):
             ctx=d.get('context',{})
             if not isinstance(ctx,dict):raise ValueError()
             lang='ar' if len(re.findall(r'[\u0621-\u064a]',clean[-1]['content']))>=3 else language(clean[-1]['content'],ctx.get('language','en'))
+            if chef_conversation.parse_meal_form(clean[-1]['content']) is not None and ctx.get('language') in ('en','nl','ar'):
+                lang=ctx['language']
             if lang not in ('en','nl','ar'):raise ValueError()
             selected=next((p for p in CULINARY if p['id']==ctx.get('spiceId')),None)
             context=json.dumps({'language':lang,'selectedProduct':selected,'servings':ctx.get('servings'),'diet':ctx.get('diet'),'flavorDNA':ctx.get('flavorDNA'),'cabinet':ctx.get('cabinet'),'savedBlends':ctx.get('savedBlends')},ensure_ascii=False)[:3000]
