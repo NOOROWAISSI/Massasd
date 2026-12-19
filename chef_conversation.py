@@ -7,7 +7,7 @@ import re
 from culinary_v30 import clean_answer, issues
 import culinary_v50 as culinary50
 
-VERSION = 'conversation-v4'
+VERSION = 'conversation-v5'
 STRUCTURED = {'recipe', 'discovery', 'blend', 'resize'}
 LANG = {'ar':'Reply in natural Arabic. Understand Palestinian/Levantine dialect and speech recognition mistakes. Match the user\'s register; do not force formal Arabic.',
         'en':'Reply in clear natural English.',
@@ -70,7 +70,11 @@ def _decode(raw,lang,voice,guide_turn=False):
     a=obj.get('answer')
     if not isinstance(a,str):raise ValueError('answer')
     a=clean_answer(a).strip()
-    if not a or len(a)>(1800 if voice else 6000) or issues(a,lang):raise ValueError('invalid answer')
+    faults=issues(a,lang)
+    # Very short natural Arabic clarifications such as "كم شخص؟" are valid.
+    if lang=='ar' and re.search(r'[\u0621-\u064a]{2}',a) and not re.search(r'[A-Za-z]{2,}',a):
+        faults=[f for f in faults if f!='Wrong answer language']
+    if not a or len(a)>(1800 if voice else 6000) or faults:raise ValueError('invalid answer')
     if guide_turn:
         # Reject complete recipes and multi-stage output on an interactive turn.
         numbered = re.findall(r'(?m)^\s*(?:[-*]\s+|\*{0,2}[0-9٠-٩]+[.)]\s+)', a)
@@ -111,7 +115,111 @@ def _dish_evidence(history, catalog, lang):
                 break
     return evidence
 
+# The ingredient finder is an explicit UI action, not an ambiguous chat intent.
+# Keep its submitted ingredients and filters intact instead of asking the LLM
+# to rewrite the input before generating meal options.
+MEAL_FORMS = [
+    re.compile(r'^\s*Suggest distinct meals using:\s*(.*?)\.\s*Show available and missing ingredients\.\s*Maximum minutes:\s*(any|\d+)\.\s*Difficulty:\s*(any|easy|medium)\.\s*Allow missing ingredients:\s*(yes|no)\s*\.?\s*$', re.I|re.S),
+    re.compile(r'^\s*Stel verschillende gerechten voor met:\s*(.*?)\.\s*Toon beschikbare en ontbrekende ingrediënten\.\s*Maximale minuten:\s*(any|\d+)\.\s*Moeilijkheid:\s*(any|easy|medium)\.\s*Ontbrekende ingrediënten toegestaan:\s*(ja|nee)\s*\.?\s*$', re.I|re.S)
+]
+MEAL_COPY = {
+    'ar': {'intro':'اختاري طبخة من الاقتراحات:', 'have':'موجود عندك', 'missing':'ناقص', 'none':'لا شيء',
+           'easy':'سهلة', 'medium':'متوسطة', 'min':'دقيقة', 'empty':'احكيلي شو المكونات الموجودة عندك، مثل الرز أو الدجاج أو البيض، عشان أقترح عليك طبخات مناسبة.',
+           'no_match':'ما لقيت اقتراحاً مناسباً لكل الشروط. ممكن تضيفي مكونات أكثر أو تغيري الوقت أو تسمحي بمكونات ناقصة؟',
+           'retry':'ما قدرت أتحقق من الاقتراحات. جربي تحددي المكونات اللي عندك مرة ثانية.'},
+    'en': {'intro':'Choose a meal:', 'have':'You have', 'missing':'Missing', 'none':'none',
+           'easy':'Easy', 'medium':'Medium', 'min':'min', 'empty':'Tell me what ingredients you have, such as rice, chicken or eggs, so I can suggest suitable meals.',
+           'no_match':'No suitable meal matched all the filters. Could you add ingredients, change the time limit or allow missing ingredients?',
+           'retry':'I could not verify the meal suggestions. Please try listing your ingredients again.'},
+    'nl': {'intro':'Kies een gerecht:', 'have':'In huis', 'missing':'Ontbreekt', 'none':'geen',
+           'easy':'Makkelijk', 'medium':'Gemiddeld', 'min':'min', 'empty':'Vertel welke ingrediënten je hebt, bijvoorbeeld rijst, kip of eieren.',
+           'no_match':'Geen passend gerecht gevonden. Voeg ingrediënten toe, wijzig de tijd of sta ontbrekende ingrediënten toe.',
+           'retry':'Ik kon de suggesties niet controleren. Probeer je ingrediënten opnieuw op te geven.'}
+}
+def parse_meal_form(text):
+    for pattern in MEAL_FORMS:
+        match=pattern.fullmatch(text)
+        if match:
+            raw,minutes,difficulty,missing=match.groups()
+            items=list(dict.fromkeys(x.strip() for x in re.split(r'[,;،\n]+',raw) if x.strip()))
+            if len(items)>40 or any(len(x)>160 for x in items):
+                items=[]
+            return {'ingredients':items,'max_minutes':None if minutes.lower()=='any' else int(minutes),
+                    'difficulty':difficulty.lower(),'allow_missing':missing.lower() in ('yes','ja')}
+    # A partial UI request containing only filters is not evidence of ingredients.
+    if re.search(r'(?i)(?:Allow missing ingredients:\s*(?:yes|no)|Ontbrekende ingrediënten toegestaan:\s*(?:ja|nee))\s*\.?\s*$', text) and not re.search(r'(?i)Suggest distinct meals using:|Stel verschillende gerechten voor met:',text):
+        return {'ingredients':[],'max_minutes':None,'difficulty':'any','allow_missing':False}
+    return None
+
+def _meal_text(value, limit=220):
+    if not isinstance(value,str) or not value.strip() or len(value)>limit or re.search(r'[\r\n|]',value):
+        raise ValueError('Invalid meal label')
+    return value.strip()
+
+def _render_meals(raw,criteria,lang):
+    data=json.loads(raw)
+    if not isinstance(data,dict) or not isinstance(data.get('options'),list):
+        raise ValueError('Invalid meal options')
+    options=data['options']; copy=MEAL_COPY[lang]
+    if not options:return copy['no_match']
+    if len(options)>4:raise ValueError('Too many meal options')
+    ingredients=criteria['ingredients']; seen=set(); rows=[]
+    for o in options:
+        title=_meal_text(o['title'],100)
+        note=_meal_text(o['description'],220)
+        mins=o['minutes']; level=o['difficulty']; used=o['used_indices']; missing=o['missing']
+        if type(mins)!=int or not 5<=mins<=480 or (criteria['max_minutes'] is not None and mins>criteria['max_minutes']):
+            raise ValueError('Meal time exceeds filter')
+        if level not in ('easy','medium') or (criteria['difficulty']=='easy' and level!='easy') or (criteria['difficulty']=='medium' and level!='medium'):
+            raise ValueError('Meal difficulty does not match')
+        if not isinstance(used,list) or not used or any(type(x)!=int or not 0<=x<len(ingredients) for x in used):
+            raise ValueError('Meal must actually use user ingredients')
+        if not isinstance(missing,list) or len(missing)>12 or (missing and not criteria['allow_missing']):
+            raise ValueError('Missing ingredients not allowed')
+        lack=[_meal_text(x,80) for x in missing]
+        if issues(' '.join([title,note]+lack),lang):
+            raise ValueError('Unsafe or wrong-language meal suggestion')
+        have=[ingredients[i] for i in dict.fromkeys(used)]
+        if {culinary50.norm(x) for x in lack}&{culinary50.norm(x) for x in ingredients}:
+            raise ValueError('An available ingredient was listed as missing')
+        key=culinary50.norm(title)
+        if key in seen:raise ValueError('Repeated dish')
+        seen.add(key)
+        # The existing UI turns OPTION lines into selectable cards. Keep the
+        # actual user-provided ingredient names, never model-invented inventory.
+        clean_have=[re.sub(r'[\r\n|]+',' ',x) for x in have]
+        desc=note+' — '+copy['have']+': '+', '.join(clean_have)+'؛ '+copy['missing']+': '+(', '.join(lack) or copy['none'])
+        rows.append('OPTION | '+title+' | '+copy[level]+' | '+str(mins)+' | '+desc)
+    return copy['intro']+'\n'+'\n'.join(rows)
+
+def meal_find(ollama,model,criteria,lang,ctx):
+    copy=MEAL_COPY[lang]
+    if not criteria['ingredients']:return copy['empty']
+    schema='Return JSON object {"options":[{"title":"dish name","minutes":30,"difficulty":"easy","used_indices":[0],"missing":["one missing ingredient"],"description":"one concise sentence describing the actual meal"}]}.'
+    rules=('You are a practical meal planner. '+LANG[lang]+' Use the exact submitted inventory and filters, not the company product catalog or old conversation. '
+           'Every option must use at least one supplied ingredient as an important part of the actual meal; prefer the most useful overlap and fewest missing essentials. Do not assume any other food is available. '
+           'Give 2–4 truly distinct practical dishes when feasible; fewer is fine. Avoid near-identical rice/chicken dishes with renamed seasonings. If the supplied items are spices only, suggest distinct foods they season and explicitly list all other required ingredients as missing. '
+           'Use actual recognizable ingredient names and normal dish names, never catalog codes, invented coarse rice, invented dish-flavored spices or unnecessary rose water. '
+           'Use zero-based used_indices for ingredients from the input and list only additional REQUIRED ingredients in missing. Do not put an available ingredient in missing. Water is an assumed utility; oil, salt and food ingredients are not. When allow_missing is false, every required food must be supplied; return options:[] rather than inventing availability. '
+           'Respect the maximum total prep and cooking minutes, difficulty and dietary restrictions. Avoid unsupported authenticity or allergen claims. Use short natural descriptions, no full recipe, no formatting or URLs. '+schema)
+    inventory=[{'index':i,'name':x} for i,x in enumerate(criteria['ingredients'])]
+    data={'available':inventory,'max_minutes':criteria['max_minutes'],'difficulty':criteria['difficulty'],
+          'allow_missing':criteria['allow_missing'],'diet':ctx.get('diet')}
+    messages=[{'role':'system','content':rules},{'role':'user','content':json.dumps(data,ensure_ascii=False)}]
+    req={'model':model,'stream':False,'format':'json','messages':messages,
+         'options':{'temperature':0.35,'num_predict':1800,'reasoning_effort':'medium'}}
+    for attempt in range(2):
+        raw=ollama('/api/chat',req)['message']['content']
+        try:return _render_meals(raw,criteria,lang)
+        except (ValueError,TypeError,KeyError,AttributeError):
+            req={**req,'messages':[{'role':'system','content':rules+' Your prior response was invalid. Use only valid input indices, obey all filters, and return valid JSON. If no options match, return an empty options list.'},messages[1]]}
+    return copy['retry']
+
 def respond(ollama,model,messages,ctx,lang,catalog,voice=False,recipe=''):
+    if not voice and messages:
+        meal_form = parse_meal_form(messages[-1]['content'])
+        if meal_form is not None:
+            return {'intent':'conversation','request':'','answer':meal_find(ollama,model,meal_form,lang,ctx)}
     names=[[p.get('id'),p.get(lang)] for p in catalog if p.get(lang)]
     selected=next((p for p in names if p[0]==ctx.get('spiceId')),None)
     data={'selected_product':selected,'servings':ctx.get('servings'),'diet':ctx.get('diet'),
